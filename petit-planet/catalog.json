@@ -1,5 +1,5 @@
 {
-    "dataVersion": 1,
+    "dataVersion": 2,
     "gameId": "petit-planet",
     "updatedAt": "2026-12-07",
     "sources": [
@@ -369,7 +369,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -408,7 +409,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -447,14 +449,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.burtons-mouthbrooder",
             "category": "fish",
             "name": {
-                "en": "Burtons Mouthbrooder",
+                "en": "Burton's Mouthbrooder",
                 "ru": "Астатотиляпия Буртона"
             },
             "image": {
@@ -486,7 +489,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -525,7 +529,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -564,7 +569,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -603,7 +609,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -642,7 +649,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -681,7 +689,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -720,7 +729,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -759,7 +769,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -798,7 +809,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -837,14 +849,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.brown-marbled-grouper",
             "category": "fish",
             "name": {
-                "en": "Brown-marbled Grouper",
+                "en": "Brown-Marbled Grouper",
                 "ru": "Тигровый групер"
             },
             "image": {
@@ -876,7 +889,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -915,7 +929,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -954,14 +969,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.half-and-half-chromis",
             "category": "fish",
             "name": {
-                "en": "Half-and-half Chromis",
+                "en": "Half-And-Half Chromis",
                 "ru": "Хромис"
             },
             "image": {
@@ -993,7 +1009,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1032,7 +1049,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1071,7 +1089,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1110,7 +1129,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1149,7 +1169,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1188,7 +1209,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1233,7 +1255,8 @@
                 ]
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1272,7 +1295,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1320,7 +1344,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -1359,7 +1384,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1407,14 +1433,15 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.red-line-torpedo-barb",
             "category": "fish",
             "name": {
-                "en": "Red-line Torpedo Barb",
+                "en": "Red-Line Torpedo Barb",
                 "ru": "Краснолинейный Барбус"
             },
             "image": {
@@ -1446,7 +1473,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1485,14 +1513,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.sunny-bream",
             "category": "fish",
             "name": {
-                "en": "Sunny Bream",
+                "en": "Bluegill",
                 "ru": "Солнечный окунь"
             },
             "image": {
@@ -1524,7 +1553,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1563,7 +1593,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1602,14 +1633,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.golden-trout",
             "category": "fish",
             "name": {
-                "en": "Golden Trout",
+                "en": "Golden Rainbow Trout",
                 "ru": "Золотая форель"
             },
             "image": {
@@ -1641,7 +1673,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1680,14 +1713,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.black-tilapia-render",
             "category": "fish",
             "name": {
-                "en": "Black Tilapia Render",
+                "en": "Black Tilapia",
                 "ru": "Тиляпия"
             },
             "image": {
@@ -1719,14 +1753,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.red-spotted-loach",
             "category": "fish",
             "name": {
-                "en": "Red-spotted Loach",
+                "en": "Red-Spotted Loach",
                 "ru": "Полосатый эромизон"
             },
             "image": {
@@ -1758,7 +1793,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1797,7 +1833,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1836,7 +1873,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -1884,14 +1922,15 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.lights-bitterling",
             "category": "fish",
             "name": {
-                "en": "Lights Bitterling",
+                "en": "Light's Bitterling",
                 "ru": "Горчак Лайта"
             },
             "image": {
@@ -1923,14 +1962,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.red-striped-perch",
             "category": "fish",
             "name": {
-                "en": "Red-striped Perch",
+                "en": "Red-Striped Perch",
                 "ru": "Краснополосый окунь"
             },
             "image": {
@@ -1962,7 +2002,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2001,7 +2042,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2040,7 +2082,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2079,7 +2122,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2127,7 +2171,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -2166,7 +2211,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2205,7 +2251,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2244,7 +2291,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2283,7 +2331,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2331,7 +2380,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -2370,7 +2420,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2409,7 +2460,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2457,7 +2509,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -2496,7 +2549,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2544,7 +2598,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -2583,7 +2638,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2622,7 +2678,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2661,7 +2718,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2700,7 +2758,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2739,7 +2798,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2778,14 +2838,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.green-pilchard",
             "category": "fish",
             "name": {
-                "en": "Green Pilchard",
+                "en": "Sardine",
                 "ru": "Сардина"
             },
             "image": {
@@ -2817,7 +2878,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2856,7 +2918,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2904,7 +2967,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -2943,7 +3007,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -2991,7 +3056,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -3039,7 +3105,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -3078,7 +3145,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3117,7 +3185,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3156,7 +3225,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3195,7 +3265,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3243,7 +3314,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -3282,7 +3354,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3330,7 +3403,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -3369,7 +3443,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3408,7 +3483,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3447,7 +3523,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3495,7 +3572,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -3534,7 +3612,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3573,14 +3652,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.orangeback-fairy-wrasse",
             "category": "fish",
             "name": {
-                "en": "Orangeback Fairy-wrasse",
+                "en": "Orangeback Fairy-Wrasse",
                 "ru": "Оранжевоспинный губан-фея"
             },
             "image": {
@@ -3612,7 +3692,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3651,7 +3732,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3690,7 +3772,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3738,7 +3821,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -3777,7 +3861,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3816,7 +3901,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3855,7 +3941,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3894,14 +3981,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.pao-puffer",
             "category": "fish",
             "name": {
-                "en": "Pao Puffer",
+                "en": "Target Puffer",
                 "ru": "Иглобрюх"
             },
             "image": {
@@ -3933,7 +4021,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -3981,7 +4070,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -4020,7 +4110,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4059,7 +4150,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4098,7 +4190,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4137,7 +4230,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4176,14 +4270,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.dark-snakehead",
             "category": "fish",
             "name": {
-                "en": "Dark Snakehead",
+                "en": "Obscure Snakehead",
                 "ru": "Тёмный змееголов"
             },
             "image": {
@@ -4215,7 +4310,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4254,7 +4350,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4293,7 +4390,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4332,7 +4430,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4371,7 +4470,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4415,7 +4515,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -4454,7 +4555,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4493,7 +4595,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4532,7 +4635,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4571,7 +4675,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4610,14 +4715,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.blacksaddled-coralgrouper",
             "category": "fish",
             "name": {
-                "en": "Blacksaddled Coralgrouper",
+                "en": "Black-Saddled Coral Grouper",
                 "ru": "Чернопятнистый сендеронг"
             },
             "image": {
@@ -4649,14 +4755,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.sanke-koi-icon",
             "category": "fish",
             "name": {
-                "en": "Sanke Koi Icon",
+                "en": "Calico Koi",
                 "ru": "Трёхцветный кои"
             },
             "image": {
@@ -4688,7 +4795,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4771,7 +4879,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -4819,7 +4928,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -4858,7 +4968,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4893,7 +5004,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4928,7 +5040,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -4967,7 +5080,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5006,7 +5120,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5045,14 +5160,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.red-breasted-wrasse",
             "category": "fish",
             "name": {
-                "en": "Red-breasted Wrasse",
+                "en": "Red-Breasted Wrasse",
                 "ru": "Красногрудый губан"
             },
             "image": {
@@ -5084,7 +5200,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5119,14 +5236,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.honeycomb-stingray",
             "category": "fish",
             "name": {
-                "en": "Honeycomb Stingray",
+                "en": "Leopard Whipray",
                 "ru": "Кольчатый хвостокол"
             },
             "image": {
@@ -5154,7 +5272,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5193,7 +5312,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5232,7 +5352,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5271,7 +5392,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5310,7 +5432,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5345,7 +5468,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5384,14 +5508,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.orange-blotched-pacu",
             "category": "fish",
             "name": {
-                "en": "Orange-blotched Pacu",
+                "en": "Orange-Blotched Pacu",
                 "ru": "Черноплавничный утиарихт"
             },
             "image": {
@@ -5423,7 +5548,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5462,7 +5588,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5501,7 +5628,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5540,7 +5668,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5579,14 +5708,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "fish.four-line-wrasse",
             "category": "fish",
             "name": {
-                "en": "Four-line Wrasse",
+                "en": "Four-Line Wrasse",
                 "ru": "Четырехполосый губан"
             },
             "image": {
@@ -5618,7 +5748,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5657,7 +5788,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5692,7 +5824,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5727,7 +5860,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5766,7 +5900,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5805,7 +5940,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5844,7 +5980,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5883,7 +6020,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5922,7 +6060,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -5961,7 +6100,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -6000,7 +6140,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -6039,7 +6180,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -6078,7 +6220,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -6117,14 +6260,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "bugs.gold-spotted-flower-chafer",
             "category": "bugs",
             "name": {
-                "en": "Gold-spotted Flower Chafer",
+                "en": "Gold-Spotted Flower Chafer",
                 "ru": "Золотисто-пятнистая бронзовка"
             },
             "image": {
@@ -6156,7 +6300,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -6195,7 +6340,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -6234,7 +6380,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -6273,7 +6420,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -6312,7 +6460,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -6360,7 +6509,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -6408,7 +6558,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -6456,7 +6607,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -6495,7 +6647,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -6543,7 +6696,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -6582,14 +6736,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "bugs.white-lipped-snail",
             "category": "bugs",
             "name": {
-                "en": "White-lipped Snail",
+                "en": "White-Lipped Snail",
                 "ru": "Садовая цепея"
             },
             "image": {
@@ -6621,7 +6776,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -6669,7 +6825,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -6717,14 +6874,15 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
             "id": "bugs.kabuto-beetle-icon-1",
             "category": "bugs",
             "name": {
-                "en": "Kabuto Beetle Icon-1",
+                "en": "Kabuto Beetle",
                 "ru": "Жук Кабуто"
             },
             "image": {
@@ -6753,10 +6911,19 @@
                 "group": {
                     "ru": "Стрекот круглый год • Рядом",
                     "en": "Year-round chirping · Nearby"
-                }
+                },
+                "kind": {
+                    "en": "Beetle"
+                },
+                "season": {
+                    "en": "Year-Round"
+                },
+                "dex": "001"
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -6804,14 +6971,15 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
             "id": "bugs.golden-turtle-beetle",
             "category": "bugs",
             "name": {
-                "en": "Golden Turtle Beetle",
+                "en": "Indigo Beetle",
                 "ru": "Синий хрущик"
             },
             "image": {
@@ -6843,7 +7011,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -6891,7 +7060,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -6930,7 +7100,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -6969,7 +7140,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7008,7 +7180,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7047,14 +7220,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "bugs.tiger-butterfly",
             "category": "bugs",
             "name": {
-                "en": "Tiger Butterfly",
+                "en": "Common Tiger",
                 "ru": "Тигровая бабочка"
             },
             "image": {
@@ -7086,7 +7260,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7134,7 +7309,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -7182,14 +7358,15 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
             "id": "bugs.bluebottle",
             "category": "bugs",
             "name": {
-                "en": "Bluebottle",
+                "en": "Common Bluebottle",
                 "ru": "Синий графиум"
             },
             "image": {
@@ -7221,7 +7398,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7260,14 +7438,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "bugs.red-necked-longhorn-beetle",
             "category": "bugs",
             "name": {
-                "en": "Red-necked Longhorn Beetle",
+                "en": "Red-Necked Longhorn Beetle",
                 "ru": "Красношеий усач"
             },
             "image": {
@@ -7299,7 +7478,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7334,7 +7514,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7373,7 +7554,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7412,7 +7594,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7460,7 +7643,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -7499,14 +7683,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "bugs.six-spot-ground-beetle",
             "category": "bugs",
             "name": {
-                "en": "Six-spot Ground Beetle",
+                "en": "Six-Spot Ground Beetle",
                 "ru": "Быстряк шеститочечный"
             },
             "image": {
@@ -7538,7 +7723,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7577,7 +7763,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7616,7 +7803,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7655,7 +7843,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7690,7 +7879,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7729,7 +7919,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7777,7 +7968,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -7825,7 +8017,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -7864,14 +8057,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "bugs.morgans-sphinx-moth",
             "category": "bugs",
             "name": {
-                "en": "Morgans Sphinx Moth",
+                "en": "Morgan's Sphinx Moth",
                 "ru": "Бражник-хоботник"
             },
             "image": {
@@ -7903,7 +8097,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7942,7 +8137,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -7981,7 +8177,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -8029,7 +8226,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -8077,7 +8275,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -8116,7 +8315,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -8155,7 +8355,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -8194,7 +8395,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -8233,14 +8435,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "bugs.metallic-comb-clawed-beetle",
             "category": "bugs",
             "name": {
-                "en": "Metallic Comb-clawed Beetle",
+                "en": "Metallic Comb-Clawed Beetle",
                 "ru": "Малайзийская златка"
             },
             "image": {
@@ -8272,7 +8475,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -8320,7 +8524,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -8368,7 +8573,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -8416,7 +8622,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -8455,7 +8662,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -8494,7 +8702,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -8542,14 +8751,15 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
             "id": "bugs.five-bar-swordtail",
             "category": "bugs",
             "name": {
-                "en": "Five-bar Swordtail",
+                "en": "Five-Bar Swordtail",
                 "ru": "Графия антипат"
             },
             "image": {
@@ -8581,7 +8791,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -8620,7 +8831,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -8668,14 +8880,15 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
             "id": "bugs.crimson-tip-butterfly",
             "category": "bugs",
             "name": {
-                "en": "Crimson Tip Butterfly",
+                "en": "Crimson Tip",
                 "ru": "Белянка"
             },
             "image": {
@@ -8707,7 +8920,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -8746,7 +8960,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -8785,7 +9000,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -8824,7 +9040,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -8863,7 +9080,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -8911,7 +9129,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -8950,7 +9169,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -8989,14 +9209,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "bugs.green-banded-urania-moth",
             "category": "bugs",
             "name": {
-                "en": "Green-banded Urania Moth",
+                "en": "Green-Banded Urania",
                 "ru": "Лунная урания"
             },
             "image": {
@@ -9028,7 +9249,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9067,7 +9289,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9106,7 +9329,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9145,7 +9369,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9184,7 +9409,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9228,7 +9454,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -9272,14 +9499,15 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
             "id": "bugs.green-flat-horned-leaf-beetle",
             "category": "bugs",
             "name": {
-                "en": "Green Flat-horned Leaf Beetle",
+                "en": "Green Flat-Horned Leaf Beetle",
                 "ru": "Зелёный листоед"
             },
             "image": {
@@ -9311,7 +9539,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9350,7 +9579,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9389,7 +9619,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9428,7 +9659,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9467,14 +9699,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "bugs.metallic-wood-boring-beetle",
             "category": "bugs",
             "name": {
-                "en": "Metallic Wood-boring Beetle",
+                "en": "Metallic Wood-Boring Beetle",
                 "ru": "Императорская златка"
             },
             "image": {
@@ -9506,7 +9739,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9545,7 +9779,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9584,7 +9819,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9623,7 +9859,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9662,7 +9899,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9701,7 +9939,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9740,7 +9979,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9779,7 +10019,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9818,7 +10059,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9857,7 +10099,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9896,7 +10139,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9935,7 +10179,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -9974,7 +10219,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -10013,7 +10259,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -10052,7 +10299,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -10091,14 +10339,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.deep-sea-clawed-lobster",
             "category": "shore",
             "name": {
-                "en": "Deep-sea Clawed Lobster",
+                "en": "Deep-Sea Clawed Lobster",
                 "ru": "Глубоководный ложный омар"
             },
             "image": {
@@ -10130,7 +10379,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -10169,7 +10419,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -10208,7 +10459,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -10247,14 +10499,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.true-lobster-icon",
             "category": "shore",
             "name": {
-                "en": "True Lobster Icon",
+                "en": "True Lobster",
                 "ru": "Омар"
             },
             "image": {
@@ -10286,14 +10539,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.hermit-crab-icon",
             "category": "shore",
             "name": {
-                "en": "Hermit Crab Icon",
+                "en": "Hermit Crab",
                 "ru": "Рак-отшельник"
             },
             "image": {
@@ -10322,17 +10576,26 @@
                 "group": {
                     "ru": "Приливы четырёх сезонов",
                     "en": "Four-season tides"
-                }
+                },
+                "kind": {
+                    "en": "Hermit Crab"
+                },
+                "season": {
+                    "en": "Year-Round"
+                },
+                "dex": "004"
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "fandom",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.tiger-prawn-icon",
             "category": "shore",
             "name": {
-                "en": "Tiger Prawn Icon",
+                "en": "Tiger Prawn",
                 "ru": "Тигровая креветка"
             },
             "image": {
@@ -10361,17 +10624,26 @@
                 "group": {
                     "ru": "Приливы четырёх сезонов",
                     "en": "Four-season tides"
-                }
+                },
+                "kind": {
+                    "en": "Shrimp"
+                },
+                "season": {
+                    "en": "Year-Round"
+                },
+                "dex": "005"
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "fandom",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.sea-urchin-icon",
             "category": "shore",
             "name": {
-                "en": "Sea Urchin Icon",
+                "en": "Sea Urchin",
                 "ru": "Морской ёж"
             },
             "image": {
@@ -10400,17 +10672,26 @@
                 "group": {
                     "ru": "Приливы четырёх сезонов",
                     "en": "Four-season tides"
-                }
+                },
+                "kind": {
+                    "en": "Sea Urchin"
+                },
+                "season": {
+                    "en": "Year-Round"
+                },
+                "dex": "006"
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "fandom",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.red-egg-crab-icon",
             "category": "shore",
             "name": {
-                "en": "Red Egg Crab Icon",
+                "en": "Red Egg Crab",
                 "ru": "Красный атергатис"
             },
             "image": {
@@ -10442,14 +10723,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.heart-cockle-icon",
             "category": "shore",
             "name": {
-                "en": "Heart Cockle Icon",
+                "en": "Heart Cockle",
                 "ru": "Сердцевидка"
             },
             "image": {
@@ -10481,14 +10763,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.flat-rock-crab-icon",
             "category": "shore",
             "name": {
-                "en": "Flat Rock Crab Icon",
+                "en": "Flat Rock Crab",
                 "ru": "Плоский скальный краб"
             },
             "image": {
@@ -10520,14 +10803,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.tuxedo-sea-urchin-icon",
             "category": "shore",
             "name": {
-                "en": "Tuxedo Sea Urchin Icon",
+                "en": "Tuxedo Sea Urchin",
                 "ru": "Морской ёж-арбузик"
             },
             "image": {
@@ -10559,14 +10843,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.pearl-oyster-icon",
             "category": "shore",
             "name": {
-                "en": "Pearl Oyster Icon",
+                "en": "Pearl Oyster",
                 "ru": "Морская жемчужница"
             },
             "image": {
@@ -10595,17 +10880,26 @@
                 "group": {
                     "ru": "Приливы четырёх сезонов",
                     "en": "Four-season tides"
-                }
+                },
+                "kind": {
+                    "en": "Shellfish"
+                },
+                "season": {
+                    "en": "Year-Round"
+                },
+                "dex": "015"
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "fandom",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.neptune-lobster-icon",
             "category": "shore",
             "name": {
-                "en": "Neptune Lobster Icon",
+                "en": "Neptune Lobster",
                 "ru": "Нептунов Лобстер"
             },
             "image": {
@@ -10637,14 +10931,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.fire-urchin-icon",
             "category": "shore",
             "name": {
-                "en": "Fire Urchin Icon",
+                "en": "Fire Urchin",
                 "ru": "Огненный морской ёж"
             },
             "image": {
@@ -10676,14 +10971,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.spiny-blind-lobster-icon",
             "category": "shore",
             "name": {
-                "en": "Spiny Blind Lobster Icon",
+                "en": "Spiny Blind Lobster",
                 "ru": "Шипастый омар-слепец"
             },
             "image": {
@@ -10715,14 +11011,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.deep-sea-coral-crab-icon",
             "category": "shore",
             "name": {
-                "en": "Deep-Sea Coral Crab Icon",
+                "en": "Deep-Sea Coral Crab",
                 "ru": "Глубоководный коралловый краб"
             },
             "image": {
@@ -10754,14 +11051,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.moon-crab-icon",
             "category": "shore",
             "name": {
-                "en": "Moon Crab Icon",
+                "en": "Moon Crab",
                 "ru": "Лунный краб"
             },
             "image": {
@@ -10790,17 +11088,26 @@
                 "group": {
                     "ru": "Приливы четырёх сезонов",
                     "en": "Four-season tides"
-                }
+                },
+                "kind": {
+                    "en": "Crab"
+                },
+                "season": {
+                    "en": "Year-Round"
+                },
+                "dex": "022"
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "fandom",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.banded-coral-shrimp-icon",
             "category": "shore",
             "name": {
-                "en": "Banded Coral Shrimp Icon",
+                "en": "Banded Coral Shrimp",
                 "ru": "Креветка-боксёр"
             },
             "image": {
@@ -10832,14 +11139,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.thorny-oyster-icon-1",
             "category": "shore",
             "name": {
-                "en": "Thorny Oyster Icon-1",
+                "en": "Thorny Oyster",
                 "ru": "Колючая устрица"
             },
             "image": {
@@ -10871,7 +11179,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -10910,7 +11219,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -10949,7 +11259,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -10988,14 +11299,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.bubble-tip-anemone",
             "category": "shore",
             "name": {
-                "en": "Bubble-tip Anemone",
+                "en": "Bubble-Tip Anemone",
                 "ru": "Актиния пузырчатая"
             },
             "image": {
@@ -11027,7 +11339,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -11066,7 +11379,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -11105,14 +11419,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.ornate-rock-lobster-icon",
             "category": "shore",
             "name": {
-                "en": "Ornate Rock Lobster Icon",
+                "en": "Ornate Rock Lobster",
                 "ru": "Украшенный лангуст"
             },
             "image": {
@@ -11144,7 +11459,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -11183,14 +11499,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.sally-lightfoot-crab-icon",
             "category": "shore",
             "name": {
-                "en": "Sally Lightfoot Crab Icon",
+                "en": "Sally Lightfoot Crab",
                 "ru": "Краснокаменный краб"
             },
             "image": {
@@ -11222,14 +11539,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.pink-spiny-lobster-icon",
             "category": "shore",
             "name": {
-                "en": "Pink Spiny Lobster Icon",
+                "en": "Pink Spiny Lobster",
                 "ru": "Розовый лобстер"
             },
             "image": {
@@ -11261,7 +11579,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -11300,7 +11619,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -11339,7 +11659,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -11378,7 +11699,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -11417,7 +11739,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -11456,7 +11779,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -11495,7 +11819,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -11534,14 +11859,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.three-spot-swimming-crab",
             "category": "shore",
             "name": {
-                "en": "Three-spot Swimming Crab",
+                "en": "Three-Spot Swimming Crab",
                 "ru": "Пятнистый краб-плавунец"
             },
             "image": {
@@ -11573,7 +11899,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -11621,7 +11948,8 @@
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "ppwiki"
             ]
         },
         {
@@ -11660,7 +11988,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -11699,7 +12028,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -11738,7 +12068,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -11777,7 +12108,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -11816,14 +12148,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.bean-shaped-fist-crab-icon",
             "category": "shore",
             "name": {
-                "en": "Bean-Shaped Fist Crab Icon",
+                "en": "Pea Pebble Crab",
                 "ru": "Бобовидный краб-боксёр"
             },
             "image": {
@@ -11855,14 +12188,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.skunk-cleaner-shrimp-icon",
             "category": "shore",
             "name": {
-                "en": "Skunk Cleaner Shrimp Icon",
+                "en": "Skunk Cleaner Shrimp",
                 "ru": "Креветка-чистильщик"
             },
             "image": {
@@ -11894,14 +12228,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.mantis-shrimp-icon",
             "category": "shore",
             "name": {
-                "en": "Mantis Shrimp Icon",
+                "en": "Mantis Shrimp",
                 "ru": "Рак-богомол"
             },
             "image": {
@@ -11933,14 +12268,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.green-sea-urchin-icon",
             "category": "shore",
             "name": {
-                "en": "Green Sea Urchin Icon",
+                "en": "Green Sea Urchin",
                 "ru": "Зелёный морской ёж"
             },
             "image": {
@@ -11972,14 +12308,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.painted-lobster-icon",
             "category": "shore",
             "name": {
-                "en": "Painted Lobster Icon",
+                "en": "Painted Lobster",
                 "ru": "Синеполосый лобстер"
             },
             "image": {
@@ -12011,7 +12348,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -12050,14 +12388,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.multicolored-spiny-oyster-icon",
             "category": "shore",
             "name": {
-                "en": "Multicolored Spiny Oyster Icon",
+                "en": "Multicolored Spiny Oyster",
                 "ru": "Гигантский спондилюс"
             },
             "image": {
@@ -12089,14 +12428,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.magnificent-anemone-shrimp-icon",
             "category": "shore",
             "name": {
-                "en": "Magnificent Anemone Shrimp Icon",
+                "en": "Magnificent Anemone Shrimp",
                 "ru": "Великолепная креветка-анемон"
             },
             "image": {
@@ -12128,14 +12468,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.ribbed-cockle-icon",
             "category": "shore",
             "name": {
-                "en": "Ribbed Cockle Icon",
+                "en": "Ribbed Cockle",
                 "ru": "Ребристая сердцевидка"
             },
             "image": {
@@ -12167,7 +12508,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -12206,7 +12548,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -12245,7 +12588,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -12284,7 +12628,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -12323,7 +12668,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -12362,14 +12708,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.purple-scallop-icon",
             "category": "shore",
             "name": {
-                "en": "Purple Scallop Icon",
+                "en": "Purple Scallop",
                 "ru": "Фиолетовый гребешок"
             },
             "image": {
@@ -12401,14 +12748,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.angel-red-shrimp-icon",
             "category": "shore",
             "name": {
-                "en": "Angel Red Shrimp Icon",
+                "en": "Angel Red Shrimp",
                 "ru": "Красная креветка-ангел"
             },
             "image": {
@@ -12440,14 +12788,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.hingebeak-shrimp-icon",
             "category": "shore",
             "name": {
-                "en": "Hingebeak Shrimp Icon",
+                "en": "Hingebeak Shrimp",
                 "ru": "Креветка-верблюд"
             },
             "image": {
@@ -12475,14 +12824,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.zebra-mantis-shrimp-icon",
             "category": "shore",
             "name": {
-                "en": "Zebra Mantis Shrimp Icon",
+                "en": "Zebra Mantis Shrimp",
                 "ru": "Полосатая креветка-богомол"
             },
             "image": {
@@ -12510,14 +12860,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.flat-e2-80-91clawed-hermit-crab-icon",
             "category": "shore",
             "name": {
-                "en": "Flat%E2%80%91Clawed Hermit Crab Icon",
+                "en": "Flat-Clawed Hermit Crab",
                 "ru": "Плосколапый рак-отшельник"
             },
             "image": {
@@ -12549,7 +12900,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -12588,7 +12940,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -12627,7 +12980,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -12666,14 +13020,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.striped-hermit-crab-icon",
             "category": "shore",
             "name": {
-                "en": "Striped Hermit Crab Icon",
+                "en": "Striped Hermit Crab",
                 "ru": "Краснополосый рак-отшельник"
             },
             "image": {
@@ -12705,14 +13060,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.six-rayed-star-icon",
             "category": "shore",
             "name": {
-                "en": "Six-Rayed Star Icon",
+                "en": "Six-Rayed Star",
                 "ru": "Шестиконечная морская звезда"
             },
             "image": {
@@ -12740,14 +13096,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.candy-striped-shrimp-icon",
             "category": "shore",
             "name": {
-                "en": "Candy-Striped Shrimp Icon",
+                "en": "Candy-Striped Shrimp",
                 "ru": "Креветка-карамелька"
             },
             "image": {
@@ -12779,14 +13136,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.rainbow-mantis-shrimp-icon",
             "category": "shore",
             "name": {
-                "en": "Rainbow Mantis Shrimp Icon",
+                "en": "Rainbow Mantis Shrimp",
                 "ru": "Радужный рак-богомол"
             },
             "image": {
@@ -12818,14 +13176,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.black-crab-icon",
             "category": "shore",
             "name": {
-                "en": "Black Crab Icon",
+                "en": "Black Crab",
                 "ru": "Мангровый краб"
             },
             "image": {
@@ -12857,14 +13216,15 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
             "id": "shore.cushion-star-icon",
             "category": "shore",
             "name": {
-                "en": "Cushion Star Icon",
+                "en": "Cushion Star",
                 "ru": "Астерина"
             },
             "image": {
@@ -12896,7 +13256,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -12935,7 +13296,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -12974,7 +13336,8 @@
                 }
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "ppwiki"
             ]
         },
         {
@@ -13863,6 +14226,7 @@
                 "en": "Starsea Racer"
             },
             "voiceEn": "Jackie Lastra",
+            "story": true,
             "image": {
                 "urls": {
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/2/23/Esassani_Render.png/revision/latest?cb=20251109124056"
@@ -13971,6 +14335,7 @@
                 "en": "Shopkeeper"
             },
             "voiceEn": "Kendell Byrd",
+            "story": true,
             "image": {
                 "urls": {
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/9/9c/Glenn_Render.png/revision/latest?cb=20251109124137"
@@ -14574,6 +14939,7 @@
             "role": {
                 "en": "Life Coordinator"
             },
+            "story": true,
             "image": {
                 "urls": {
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/1/1a/Mobai_Render.png/revision/latest?cb=20251106085620"
@@ -14600,6 +14966,7 @@
                 "en": "Curator of the Omni-Gallery"
             },
             "voiceEn": "John Patneaude",
+            "story": true,
             "image": {
                 "urls": {
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/0/09/Mors_Render.png/revision/latest?cb=20251109123940"
@@ -14966,6 +15333,7 @@
                 "en": "Azure-winged magpie",
                 "ru": "Голубая сорока"
             },
+            "story": true,
             "image": {
                 "urls": {
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/4/4c/Trixie.webp/revision/latest?cb=20261008104223"
