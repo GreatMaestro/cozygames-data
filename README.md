@@ -16,7 +16,7 @@ Facts are compiled from community sources, each credited per value:
 
 - [Petit Planet Wiki (Fandom)](https://petit-planet.fandom.com/) — text under [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0/)
 - [PetitHub.ru](https://petithub.ru/)
-- [Petit Planet Wiki (petitplanetwiki.net)](https://petitplanetwiki.net/)
+- [Petit Planet Guide · Wiki (petitplanetwiki.net)](https://petitplanetwiki.net/) — guides and tables used with the site team's permission (December 2026)
 - [Petit Planet Calc](https://petitplanetcalc.com/)
 - [NiaDB](https://meowdb.com/db/petit-planet/)
 
