@@ -1,0 +1,23 @@
+# Cozy Games — data
+
+Game catalogs used by the **Cozy Games** companion app (unofficial, fan-made).
+The app ships a copy of these files and checks this repository for newer versions.
+
+| Game | Catalog |
+|---|---|
+| Petit Planet | [`petit-planet/catalog.json`](petit-planet/catalog.json) |
+
+## Format
+Each `catalog.json` has `schemaVersion` (breaking format changes) and `dataVersion`
+(bumped on every content update). Names are localized (`en`, `ru`). Every fact lists its `sources`.
+
+## Credits and licenses
+Facts are compiled from community sources, each credited per value:
+
+- [Petit Planet Wiki (Fandom)](https://petit-planet.fandom.com/) — text under [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0/)
+- [PetitHub.ru](https://petithub.ru/)
+- [Petit Planet Wiki (petitplanetwiki.net)](https://petitplanetwiki.net/)
+- [Petit Planet Calc](https://petitplanetcalc.com/)
+- [NiaDB](https://meowdb.com/db/petit-planet/)
+
+Petit Planet and all related names and images © HoYoverse. This project is not affiliated with HoYoverse.
