@@ -62,3 +62,14 @@ Journey milestones from gameta.gg's neighbor pages (English and Russian), used w
 - Isaki's and Yunguo's milestones keep their ids, kinds and counts, so marked progress stays. Three of Isaki's titles follow gameta: Beetle Battle Initiate, Beetle Trainer, Master Battle Beetle Trainer.
 - A neighbor's own track has its name in the new `track` field (e.g. "Crop Garden", «Огород»).
 - No Journey: the 5 main-story characters (none in the game) and Frostia (not on gameta yet).
+
+## Data v9 — 2026-12-09
+
+Furniture, clothes and outfits from gameta.gg (English and Russian), used with the site's permission. Three new categories, none of which can be donated:
+
+- `furniture`: 1,042 pieces. Type (Seating, Beds…) and kind, how to get it (Glenn's Goods, crafting, quests, gifts…), price and sell price in Dough, set (511 pieces in 44 sets), quality, size in squares, colors, materials, and whether it can be dyed.
+- `clothes`: 763 items, hairstyles, eyes, brows and skin tones included. Type (Tops, Headwear…) and kind, how to get it, price with its currency (Dough, Footprint or Bazaar Jelly), outfit, quality, style, colors and material.
+- `outfits`: 43 outfits. Their pieces as `pieces`, a list of `clothes.*` entry ids (223 in all), how to get them, quality, and an end date for the 4 that are limited.
+- Quality is gameta's, in its Russian wording: Common, Uncommon, Rare, Stellar, Miracle (Среднее, Высокое, Редкое, Особое, Чудесное). Furniture pages give only the tile color, which maps to the same names.
+- Pictures are gameta's. They are paths on the new `gameta` image host, which loads them through gameta's image resizer.
+- Nothing published before changed.
