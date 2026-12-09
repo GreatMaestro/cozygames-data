@@ -24,3 +24,11 @@ From the petitplanetwiki.net creature tables, used with the site team's permissi
 - Size range and the ★★★ sell price in Dough for 296 critters. The site has no price yet for some fish (e.g. Kaluga) or not for every star tier; those are left empty.
 - petitplanetwiki.net images added as a fallback for every matched critter.
 - Season is now a filter in the collection.
+
+## Data v4 — 2026-12-09
+
+Crop prices from gameta.gg, used with the site's permission:
+
+- Sell price for every crop, for each quality from Stunted to Dreamcrown (e.g. Tomato: 12, 24, 50, 50, 300 Dough), and its 4 Radiant Crowns with their prices.
+- Where seeds come from, the seed price (2 Dough at Glenn's Goods), seeds a day, the farming level that unlocks them, and up to 3 crops a harvest. Garlic, Dragon Fruit and Blueberry seeds come from Islet Exploration and Passion Fruit from neighbor events, so they have no seed price.
+- Passion Fruit now has its harvest count (3).

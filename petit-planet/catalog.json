@@ -1,7 +1,7 @@
 {
-    "dataVersion": 3,
+    "dataVersion": 4,
     "gameId": "petit-planet",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-09",
     "sources": [
         {
             "id": "fandom",
@@ -23,6 +23,11 @@
             "id": "calc",
             "name": "PetitPlanetCalc",
             "url": "https://petitplanetcalc.com/"
+        },
+        {
+            "id": "gameta",
+            "name": "gameta.gg",
+            "url": "https://gameta.gg/petit-planet/"
         }
     ],
     "imageHosts": [
@@ -386,6 +391,78 @@
                     "name": {
                         "en": "Variants",
                         "ru": "Разновидности"
+                    },
+                    "type": "LIST"
+                },
+                {
+                    "key": "price",
+                    "name": {
+                        "en": "Sells for",
+                        "ru": "Цена продажи"
+                    },
+                    "type": "PRICE",
+                    "unit": {
+                        "en": "Dough",
+                        "ru": "Доу"
+                    },
+                    "showInList": true
+                },
+                {
+                    "key": "seedSource",
+                    "name": {
+                        "en": "Seeds from",
+                        "ru": "Где взять семена"
+                    }
+                },
+                {
+                    "key": "seedPrice",
+                    "name": {
+                        "en": "Seed price",
+                        "ru": "Цена семян"
+                    },
+                    "type": "PRICE",
+                    "unit": {
+                        "en": "Dough",
+                        "ru": "Доу"
+                    }
+                },
+                {
+                    "key": "seedsPerDay",
+                    "name": {
+                        "en": "Seeds a day",
+                        "ru": "Семян в день"
+                    },
+                    "type": "NUMBER"
+                },
+                {
+                    "key": "farmingLevel",
+                    "name": {
+                        "en": "Farming level",
+                        "ru": "Уровень земледелия"
+                    },
+                    "type": "NUMBER"
+                },
+                {
+                    "key": "perHarvest",
+                    "name": {
+                        "en": "Crops a harvest, up to",
+                        "ru": "Урожай за один сбор, до"
+                    },
+                    "type": "NUMBER"
+                },
+                {
+                    "key": "gradePrices",
+                    "name": {
+                        "en": "Sells for, by quality",
+                        "ru": "Цена по качеству"
+                    },
+                    "type": "LIST"
+                },
+                {
+                    "key": "crowns",
+                    "name": {
+                        "en": "Radiant Crowns",
+                        "ru": "Сияющий урожай"
                     },
                     "type": "LIST"
                 }
@@ -15498,11 +15575,62 @@
                         "en": "Dreamcrown Tomato",
                         "ru": "Сказочный помидор"
                     }
+                ],
+                "price": 24,
+                "seedSource": {
+                    "en": "Glenn's Goods",
+                    "ru": "Покупка в магазине Гленна"
+                },
+                "seedPrice": 2,
+                "seedsPerDay": 20,
+                "farmingLevel": 2,
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 12,
+                    "normal": 24,
+                    "strange": 50,
+                    "plump": 50,
+                    "dreamcrown": 300
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Roseate Crown Tomato",
+                            "ru": "Королевский розовый помидор"
+                        },
+                        "price": 450,
+                        "neighbors": 4
+                    },
+                    {
+                        "name": {
+                            "en": "Amber Crown Tomato",
+                            "ru": "Королевский янтарный помидор"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Jade Crown Tomato",
+                            "ru": "Королевский нефритовый помидор"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Nebula Crown Tomato",
+                            "ru": "Королевский пурпурный помидор"
+                        },
+                        "price": 540,
+                        "neighbors": 4
+                    }
                 ]
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "gameta"
             ]
         },
         {
@@ -15545,10 +15673,61 @@
                         "en": "Dreamcrown Wheat",
                         "ru": "Сказочная пшеница"
                     }
+                ],
+                "price": 12,
+                "seedSource": {
+                    "en": "Glenn's Goods",
+                    "ru": "Покупка в магазине Гленна"
+                },
+                "seedPrice": 2,
+                "seedsPerDay": 20,
+                "farmingLevel": 2,
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 6,
+                    "normal": 12,
+                    "strange": 25,
+                    "plump": 25,
+                    "dreamcrown": 150
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Aqua Crown Wheat",
+                            "ru": "Королевская голубая пшеница"
+                        },
+                        "price": 225,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Roseate Crown Wheat",
+                            "ru": "Королевская розовая пшеница"
+                        },
+                        "price": 225,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Jade Crown Wheat",
+                            "ru": "Королевская нефритовая пшеница"
+                        },
+                        "price": 225,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Cerulean Crown Wheat",
+                            "ru": "Королевская небесно-голубая пшеница"
+                        },
+                        "price": 270,
+                        "neighbors": 4
+                    }
                 ]
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "gameta"
             ]
         },
         {
@@ -15591,10 +15770,61 @@
                         "en": "Dreamcrown Melon",
                         "ru": "Сказочная дыня"
                     }
+                ],
+                "price": 24,
+                "seedSource": {
+                    "en": "Glenn's Goods",
+                    "ru": "Покупка в магазине Гленна"
+                },
+                "seedPrice": 2,
+                "seedsPerDay": 20,
+                "farmingLevel": 4,
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 12,
+                    "normal": 24,
+                    "strange": 50,
+                    "plump": 50,
+                    "dreamcrown": 300
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Roseate Crown Melon",
+                            "ru": "Королевская розовая дыня"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Aqua Crown Melon",
+                            "ru": "Королевская голубая дыня"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Lilac Crown Melon",
+                            "ru": "Королевская лиловая дыня"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Frost Crown Melon",
+                            "ru": "Королевская синяя дыня"
+                        },
+                        "price": 540,
+                        "neighbors": 4
+                    }
                 ]
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "gameta"
             ]
         },
         {
@@ -15638,11 +15868,61 @@
                         "en": "Dreamcrown Pepper",
                         "ru": "Сказочный острый перчик"
                     }
+                ],
+                "price": 12,
+                "seedSource": {
+                    "en": "Glenn's Goods",
+                    "ru": "Покупка в магазине Гленна"
+                },
+                "seedPrice": 2,
+                "seedsPerDay": 20,
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 6,
+                    "normal": 12,
+                    "strange": 25,
+                    "plump": 25,
+                    "dreamcrown": 150
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Lilac Crown Pepper",
+                            "ru": "Королевский лиловый острый перчик"
+                        },
+                        "price": 225,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Jade Crown Pepper",
+                            "ru": "Королевский нефритовый острый перчик"
+                        },
+                        "price": 225,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Roseate Crown Pepper",
+                            "ru": "Королевский розовый острый перчик"
+                        },
+                        "price": 225,
+                        "neighbors": 4
+                    },
+                    {
+                        "name": {
+                            "en": "Frost Crown Pepper",
+                            "ru": "Королевский синий острый перчик"
+                        },
+                        "price": 270,
+                        "neighbors": 4
+                    }
                 ]
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "gameta"
             ]
         },
         {
@@ -15686,11 +15966,61 @@
                         "en": "Dreamcrown Rice",
                         "ru": "Сказочный рис"
                     }
+                ],
+                "price": 12,
+                "seedSource": {
+                    "en": "Glenn's Goods",
+                    "ru": "Покупка в магазине Гленна"
+                },
+                "seedPrice": 2,
+                "seedsPerDay": 20,
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 6,
+                    "normal": 12,
+                    "strange": 25,
+                    "plump": 25,
+                    "dreamcrown": 150
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Lilac Crown Rice",
+                            "ru": "Королевский лиловый рис"
+                        },
+                        "price": 225,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Roseate Crown Rice",
+                            "ru": "Королевский розовый рис"
+                        },
+                        "price": 225,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Jade Crown Rice",
+                            "ru": "Королевский нефритовый рис"
+                        },
+                        "price": 225,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Cerulean Crown Rice",
+                            "ru": "Королевский небесно-голубой рис"
+                        },
+                        "price": 270,
+                        "neighbors": 4
+                    }
                 ]
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "gameta"
             ]
         },
         {
@@ -15727,10 +16057,59 @@
                         "en": "Dreamcrown Passion Fruit",
                         "ru": "Сказочная маракуйя"
                     }
+                ],
+                "harvests": 3,
+                "price": 24,
+                "seedSource": {
+                    "en": "Neighbor Event Reward",
+                    "ru": "События соседей"
+                },
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 12,
+                    "normal": 24,
+                    "strange": 50,
+                    "plump": 50,
+                    "dreamcrown": 300
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Roseate Crown Passion Fruit",
+                            "ru": "Королевская розовая маракуйя"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Jade Crown Passion Fruit",
+                            "ru": "Королевская нефритовая маракуйя"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Azure Crown Passion Fruit",
+                            "ru": "Королевская лазурная маракуйя"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Peridot Crown Passion Fruit",
+                            "ru": "Королевская изумрудная маракуйя"
+                        },
+                        "price": 540,
+                        "neighbors": 4
+                    }
                 ]
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "gameta"
             ]
         },
         {
@@ -15774,11 +16153,62 @@
                         "en": "Dreamcrown Potato",
                         "ru": "Сказочный картофель"
                     }
+                ],
+                "price": 24,
+                "seedSource": {
+                    "en": "Glenn's Goods",
+                    "ru": "Покупка в магазине Гленна"
+                },
+                "seedPrice": 2,
+                "seedsPerDay": 20,
+                "farmingLevel": 3,
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 12,
+                    "normal": 24,
+                    "strange": 50,
+                    "plump": 50,
+                    "dreamcrown": 300
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Roseate Crown Potato",
+                            "ru": "Королевский розовый картофель"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Amber Crown Potato",
+                            "ru": "Королевский янтарный картофель"
+                        },
+                        "price": 450,
+                        "neighbors": 4
+                    },
+                    {
+                        "name": {
+                            "en": "Jade Crown Potato",
+                            "ru": "Королевский нефритовый картофель"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Nebula Crown Potato",
+                            "ru": "Королевский пурпурный картофель"
+                        },
+                        "price": 540,
+                        "neighbors": 4
+                    }
                 ]
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "gameta"
             ]
         },
         {
@@ -15821,10 +16251,61 @@
                         "en": "Dreamcrown Pineapple",
                         "ru": "Сказочный ананас"
                     }
+                ],
+                "price": 24,
+                "seedSource": {
+                    "en": "Glenn's Goods",
+                    "ru": "Покупка в магазине Гленна"
+                },
+                "seedPrice": 2,
+                "seedsPerDay": 20,
+                "farmingLevel": 3,
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 12,
+                    "normal": 24,
+                    "strange": 50,
+                    "plump": 50,
+                    "dreamcrown": 300
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Roseate Crown Pineapple",
+                            "ru": "Королевский розовый ананас"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Azure Crown Pineapple",
+                            "ru": "Королевский лазурный ананас"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Jade Crown Pineapple",
+                            "ru": "Королевский нефритовый ананас"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Peridot Crown Pineapple",
+                            "ru": "Королевский изумрудный ананас"
+                        },
+                        "price": 540,
+                        "neighbors": 4
+                    }
                 ]
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "gameta"
             ]
         },
         {
@@ -15867,10 +16348,61 @@
                         "en": "Dreamcrown Cabbage",
                         "ru": "Сказочная капуста"
                     }
+                ],
+                "price": 24,
+                "seedSource": {
+                    "en": "Glenn's Goods",
+                    "ru": "Покупка в магазине Гленна"
+                },
+                "seedPrice": 2,
+                "seedsPerDay": 20,
+                "farmingLevel": 5,
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 12,
+                    "normal": 24,
+                    "strange": 50,
+                    "plump": 50,
+                    "dreamcrown": 300
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Roseate Crown Cabbage",
+                            "ru": "Королевская розовая капуста"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Amber Crown Cabbage",
+                            "ru": "Королевская янтарная капуста"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Azure Crown Cabbage",
+                            "ru": "Королевская лазурная капуста"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Honeyhaze Crown Cabbage",
+                            "ru": "Королевская жёлтая капуста"
+                        },
+                        "price": 540,
+                        "neighbors": 4
+                    }
                 ]
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "gameta"
             ]
         },
         {
@@ -15913,10 +16445,61 @@
                         "en": "Dreamcrown Corn",
                         "ru": "Сказочная кукуруза"
                     }
+                ],
+                "price": 24,
+                "seedSource": {
+                    "en": "Glenn's Goods",
+                    "ru": "Покупка в магазине Гленна"
+                },
+                "seedPrice": 2,
+                "seedsPerDay": 20,
+                "farmingLevel": 4,
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 12,
+                    "normal": 24,
+                    "strange": 50,
+                    "plump": 50,
+                    "dreamcrown": 300
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Lilac Crown Corn",
+                            "ru": "Королевская лиловая кукуруза"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Azure Crown Corn",
+                            "ru": "Королевская лазурная кукуруза"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Jade Crown Corn",
+                            "ru": "Королевская нефритовая кукуруза"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Cerulean Crown Corn",
+                            "ru": "Королевская небесно-голубая кукуруза"
+                        },
+                        "price": 540,
+                        "neighbors": 4
+                    }
                 ]
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "gameta"
             ]
         },
         {
@@ -15959,10 +16542,61 @@
                         "en": "Dreamcrown Strawberry",
                         "ru": "Сказочная клубника"
                     }
+                ],
+                "price": 24,
+                "seedSource": {
+                    "en": "Glenn's Goods",
+                    "ru": "Покупка в магазине Гленна"
+                },
+                "seedPrice": 2,
+                "seedsPerDay": 20,
+                "farmingLevel": 6,
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 12,
+                    "normal": 24,
+                    "strange": 50,
+                    "plump": 50,
+                    "dreamcrown": 300
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Amber Crown Strawberry",
+                            "ru": "Королевская янтарная клубника"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Azure Crown Strawberry",
+                            "ru": "Королевская лазурная клубника"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Lilac Crown Strawberry",
+                            "ru": "Королевская лиловая клубника"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Frost Crown Strawberry",
+                            "ru": "Королевская синяя клубника"
+                        },
+                        "price": 540,
+                        "neighbors": 4
+                    }
                 ]
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "gameta"
             ]
         },
         {
@@ -16005,10 +16639,61 @@
                         "en": "Dreamcrown Cucumber",
                         "ru": "Сказочный огурец"
                     }
+                ],
+                "price": 24,
+                "seedSource": {
+                    "en": "Glenn's Goods",
+                    "ru": "Покупка в магазине Гленна"
+                },
+                "seedPrice": 2,
+                "seedsPerDay": 20,
+                "farmingLevel": 6,
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 12,
+                    "normal": 24,
+                    "strange": 50,
+                    "plump": 50,
+                    "dreamcrown": 300
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Azure Crown Cucumber",
+                            "ru": "Королевский лазурный огурец"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Roseate Crown Cucumber",
+                            "ru": "Королевский розовый огурец"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Amber Crown Cucumber",
+                            "ru": "Королевский янтарный огурец"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Sunflare Crown Cucumber",
+                            "ru": "Королевский солнечный огурец"
+                        },
+                        "price": 540,
+                        "neighbors": 4
+                    }
                 ]
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "gameta"
             ]
         },
         {
@@ -16052,11 +16737,62 @@
                         "en": "Dreamcrown Carrot",
                         "ru": "Сказочная морковь"
                     }
+                ],
+                "price": 24,
+                "seedSource": {
+                    "en": "Glenn's Goods",
+                    "ru": "Покупка в магазине Гленна"
+                },
+                "seedPrice": 2,
+                "seedsPerDay": 20,
+                "farmingLevel": 3,
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 12,
+                    "normal": 24,
+                    "strange": 50,
+                    "plump": 50,
+                    "dreamcrown": 300
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Aqua Crown Carrot",
+                            "ru": "Королевская голубая морковь"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Jade Crown Carrot",
+                            "ru": "Королевская нефритовая морковь"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Lilac Crown Carrot",
+                            "ru": "Королевская лиловая морковь"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Honeyhaze Crown Carrot",
+                            "ru": "Королевская жёлтая морковь"
+                        },
+                        "price": 540,
+                        "neighbors": 6
+                    }
                 ]
             },
             "sources": [
                 "petithub",
-                "fandom"
+                "fandom",
+                "gameta"
             ]
         },
         {
@@ -16099,10 +16835,61 @@
                         "en": "Dreamcrown Eggplant",
                         "ru": "Сказочный баклажан"
                     }
+                ],
+                "price": 24,
+                "seedSource": {
+                    "en": "Glenn's Goods",
+                    "ru": "Покупка в магазине Гленна"
+                },
+                "seedPrice": 2,
+                "seedsPerDay": 20,
+                "farmingLevel": 5,
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 12,
+                    "normal": 24,
+                    "strange": 50,
+                    "plump": 50,
+                    "dreamcrown": 300
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Amber Crown Eggplant",
+                            "ru": "Королевский янтарный баклажан"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Aqua Crown Eggplant",
+                            "ru": "Королевский голубой баклажан"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Jade Crown Eggplant",
+                            "ru": "Королевский нефритовый баклажан"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Sunflare Crown Eggplant",
+                            "ru": "Королевский солнечный баклажан"
+                        },
+                        "price": 540,
+                        "neighbors": 4
+                    }
                 ]
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "gameta"
             ]
         },
         {
@@ -16145,10 +16932,58 @@
                         "en": "Dreamcrown Garlic",
                         "ru": "Сказочный чеснок"
                     }
+                ],
+                "price": 12,
+                "seedSource": {
+                    "en": "Islet Exploration",
+                    "ru": "Исследование островков"
+                },
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 6,
+                    "normal": 12,
+                    "strange": 25,
+                    "plump": 25,
+                    "dreamcrown": 150
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Jade Crown Garlic",
+                            "ru": "Королевский нефритовый чеснок"
+                        },
+                        "price": 225,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Aqua Crown Garlic",
+                            "ru": "Королевский голубой чеснок"
+                        },
+                        "price": 225,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Lilac Crown Garlic",
+                            "ru": "Королевский лиловый чеснок"
+                        },
+                        "price": 225,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Honeyhaze Crown Garlic",
+                            "ru": "Королевский жёлтый чеснок"
+                        },
+                        "price": 270,
+                        "neighbors": 6
+                    }
                 ]
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "gameta"
             ]
         },
         {
@@ -16191,10 +17026,58 @@
                         "en": "Dreamcrown Dragon Fruit",
                         "ru": "Сказочная питахайя"
                     }
+                ],
+                "price": 12,
+                "seedSource": {
+                    "en": "Islet Exploration",
+                    "ru": "Исследование островков"
+                },
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 6,
+                    "normal": 12,
+                    "strange": 25,
+                    "plump": 25,
+                    "dreamcrown": 150
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Lilac Crown Dragon Fruit",
+                            "ru": "Королевская лиловая питахайя"
+                        },
+                        "price": 225,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Azure Crown Dragon Fruit",
+                            "ru": "Королевская лазурная питахайя"
+                        },
+                        "price": 225,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Jade Crown Dragon Fruit",
+                            "ru": "Королевская нефритовая питахайя"
+                        },
+                        "price": 225,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Nebula Crown Dragon Fruit",
+                            "ru": "Королевская пурпурная питахайя"
+                        },
+                        "price": 270,
+                        "neighbors": 4
+                    }
                 ]
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "gameta"
             ]
         },
         {
@@ -16237,10 +17120,58 @@
                         "en": "Dreamcrown Blueberry",
                         "ru": "Сказочная черника"
                     }
+                ],
+                "price": 24,
+                "seedSource": {
+                    "en": "Islet Exploration",
+                    "ru": "Исследование островков"
+                },
+                "perHarvest": 3,
+                "gradePrices": {
+                    "stunted": 12,
+                    "normal": 24,
+                    "strange": 50,
+                    "plump": 50,
+                    "dreamcrown": 300
+                },
+                "crowns": [
+                    {
+                        "name": {
+                            "en": "Aqua Crown Blueberry",
+                            "ru": "Королевская голубая черника"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Amber Crown Blueberry",
+                            "ru": "Королевская янтарная черника"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Lilac Crown Blueberry",
+                            "ru": "Королевская лиловая черника"
+                        },
+                        "price": 450,
+                        "neighbors": 2
+                    },
+                    {
+                        "name": {
+                            "en": "Peridot Crown Blueberry",
+                            "ru": "Королевская изумрудная черника"
+                        },
+                        "price": 540,
+                        "neighbors": 4
+                    }
                 ]
             },
             "sources": [
-                "petithub"
+                "petithub",
+                "gameta"
             ]
         }
     ],
