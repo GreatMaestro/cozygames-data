@@ -32,3 +32,12 @@ Crop prices from gameta.gg, used with the site's permission:
 - Sell price for every crop, for each quality from Stunted to Dreamcrown (e.g. Tomato: 12, 24, 50, 50, 300 Dough), and its 4 Radiant Crowns with their prices.
 - Where seeds come from, the seed price (2 Dough at Glenn's Goods), seeds a day, the farming level that unlocks them, and up to 3 crops a harvest. Garlic, Dragon Fruit and Blueberry seeds come from Islet Exploration and Passion Fruit from neighbor events, so they have no seed price.
 - Passion Fruit now has its harvest count (3).
+
+## Data v6 — 2026-12-10
+
+- Rarity for 315 critters from the petitplanetwiki.net tables: Common, Rare or Stellar (Обычная, Редкая, Звёздная). gameta.gg's grey, purple and gold tiles agree on every one.
+- The 20 Winter Depths fish had their spot and region the other way round (PetitHub lists the two columns in reverse for that set): Kaluga is now "Plains lakes" in Hexia, Cherry Salmon "Under a waterfall" in any region.
+- Hexia islet critters are in zone H83, as gameta.gg and the game have it (PetitHub wrote H38).
+- Elsasani's name is no longer disputed: gameta.gg confirms Elsasani; only the Fandom wiki had Esassani.
+- Redmoon Snakehead's Russian name is "Краснолунный змееголов" (was "Поимка краснолунного змееголова").
+- Newer sizes from petitplanetwiki.net for Bubble-Tip Anemone, Blue Crab and Sea Pineapple.

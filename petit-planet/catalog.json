@@ -1,5 +1,5 @@
 {
-    "dataVersion": 5,
+    "dataVersion": 6,
     "gameId": "petit-planet",
     "updatedAt": "2026-12-09",
     "sources": [
@@ -116,6 +116,14 @@
                     "filterable": true
                 },
                 {
+                    "key": "rarity",
+                    "name": {
+                        "en": "Rarity",
+                        "ru": "Редкость"
+                    },
+                    "filterable": true
+                },
+                {
                     "key": "dex",
                     "name": {
                         "en": "Omnidex no.",
@@ -218,6 +226,14 @@
                     "filterable": true
                 },
                 {
+                    "key": "rarity",
+                    "name": {
+                        "en": "Rarity",
+                        "ru": "Редкость"
+                    },
+                    "filterable": true
+                },
+                {
                     "key": "dex",
                     "name": {
                         "en": "Omnidex no.",
@@ -316,6 +332,14 @@
                     "name": {
                         "en": "Season",
                         "ru": "Сезон"
+                    },
+                    "filterable": true
+                },
+                {
+                    "key": "rarity",
+                    "name": {
+                        "en": "Rarity",
+                        "ru": "Редкость"
                     },
                     "filterable": true
                 },
@@ -509,6 +533,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "3 – 5",
                 "price": 21
             },
@@ -555,6 +583,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "1.5 – 2.5",
                 "price": 26
@@ -603,6 +635,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "1.5 – 2.5",
                 "price": 58
             },
@@ -649,6 +685,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "16 – 32",
                 "price": 48
@@ -697,6 +737,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "4 – 8",
                 "price": 45
             },
@@ -743,6 +787,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "12 – 24",
                 "price": 55
@@ -791,6 +839,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "36 – 72",
                 "price": 48
             },
@@ -837,6 +889,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "30 – 60",
                 "price": 52
@@ -885,6 +941,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "100 – 190",
                 "price": 198
             },
@@ -931,6 +991,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "75 – 150",
                 "price": 225
@@ -979,6 +1043,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "100 – 190",
                 "price": 226
             },
@@ -1025,6 +1093,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "100 – 190",
                 "price": 248
@@ -1073,6 +1145,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "8 – 16",
                 "price": 21
             },
@@ -1119,6 +1195,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "60 – 120",
                 "price": 26
@@ -1167,6 +1247,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "36 – 72",
                 "price": 49
             },
@@ -1213,6 +1297,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "8 – 16",
                 "price": 51
@@ -1261,6 +1349,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "3 – 5",
                 "price": 48
             },
@@ -1307,6 +1399,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "16 – 32",
                 "price": 47
@@ -1355,6 +1451,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "16 – 32",
                 "price": 53
             },
@@ -1401,6 +1501,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "60 – 95",
                 "price": 49
@@ -1449,6 +1553,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "75 – 150",
                 "price": 247
             },
@@ -1495,6 +1603,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "30 – 60",
                 "price": 216
@@ -1549,6 +1661,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "100 – 190",
                 "price": 286
             },
@@ -1595,6 +1711,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "110 – 209",
                 "price": 250
@@ -1648,6 +1768,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "002",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "36 – 72",
                 "price": 18
             },
@@ -1695,6 +1819,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "36 – 72",
                 "price": 49
@@ -1748,6 +1876,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "006",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "1.5 – 2.5",
                 "price": 19
             },
@@ -1796,6 +1928,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "1.5 – 2.5",
                 "price": 56
             },
@@ -1809,7 +1945,7 @@
             "category": "fish",
             "name": {
                 "en": "Redmoon Snakehead",
-                "ru": "Поимка краснолунного змееголова"
+                "ru": "Краснолунный змееголов"
             },
             "image": {
                 "urls": {
@@ -1842,6 +1978,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "30 – 60",
                 "price": 234
@@ -1890,6 +2030,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "8 – 16",
                 "price": 47
             },
@@ -1936,6 +2080,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "1.5 – 2.5",
                 "price": 49
@@ -1984,6 +2132,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "8 – 16",
                 "price": 51
             },
@@ -2030,6 +2182,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "36 – 72",
                 "price": 234
@@ -2078,6 +2234,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "36 – 72",
                 "price": 169
             },
@@ -2124,6 +2284,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "8 – 16",
                 "price": 18
@@ -2172,6 +2336,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "20 – 40",
                 "price": 47
             },
@@ -2219,6 +2387,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "3 – 5",
                 "price": 21
             },
@@ -2265,6 +2437,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "36 – 72",
                 "price": 44
@@ -2318,6 +2494,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "037",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "12 – 24",
                 "price": 21
             },
@@ -2366,6 +2546,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "8 – 16",
                 "price": 47
             },
@@ -2412,6 +2596,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "8 – 16",
                 "price": 49
@@ -2460,6 +2648,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "3 – 5",
                 "price": 43
             },
@@ -2507,6 +2699,10 @@
                     "en": "Winter",
                     "ru": "Зима"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "36 – 72"
             },
             "sources": [
@@ -2552,6 +2748,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "3 – 5"
             },
@@ -2604,6 +2804,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "012",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "32 – 72",
                 "price": 21
             },
@@ -2652,6 +2856,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "1.5 – 2.5",
                 "price": 40
             },
@@ -2698,6 +2906,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "8 – 16",
                 "price": 21
@@ -2746,6 +2958,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "20 – 40",
                 "price": 52
             },
@@ -2792,6 +3008,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "8 – 16",
                 "price": 58
@@ -2845,6 +3065,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "065",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "20 – 40",
                 "price": 21
             },
@@ -2893,6 +3117,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "3 – 5",
                 "price": 21
             },
@@ -2939,6 +3167,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "36 – 72",
                 "price": 47
@@ -2992,6 +3224,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "048",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "16 – 32",
                 "price": 21
             },
@@ -3039,6 +3275,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "36 – 72",
                 "price": 256
@@ -3092,6 +3332,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "051",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "20 – 40",
                 "price": 21
             },
@@ -3140,6 +3384,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "75 – 150",
                 "price": 230
             },
@@ -3186,6 +3434,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "8 – 16",
                 "price": 57
@@ -3234,6 +3486,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "20 – 40",
                 "price": 40
             },
@@ -3280,6 +3536,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "110 – 209",
                 "price": 246
@@ -3328,6 +3588,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "20 – 40",
                 "price": 48
             },
@@ -3374,6 +3638,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "36 – 72",
                 "price": 49
@@ -3422,6 +3690,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "3 – 5",
                 "price": 19
             },
@@ -3468,6 +3740,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "8 – 16",
                 "price": 246
@@ -3521,6 +3797,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "067",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "36 – 72",
                 "price": 18
             },
@@ -3568,6 +3848,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "6 – 10",
                 "price": 49
@@ -3621,6 +3905,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "083",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "12 – 24",
                 "price": 21
             },
@@ -3674,6 +3962,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "084",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "1.5 – 2.5",
                 "price": 47
             },
@@ -3722,6 +4014,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "20 – 40",
                 "price": 52
             },
@@ -3746,12 +4042,12 @@
             "attributes": {
                 "number": 69,
                 "habitat": {
-                    "ru": "Хэся",
-                    "en": "Hexia"
-                },
-                "area": {
                     "ru": "Равнинные озера",
                     "en": "Plains lakes"
+                },
+                "area": {
+                    "ru": "Хэся",
+                    "en": "Hexia"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -3768,6 +4064,10 @@
                 "season": {
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "100 – 190"
             },
@@ -3792,12 +4092,12 @@
             "attributes": {
                 "number": 70,
                 "habitat": {
-                    "ru": "Тафис",
-                    "en": "Taffeh"
-                },
-                "area": {
                     "ru": "Река",
                     "en": "River"
+                },
+                "area": {
+                    "ru": "Тафис",
+                    "en": "Taffeh"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -3814,6 +4114,10 @@
                 "season": {
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "100 – 190"
             },
@@ -3838,12 +4142,12 @@
             "attributes": {
                 "number": 71,
                 "habitat": {
-                    "ru": "Любая область",
-                    "en": "Any region"
-                },
-                "area": {
                     "ru": "Под водопадом",
                     "en": "Under a waterfall"
+                },
+                "area": {
+                    "ru": "Любая область",
+                    "en": "Any region"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -3860,6 +4164,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "36 – 72"
             },
@@ -3885,12 +4193,12 @@
             "attributes": {
                 "number": 72,
                 "habitat": {
-                    "ru": "Любая область",
-                    "en": "Any region"
-                },
-                "area": {
                     "ru": "Река",
                     "en": "River"
+                },
+                "area": {
+                    "ru": "Любая область",
+                    "en": "Any region"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -3912,6 +4220,10 @@
                     "ru": "Зима"
                 },
                 "dex": "099",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "1.5 – 2.5"
             },
             "sources": [
@@ -3936,12 +4248,12 @@
             "attributes": {
                 "number": 73,
                 "habitat": {
-                    "ru": "Любая область",
-                    "en": "Any region"
-                },
-                "area": {
                     "ru": "Озеро в горах",
                     "en": "Mountain lake"
+                },
+                "area": {
+                    "ru": "Любая область",
+                    "en": "Any region"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -3958,6 +4270,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "16 – 32"
             },
@@ -3983,12 +4299,12 @@
             "attributes": {
                 "number": 74,
                 "habitat": {
-                    "ru": "Любая область",
-                    "en": "Any region"
-                },
-                "area": {
                     "ru": "Река",
                     "en": "River"
+                },
+                "area": {
+                    "ru": "Любая область",
+                    "en": "Any region"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -4010,6 +4326,10 @@
                     "ru": "Зима"
                 },
                 "dex": "093",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "8 – 16"
             },
             "sources": [
@@ -4034,12 +4354,12 @@
             "attributes": {
                 "number": 75,
                 "habitat": {
-                    "ru": "Любая область",
-                    "en": "Any region"
-                },
-                "area": {
                     "ru": "Озеро в горах",
                     "en": "Mountain lake"
+                },
+                "area": {
+                    "ru": "Любая область",
+                    "en": "Any region"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -4056,6 +4376,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "100 – 190",
                 "price": 198
@@ -4081,12 +4405,12 @@
             "attributes": {
                 "number": 76,
                 "habitat": {
-                    "ru": "Любая область",
-                    "en": "Any region"
-                },
-                "area": {
                     "ru": "Озеро в горах",
                     "en": "Mountain lake"
+                },
+                "area": {
+                    "ru": "Любая область",
+                    "en": "Any region"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -4103,6 +4427,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "1.5 – 2.5"
             },
@@ -4127,12 +4455,12 @@
             "attributes": {
                 "number": 77,
                 "habitat": {
-                    "ru": "Тафис",
-                    "en": "Taffeh"
-                },
-                "area": {
                     "ru": "Река",
                     "en": "River"
+                },
+                "area": {
+                    "ru": "Тафис",
+                    "en": "Taffeh"
                 },
                 "time": {
                     "ru": "День",
@@ -4149,6 +4477,10 @@
                 "season": {
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "8 – 16"
             },
@@ -4174,12 +4506,12 @@
             "attributes": {
                 "number": 78,
                 "habitat": {
-                    "ru": "Хэся",
-                    "en": "Hexia"
-                },
-                "area": {
                     "ru": "Река",
                     "en": "River"
+                },
+                "area": {
+                    "ru": "Хэся",
+                    "en": "Hexia"
                 },
                 "time": {
                     "ru": "Ночь",
@@ -4201,6 +4533,10 @@
                     "ru": "Зима, весна"
                 },
                 "dex": "102",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "20 – 40",
                 "price": 51
             },
@@ -4226,12 +4562,12 @@
             "attributes": {
                 "number": 79,
                 "habitat": {
-                    "ru": "Любая область",
-                    "en": "Any region"
-                },
-                "area": {
                     "ru": "Прибрежье",
                     "en": "Coast"
+                },
+                "area": {
+                    "ru": "Любая область",
+                    "en": "Any region"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -4248,6 +4584,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "36 – 72"
             },
@@ -4272,12 +4612,12 @@
             "attributes": {
                 "number": 80,
                 "habitat": {
-                    "ru": "Хэся",
-                    "en": "Hexia"
-                },
-                "area": {
                     "ru": "Прибрежье",
                     "en": "Coast"
+                },
+                "area": {
+                    "ru": "Хэся",
+                    "en": "Hexia"
                 },
                 "time": {
                     "ru": "Ночь",
@@ -4294,6 +4634,10 @@
                 "season": {
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "16 – 32"
             },
@@ -4318,12 +4662,12 @@
             "attributes": {
                 "number": 81,
                 "habitat": {
-                    "ru": "Хэся",
-                    "en": "Hexia"
-                },
-                "area": {
                     "ru": "Прибрежье",
                     "en": "Coast"
+                },
+                "area": {
+                    "ru": "Хэся",
+                    "en": "Hexia"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -4340,6 +4684,10 @@
                 "season": {
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "3 – 5"
             },
@@ -4364,12 +4712,12 @@
             "attributes": {
                 "number": 82,
                 "habitat": {
-                    "ru": "Тафис",
-                    "en": "Taffeh"
-                },
-                "area": {
                     "ru": "Прибрежье",
                     "en": "Coast"
+                },
+                "area": {
+                    "ru": "Тафис",
+                    "en": "Taffeh"
                 },
                 "time": {
                     "ru": "День",
@@ -4386,6 +4734,10 @@
                 "season": {
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "36 – 72"
             },
@@ -4410,12 +4762,12 @@
             "attributes": {
                 "number": 83,
                 "habitat": {
-                    "ru": "Тафис",
-                    "en": "Taffeh"
-                },
-                "area": {
                     "ru": "Прибрежье",
                     "en": "Coast"
+                },
+                "area": {
+                    "ru": "Тафис",
+                    "en": "Taffeh"
                 },
                 "time": {
                     "ru": "Ночь",
@@ -4432,6 +4784,10 @@
                 "season": {
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "3 – 5",
                 "price": 239
@@ -4458,12 +4814,12 @@
             "attributes": {
                 "number": 84,
                 "habitat": {
-                    "ru": "Любая область",
-                    "en": "Any region"
-                },
-                "area": {
                     "ru": "Прибрежье",
                     "en": "Coast"
+                },
+                "area": {
+                    "ru": "Любая область",
+                    "en": "Any region"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -4485,6 +4841,10 @@
                     "ru": "Зима"
                 },
                 "dex": "094",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "8 – 16",
                 "price": 19
             },
@@ -4510,12 +4870,12 @@
             "attributes": {
                 "number": 85,
                 "habitat": {
-                    "ru": "Любая область",
-                    "en": "Any region"
-                },
-                "area": {
                     "ru": "Прибрежье",
                     "en": "Coast"
+                },
+                "area": {
+                    "ru": "Любая область",
+                    "en": "Any region"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -4532,6 +4892,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "60 – 95"
             },
@@ -4556,12 +4920,12 @@
             "attributes": {
                 "number": 86,
                 "habitat": {
-                    "ru": "Любая область",
-                    "en": "Any region"
-                },
-                "area": {
                     "ru": "Прибрежье",
                     "en": "Coast"
+                },
+                "area": {
+                    "ru": "Любая область",
+                    "en": "Any region"
                 },
                 "time": {
                     "ru": "Ночь",
@@ -4578,6 +4942,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "60 – 120"
             },
@@ -4602,12 +4970,12 @@
             "attributes": {
                 "number": 87,
                 "habitat": {
-                    "ru": "Любая область",
-                    "en": "Any region"
-                },
-                "area": {
                     "ru": "Прибрежье",
                     "en": "Coast"
+                },
+                "area": {
+                    "ru": "Любая область",
+                    "en": "Any region"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -4624,6 +4992,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "120 – 216"
             },
@@ -4648,12 +5020,12 @@
             "attributes": {
                 "number": 88,
                 "habitat": {
-                    "ru": "Любая область",
-                    "en": "Any region"
-                },
-                "area": {
                     "ru": "Прибрежье",
                     "en": "Coast"
+                },
+                "area": {
+                    "ru": "Любая область",
+                    "en": "Any region"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -4670,6 +5042,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "8 – 16"
             },
@@ -4716,6 +5092,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "8 – 16",
                 "price": 48
@@ -4769,6 +5149,10 @@
                     "ru": "Весна, лето"
                 },
                 "dex": "136",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "6 – 10",
                 "price": 48
             },
@@ -4817,6 +5201,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "42 – 84",
                 "price": 45
             },
@@ -4863,6 +5251,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "1.5 – 2.5",
                 "price": 48
@@ -4911,6 +5303,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "100 – 190",
                 "price": 286
             },
@@ -4957,6 +5353,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "12 – 24",
                 "price": 21
@@ -5005,6 +5405,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "1.5 – 2.5",
                 "price": 48
             },
@@ -5051,6 +5455,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "30 – 60",
                 "price": 234
@@ -5099,6 +5507,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "3 – 5",
                 "price": 21
             },
@@ -5145,6 +5557,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "36 – 72",
                 "price": 221
@@ -5193,6 +5609,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "3 – 5",
                 "price": 21
             },
@@ -5239,6 +5659,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "6 – 10",
                 "price": 49
@@ -5291,6 +5715,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "3 – 5",
                 "price": 39
             },
@@ -5339,6 +5767,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "3 – 5",
                 "price": 57
             },
@@ -5385,6 +5817,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "1.5 – 2.5",
                 "price": 49
@@ -5433,6 +5869,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "6 – 10",
                 "price": 247
             },
@@ -5479,6 +5919,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "36 – 72",
                 "price": 49
@@ -5527,6 +5971,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "20 – 40",
                 "price": 203
             },
@@ -5574,6 +6022,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "8 – 16",
                 "price": 211
             },
@@ -5602,8 +6054,8 @@
                     "en": "Plains lakes"
                 },
                 "area": {
-                    "ru": "На островках Хэся, зона H38",
-                    "en": "Hexia islets, zone H38"
+                    "ru": "На островках Хэся, зона H83",
+                    "en": "Hexia islets, zone H83"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -5620,6 +6072,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "36 – 72",
                 "price": 45
@@ -5648,8 +6104,8 @@
                     "en": "River"
                 },
                 "area": {
-                    "ru": "На островках Хэся, зона H38",
-                    "en": "Hexia islets, zone H38"
+                    "ru": "На островках Хэся, зона H83",
+                    "en": "Hexia islets, zone H83"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -5689,8 +6145,8 @@
                     "en": "Plains lakes"
                 },
                 "area": {
-                    "ru": "На островках Хэся, зона H38",
-                    "en": "Hexia islets, zone H38"
+                    "ru": "На островках Хэся, зона H83",
+                    "en": "Hexia islets, zone H83"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -5708,6 +6164,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "021",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "1.5 – 2.5",
                 "price": 51
             },
@@ -5738,8 +6198,8 @@
                     "en": "River"
                 },
                 "area": {
-                    "ru": "На островках Хэся, зона H38",
-                    "en": "Hexia islets, zone H38"
+                    "ru": "На островках Хэся, зона H83",
+                    "en": "Hexia islets, zone H83"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -5761,6 +6221,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "022",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "36 – 72",
                 "price": 53
             },
@@ -5790,8 +6254,8 @@
                     "en": "Plains lakes"
                 },
                 "area": {
-                    "ru": "На островках Хэся, зона H38",
-                    "en": "Hexia islets, zone H38"
+                    "ru": "На островках Хэся, зона H83",
+                    "en": "Hexia islets, zone H83"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -5808,6 +6272,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "100 – 190",
                 "price": 217
@@ -5833,8 +6301,8 @@
             "attributes": {
                 "number": 113,
                 "area": {
-                    "ru": "На островках Хэся, зона H38",
-                    "en": "Hexia islets, zone H38"
+                    "ru": "На островках Хэся, зона H83",
+                    "en": "Hexia islets, zone H83"
                 },
                 "time": {
                     "ru": "Ночь",
@@ -5851,6 +6319,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "16 – 32",
                 "price": 190
@@ -5876,8 +6348,8 @@
             "attributes": {
                 "number": 114,
                 "area": {
-                    "ru": "На островках Хэся, зона H38",
-                    "en": "Hexia islets, zone H38"
+                    "ru": "На островках Хэся, зона H83",
+                    "en": "Hexia islets, zone H83"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -5894,6 +6366,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "30 – 60",
                 "price": 208
@@ -5923,8 +6399,8 @@
                     "en": "River"
                 },
                 "area": {
-                    "ru": "На островках Хэся, зона H38",
-                    "en": "Hexia islets, zone H38"
+                    "ru": "На островках Хэся, зона H83",
+                    "en": "Hexia islets, zone H83"
                 },
                 "time": {
                     "ru": "Любое время",
@@ -5941,6 +6417,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "42 – 84"
             },
@@ -5987,6 +6467,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "12 – 24",
                 "price": 21
@@ -6035,6 +6519,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "36 – 72",
                 "price": 48
             },
@@ -6082,6 +6570,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "16 – 32",
                 "price": 52
             },
@@ -6125,6 +6617,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "20 – 40",
                 "price": 48
             },
@@ -6167,6 +6663,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "75 – 150",
                 "price": 159
@@ -6215,6 +6715,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "3 – 5",
                 "price": 234
             },
@@ -6261,6 +6765,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "16 – 32",
                 "price": 18
@@ -6309,6 +6817,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "3 – 5",
                 "price": 43
             },
@@ -6356,6 +6868,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "36 – 72",
                 "price": 48
             },
@@ -6398,6 +6914,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "20 – 40",
                 "price": 225
@@ -6446,6 +6966,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "3 – 5",
                 "price": 183
             },
@@ -6492,6 +7016,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "60 – 120",
                 "price": 238
@@ -6540,6 +7068,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "1.5 – 2.5",
                 "price": 21
             },
@@ -6586,6 +7118,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "1.5 – 2.5",
                 "price": 49
@@ -6634,6 +7170,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "1.5 – 2.5",
                 "price": 209
             },
@@ -6680,6 +7220,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "8 – 16",
                 "price": 57
@@ -6728,6 +7272,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "3 – 5",
                 "price": 49
             },
@@ -6775,6 +7323,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "60 – 120",
                 "price": 234
             },
@@ -6818,6 +7370,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "36 – 72",
                 "price": 218
             },
@@ -6860,6 +7416,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "75 – 150",
                 "price": 234
@@ -6908,6 +7468,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "20 – 40",
                 "price": 22
             },
@@ -6954,6 +7518,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "16 – 32",
                 "price": 18
@@ -7002,6 +7570,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "16 – 32",
                 "price": 43
             },
@@ -7048,6 +7620,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "2.7 – 3.6",
                 "price": 49
@@ -7096,6 +7672,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "2 – 3",
                 "price": 48
             },
@@ -7142,6 +7722,10 @@
                 "season": {
                     "en": "Summer",
                     "ru": "Лето"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "2.7 – 3.6",
                 "price": 26
@@ -7190,6 +7774,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "4 – 6",
                 "price": 17
             },
@@ -7236,6 +7824,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "4.6 – 7.6",
                 "price": 16
@@ -7284,6 +7876,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "11 – 17",
                 "price": 16
             },
@@ -7330,6 +7926,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "5.25 – 10.5",
                 "price": 46
@@ -7378,6 +7978,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "6.3 – 10.5",
                 "price": 48
             },
@@ -7424,6 +8028,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "1.8 – 3",
                 "price": 41
@@ -7472,6 +8080,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "10.2 – 18",
                 "price": 45
             },
@@ -7519,6 +8131,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "4.6 – 7.6",
                 "price": 234
             },
@@ -7565,6 +8181,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "15 – 25",
                 "price": 234
@@ -7618,6 +8238,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "002",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "2 – 3.4",
                 "price": 19
             },
@@ -7671,6 +8295,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "022",
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "2 – 3.4",
                 "price": 231
             },
@@ -7724,6 +8352,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "032",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "2 – 3.4",
                 "price": 23
             },
@@ -7771,6 +8403,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "1.8 – 2.6",
                 "price": 49
@@ -7824,6 +8460,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "051",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "1.8 – 3",
                 "price": 21
             },
@@ -7872,6 +8512,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "1.8 – 3",
                 "price": 18
             },
@@ -7918,6 +8562,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "2 – 3",
                 "price": 16
@@ -7971,6 +8619,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "055",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "2 – 3.4",
                 "price": 48
             },
@@ -8024,6 +8676,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "059",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "5.4 – 9",
                 "price": 21
             },
@@ -8077,6 +8733,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "001",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "6.3 – 10.5",
                 "price": 47
             },
@@ -8130,6 +8790,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "010",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "10.2 – 18",
                 "price": 18
             },
@@ -8177,6 +8841,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "2.7 – 3.6",
                 "price": 16
@@ -8230,6 +8898,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "016",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "6 – 9.6",
                 "price": 43
             },
@@ -8278,6 +8950,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "10.2 – 18",
                 "price": 190
             },
@@ -8324,6 +9000,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "2.7 – 3.6",
                 "price": 48
@@ -8372,6 +9052,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "15 – 25",
                 "price": 237
             },
@@ -8419,6 +9103,10 @@
                     "en": "Winter",
                     "ru": "Зима"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "2.7 – 3.6",
                 "price": 252
             },
@@ -8465,6 +9153,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "4.6 – 7.6",
                 "price": 21
@@ -8518,6 +9210,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "011",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "2.7 – 3.6",
                 "price": 21
             },
@@ -8571,6 +9267,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "015",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "4.6 – 7.6",
                 "price": 48
             },
@@ -8619,6 +9319,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "5.4 – 9",
                 "price": 45
             },
@@ -8665,6 +9369,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "5.25 – 10.5",
                 "price": 21
@@ -8713,6 +9421,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "2.7 – 3.6",
                 "price": 21
             },
@@ -8755,6 +9467,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "3.75 – 7.5",
                 "price": 48
@@ -8803,6 +9519,10 @@
                     "en": "Winter",
                     "ru": "Зима"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "1.8 – 2.6",
                 "price": 16
             },
@@ -8849,6 +9569,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "2.7 – 3.6",
                 "price": 55
@@ -8902,6 +9626,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "004",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "5.4 – 7.8",
                 "price": 23
             },
@@ -8950,6 +9678,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "4.6 – 7.6",
                 "price": 234
             },
@@ -8996,6 +9728,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "2 – 3.4",
                 "price": 21
@@ -9044,6 +9780,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "10.2 – 18",
                 "price": 42
             },
@@ -9090,6 +9830,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "10.2 – 18",
                 "price": 207
@@ -9138,6 +9882,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "6.3 – 10.5",
                 "price": 21
             },
@@ -9180,6 +9928,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "6.3 – 10.5",
                 "price": 220
@@ -9227,6 +9979,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "2 – 3.4",
                 "price": 21
@@ -9280,6 +10036,10 @@
                     "ru": "Зима, весна"
                 },
                 "dex": "017",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "5.25 – 10.5",
                 "price": 55
             },
@@ -9333,6 +10093,10 @@
                     "ru": "Зима"
                 },
                 "dex": "001",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "6 – 9.6",
                 "price": 45
             },
@@ -9381,6 +10145,10 @@
                     "en": "Winter",
                     "ru": "Зима"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "4.6 – 7.6",
                 "price": 239
             },
@@ -9427,6 +10195,10 @@
                 "season": {
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "6 – 9.6",
                 "price": 21
@@ -9475,6 +10247,10 @@
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "0.18 – 0.3",
                 "price": 48
             },
@@ -9521,6 +10297,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "0.18 – 0.3",
                 "price": 43
@@ -9574,6 +10354,10 @@
                     "ru": "Зима, весна"
                 },
                 "dex": "071",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "5.25 – 10.5",
                 "price": 21
             },
@@ -9627,6 +10411,10 @@
                     "ru": "Зима, весна"
                 },
                 "dex": "069",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "1.8 – 2.6",
                 "price": 21
             },
@@ -9675,6 +10463,10 @@
                     "en": "Winter",
                     "ru": "Зима"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "1.8 – 2.6",
                 "price": 48
             },
@@ -9721,6 +10513,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "0.18 – 0.3",
                 "price": 53
@@ -9769,6 +10565,10 @@
                     "en": "Winter",
                     "ru": "Зима"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "1.8 – 3",
                 "price": 48
             },
@@ -9816,6 +10616,10 @@
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "4 – 6.8",
                 "price": 204
             },
@@ -9862,6 +10666,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "2 – 3.4",
                 "price": 234
@@ -9915,6 +10723,10 @@
                     "ru": "Зима"
                 },
                 "dex": "070",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "6 – 9.6",
                 "price": 48
             },
@@ -9968,6 +10780,10 @@
                     "ru": "Зима"
                 },
                 "dex": "074",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "1.8 – 2.6",
                 "price": 49
             },
@@ -10021,6 +10837,10 @@
                     "ru": "Зима, весна"
                 },
                 "dex": "075",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "2.7 – 3.6",
                 "price": 45
             },
@@ -10069,6 +10889,10 @@
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "2 – 3.6",
                 "price": 259
             },
@@ -10115,6 +10939,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "3.2 – 4.8",
                 "price": 252
@@ -10168,6 +10996,10 @@
                     "ru": "Весна, лето"
                 },
                 "dex": "089",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "1.8 – 2.6",
                 "price": 47
             },
@@ -10216,6 +11048,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "5.4 – 9",
                 "price": 43
             },
@@ -10262,6 +11098,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "6 – 9.6",
                 "price": 44
@@ -10315,6 +11155,10 @@
                     "ru": "Весна"
                 },
                 "dex": "078",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "2.7 – 3.6",
                 "price": 21
             },
@@ -10363,6 +11207,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "4.6 – 7.6",
                 "price": 21
             },
@@ -10409,6 +11257,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "6 – 9.6",
                 "price": 58
@@ -10457,6 +11309,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "6.3 – 10.5",
                 "price": 52
             },
@@ -10504,6 +11360,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "2.7 – 3.6",
                 "price": 45
             },
@@ -10550,6 +11410,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "3.75 – 6.3",
                 "price": 159
@@ -10603,6 +11467,10 @@
                     "ru": "Весна, лето"
                 },
                 "dex": "079",
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "5.4 – 9",
                 "price": 173
             },
@@ -10651,6 +11519,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "10.2 – 18",
                 "price": 199
             },
@@ -10697,6 +11569,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "5.4 – 9",
                 "price": 240
@@ -10745,6 +11621,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "10.2 – 18",
                 "price": 47
             },
@@ -10791,6 +11671,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "5.25 – 10.5",
                 "price": 51
@@ -10839,6 +11723,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "2.7 – 3.6",
                 "price": 47
             },
@@ -10886,6 +11774,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "4.6 – 7.6",
                 "price": 22
             },
@@ -10932,6 +11824,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "5.25 – 10.5",
                 "price": 43
@@ -10983,6 +11879,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "4.6 – 7.6",
                 "price": 17
@@ -11036,6 +11936,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "5.4 – 9",
                 "price": 23
             },
@@ -11084,6 +11988,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "2.7 – 3.6",
                 "price": 55
             },
@@ -11130,6 +12038,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "5.4 – 9",
                 "price": 234
@@ -11178,6 +12090,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "5.25 – 10.5",
                 "price": 53
             },
@@ -11224,6 +12140,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "6.3 – 10.5",
                 "price": 48
@@ -11272,6 +12192,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "4.6 – 7.6",
                 "price": 48
             },
@@ -11318,6 +12242,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "6.3 – 10.5",
                 "price": 49
@@ -11366,6 +12294,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "1.8 – 2.6",
                 "price": 22
             },
@@ -11412,6 +12344,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "5.4 – 9",
                 "price": 58
@@ -11460,6 +12396,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "6.3 – 10.5",
                 "price": 57
             },
@@ -11506,6 +12446,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "5.4 – 9",
                 "price": 213
@@ -11554,6 +12498,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "5.25 – 10.5",
                 "price": 21
             },
@@ -11600,6 +12548,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "6.3 – 10.5",
                 "price": 49
@@ -11648,6 +12600,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "10.2 – 18",
                 "price": 48
             },
@@ -11694,6 +12650,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "9 – 18",
                 "price": 88
@@ -11742,6 +12702,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "5.4 – 9",
                 "price": 78
             },
@@ -11788,6 +12752,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "6.8 – 12",
                 "price": 32
@@ -11836,6 +12804,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "5.2 – 9.2",
                 "price": 32
             },
@@ -11882,6 +12854,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "10 – 17",
                 "price": 27
@@ -11930,6 +12906,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "4 – 8",
                 "price": 88
             },
@@ -11976,6 +12956,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "9 – 18",
                 "price": 78
@@ -12024,6 +13008,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "9 – 18",
                 "price": 78
             },
@@ -12070,6 +13058,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "6.8 – 12",
                 "price": 77
@@ -12118,6 +13110,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "12 – 24",
                 "price": 48
             },
@@ -12164,6 +13160,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "28.8 – 45.6",
                 "price": 289
@@ -12212,6 +13212,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "5.2 – 9.2",
                 "price": 257
             },
@@ -12258,6 +13262,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "46 – 66",
                 "price": 78
@@ -12311,6 +13319,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "004",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "5.4 – 9",
                 "price": 32
             },
@@ -12364,6 +13376,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "005",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "6.8 – 12",
                 "price": 29
             },
@@ -12417,6 +13433,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "006",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "10 – 17",
                 "price": 31
             },
@@ -12465,6 +13485,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "9 – 18",
                 "price": 34
             },
@@ -12511,6 +13535,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "4 – 8",
                 "price": 83
@@ -12559,6 +13587,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "5.2 – 9.2",
                 "price": 78
             },
@@ -12605,6 +13637,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "10 – 17",
                 "price": 75
@@ -12658,6 +13694,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "015",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "12 – 24",
                 "price": 32
             },
@@ -12706,6 +13746,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "14.4 – 21.6",
                 "price": 342
             },
@@ -12752,6 +13796,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "10 – 17",
                 "price": 278
@@ -12800,6 +13848,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "14.4 – 21.6",
                 "price": 286
             },
@@ -12846,6 +13898,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "5.2 – 9.2",
                 "price": 325
@@ -12899,6 +13955,10 @@
                     "ru": "Круглый год"
                 },
                 "dex": "022",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "5.2 – 9.2",
                 "price": 29
             },
@@ -12947,6 +14007,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "2.8 – 5",
                 "price": 78
             },
@@ -12993,6 +14057,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "4 – 8",
                 "price": 286
@@ -13041,6 +14109,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "31 – 62",
                 "price": 38
             },
@@ -13087,6 +14159,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "5.2 – 9.2",
                 "price": 291
@@ -13135,6 +14211,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "9 – 18",
                 "price": 68
             },
@@ -13182,7 +14262,11 @@
                     "en": "Winter",
                     "ru": "Зима"
                 },
-                "size": "9 – 18",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
+                "size": "12 – 18",
                 "price": 32
             },
             "sources": [
@@ -13228,6 +14312,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "13 – 21",
                 "price": 84
@@ -13276,6 +14364,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "5.2 – 9.2",
                 "price": 32
             },
@@ -13322,6 +14414,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "31 – 62",
                 "price": 360
@@ -13370,6 +14466,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "5.2 – 9.2",
                 "price": 264
             },
@@ -13416,6 +14516,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "5.2 – 9.2",
                 "price": 90
@@ -13464,6 +14568,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "31 – 62",
                 "price": 66
             },
@@ -13510,6 +14618,10 @@
                 "season": {
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "12 – 24",
                 "price": 84
@@ -13558,6 +14670,10 @@
                     "en": "Winter",
                     "ru": "Зима"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "14 – 28",
                 "price": 286
             },
@@ -13604,6 +14720,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "14.4 – 21.6",
                 "price": 225
@@ -13652,6 +14772,10 @@
                     "en": "Winter",
                     "ru": "Зима"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "5.2 – 9.2",
                 "price": 77
             },
@@ -13699,7 +14823,11 @@
                     "en": "Winter",
                     "ru": "Зима"
                 },
-                "size": "9 – 18",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
+                "size": "10.5 – 18",
                 "price": 30
             },
             "sources": [
@@ -13745,6 +14873,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "14.4 – 21.6",
                 "price": 78
@@ -13793,7 +14925,11 @@
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
                 },
-                "size": "9 – 18",
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
+                "size": "12 – 18",
                 "price": 32
             },
             "sources": [
@@ -13839,6 +14975,10 @@
                 "season": {
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "9 – 18",
                 "price": 78
@@ -13892,6 +15032,10 @@
                     "ru": "Зима"
                 },
                 "dex": "050",
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "9 – 18",
                 "price": 78
             },
@@ -13940,6 +15084,10 @@
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "31 – 62",
                 "price": 286
             },
@@ -13986,6 +15134,10 @@
                 "season": {
                     "en": "Winter",
                     "ru": "Зима"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "31 – 62",
                 "price": 256
@@ -14034,6 +15186,10 @@
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "31 – 62",
                 "price": 296
             },
@@ -14080,6 +15236,10 @@
                 "season": {
                     "en": "Winter, Spring",
                     "ru": "Зима, весна"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "5.2 – 9.2",
                 "price": 75
@@ -14128,6 +15288,10 @@
                     "en": "Winter",
                     "ru": "Зима"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "31 – 62",
                 "price": 78
             },
@@ -14174,6 +15338,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "5.2 – 9.2",
                 "price": 78
@@ -14222,6 +15390,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "2.8 – 5",
                 "price": 77
             },
@@ -14268,6 +15440,10 @@
                 "season": {
                     "en": "Spring",
                     "ru": "Весна"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "13 – 21",
                 "price": 32
@@ -14316,6 +15492,10 @@
                     "en": "Spring",
                     "ru": "Весна"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "10 – 17",
                 "price": 78
             },
@@ -14362,6 +15542,10 @@
                 "season": {
                     "en": "Spring",
                     "ru": "Весна"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "31 – 62",
                 "price": 286
@@ -14410,6 +15594,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "2.8 – 5",
                 "price": 66
             },
@@ -14456,6 +15644,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "20 – 35",
                 "price": 292
@@ -14504,6 +15696,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "2.8 – 5",
                 "price": 78
             },
@@ -14550,6 +15746,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "12 – 24",
                 "price": 252
@@ -14598,6 +15798,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "46 – 66",
                 "price": 78
             },
@@ -14644,6 +15848,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "15 – 21",
                 "price": 32
@@ -14692,6 +15900,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "60 – 80",
                 "price": 248
             },
@@ -14738,6 +15950,10 @@
                 "season": {
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "13 – 21",
                 "price": 78
@@ -14786,6 +16002,10 @@
                     "en": "Spring, Summer",
                     "ru": "Весна, лето"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "3 – 6",
                 "price": 286
             },
@@ -14832,6 +16052,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "12 – 24",
                 "price": 78
@@ -14880,6 +16104,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "6.8 – 12",
                 "price": 88
             },
@@ -14923,6 +16151,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "2.8 – 5",
                 "price": 91
             },
@@ -14965,6 +16197,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "13 – 21",
                 "price": 264
@@ -15013,6 +16249,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "5.4 – 9",
                 "price": 78
             },
@@ -15059,6 +16299,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "9 – 18",
                 "price": 36
@@ -15107,6 +16351,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
                 "size": "13 – 21",
                 "price": 222
             },
@@ -15153,6 +16401,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "4 – 8",
                 "price": 31
@@ -15201,6 +16453,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "5.4 – 9",
                 "price": 79
             },
@@ -15243,6 +16499,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
                 },
                 "size": "20 – 40",
                 "price": 73
@@ -15291,6 +16551,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "2.8 – 5",
                 "price": 74
             },
@@ -15337,6 +16601,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "13 – 21",
                 "price": 282
@@ -15385,6 +16653,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
+                },
                 "size": "9 – 18",
                 "price": 26
             },
@@ -15431,6 +16703,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Common",
+                    "ru": "Обычная"
                 },
                 "size": "6 – 12",
                 "price": 30
@@ -15479,6 +16755,10 @@
                     "en": "Year-Round",
                     "ru": "Круглый год"
                 },
+                "rarity": {
+                    "en": "Rare",
+                    "ru": "Редкая"
+                },
                 "size": "20 – 40",
                 "price": 78
             },
@@ -15525,6 +16805,10 @@
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
                 },
                 "size": "31 – 62",
                 "price": 277
@@ -17289,27 +18573,6 @@
                 "fandom",
                 "petithub",
                 "calc"
-            ],
-            "disputes": [
-                {
-                    "field": "name.en",
-                    "alternatives": [
-                        {
-                            "value": "Elsasani",
-                            "sources": [
-                                "ppwiki",
-                                "calc",
-                                "petithub"
-                            ]
-                        },
-                        {
-                            "value": "Esassani",
-                            "sources": [
-                                "fandom"
-                            ]
-                        }
-                    ]
-                }
             ]
         },
         {
