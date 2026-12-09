@@ -52,3 +52,13 @@ From gameta.gg's fish, bug and shore creature pages (English and Russian), used 
 - gameta's tile colours agree with the Common, Rare and Stellar rarity of every critter, and its seasons agree with ours.
 - Kept as they were, with gameta disagreeing: the 4 fish under a waterfall (gameta: rivers), and 7 fish we list in lakes that gameta puts in rivers (Calico Koi, Golden Wonder Killifish, Giant Snakehead, Blackfin Pearlfish, Ropefish, Speckled Peacock Bass, Blue Neon Cichlid).
 - Not added: Giant Bluefin Tuna (gameta: «Гигантский синий тунец», islets, at night). PetitHub lists it only as «Голубой тунец», the Bluefin Tuna's name.
+
+## Data v8 — 2026-12-09
+
+Journey milestones from gameta.gg's neighbor pages (English and Russian), used with the site's permission:
+
+- 11 neighbors now have their Journey (was Isaki and Yunguo): Dorjelang, Harpeno, Heyu, Isaki, Manna, Medowlyn, Msafiri, Nerina, Rebella, Tika and Yunguo. Each has meeting, chats, neighbor requests, gifts and islet landings, plus a track of their own (e.g. Manna's Wing Chun sparring, Nerina's seaside recitals; Heyu has none), with names in English and Russian.
+- Rewards are what the game gives: Footprints (100–400 a milestone, 2,600 in all) and Lucasprouts (10 for each track's last step, 50 in all), in the new `prize` field. The Fandom wiki's numbers (30–200, shown as Dough) are dropped: Isaki's and Yunguo's `reward` is now empty.
+- Isaki's and Yunguo's milestones keep their ids, kinds and counts, so marked progress stays. Three of Isaki's titles follow gameta: Beetle Battle Initiate, Beetle Trainer, Master Battle Beetle Trainer.
+- A neighbor's own track has its name in the new `track` field (e.g. "Crop Garden", «Огород»).
+- No Journey: the 5 main-story characters (none in the game) and Frostia (not on gameta yet).

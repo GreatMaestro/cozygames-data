@@ -1,5 +1,5 @@
 {
-    "dataVersion": 7,
+    "dataVersion": 8,
     "gameId": "petit-planet",
     "updatedAt": "2026-12-09",
     "sources": [
@@ -23241,10 +23241,267 @@
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/6/6f/Dorjelang_icon.png/revision/latest?cb=20261019080956"
                 }
             },
+            "milestones": [
+                {
+                    "id": "m1",
+                    "name": {
+                        "en": "A Chance Encounter",
+                        "ru": "Случайная встреча"
+                    },
+                    "kind": "MEET",
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m2",
+                    "name": {
+                        "en": "Instant Connection",
+                        "ru": "Дружба с первого взгляда"
+                    },
+                    "kind": "CHATS",
+                    "count": 10,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m3",
+                    "name": {
+                        "en": "Share Everything",
+                        "ru": "Говорим обо всём на свете"
+                    },
+                    "kind": "CHATS",
+                    "count": 30,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m4",
+                    "name": {
+                        "en": "Heartfelt Talks",
+                        "ru": "Приятные беседы"
+                    },
+                    "kind": "CHATS",
+                    "count": 50,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m5",
+                    "name": {
+                        "en": "Heart-to-Heart",
+                        "ru": "Искренний разговор"
+                    },
+                    "kind": "CHATS",
+                    "count": 100,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 400
+                    }
+                },
+                {
+                    "id": "m6",
+                    "name": {
+                        "en": "Kindred Spirits",
+                        "ru": "Родственные души"
+                    },
+                    "kind": "CHATS",
+                    "count": 150,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m7",
+                    "name": {
+                        "en": "Glad to Help",
+                        "ru": "Отзывчивость"
+                    },
+                    "kind": "EVENTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m8",
+                    "name": {
+                        "en": "Attentive Helper",
+                        "ru": "Безупречная забота"
+                    },
+                    "kind": "EVENTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m9",
+                    "name": {
+                        "en": "Wholehearted Support",
+                        "ru": "Всем сердцем и душой"
+                    },
+                    "kind": "EVENTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m10",
+                    "name": {
+                        "en": "A Token of Care",
+                        "ru": "Знак внимания"
+                    },
+                    "kind": "GIFTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m11",
+                    "name": {
+                        "en": "A Lovely Touch",
+                        "ru": "Вишенка на торте"
+                    },
+                    "kind": "GIFTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m12",
+                    "name": {
+                        "en": "Made for You",
+                        "ru": "Исполнение желаний"
+                    },
+                    "kind": "GIFTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m13",
+                    "name": {
+                        "en": "A \"Head\" Start",
+                        "ru": "Начало — всему голова"
+                    },
+                    "count": 3,
+                    "requirement": {
+                        "en": "Draw for 3 hats with Dorjelang",
+                        "ru": "Суммарно выберите шляпу у соседа (Дорджеланг) 3 раза"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    },
+                    "track": {
+                        "en": "Hat draws",
+                        "ru": "Розыгрыши шляп"
+                    }
+                },
+                {
+                    "id": "m14",
+                    "name": {
+                        "en": "The \"Head\" Turner",
+                        "ru": "Одна голова хорошо, а две — лучше"
+                    },
+                    "count": 20,
+                    "requirement": {
+                        "en": "Draw for 20 hats with Dorjelang",
+                        "ru": "Суммарно выберите шляпу у соседа (Дорджеланг) 20 раз"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    },
+                    "track": {
+                        "en": "Hat draws",
+                        "ru": "Розыгрыши шляп"
+                    }
+                },
+                {
+                    "id": "m15",
+                    "name": {
+                        "en": "\"Head\" of the Draw",
+                        "ru": "Сколько голов, столько и умов"
+                    },
+                    "count": 50,
+                    "requirement": {
+                        "en": "Draw for 50 hats with Dorjelang",
+                        "ru": "Суммарно выберите шляпу у соседа (Дорджеланг) 50 раз"
+                    },
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    },
+                    "track": {
+                        "en": "Hat draws",
+                        "ru": "Розыгрыши шляп"
+                    }
+                },
+                {
+                    "id": "m16",
+                    "name": {
+                        "en": "Side by Side",
+                        "ru": "Вместе в путь"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 3,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m17",
+                    "name": {
+                        "en": "Step by Step",
+                        "ru": "Шаг за шагом"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m18",
+                    "name": {
+                        "en": "Together as One",
+                        "ru": "Совместные усилия"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                }
+            ],
             "sources": [
                 "fandom",
                 "petithub",
-                "calc"
+                "calc",
+                "gameta"
             ]
         },
         {
@@ -23448,10 +23705,267 @@
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/0/08/Harpeno_icon.png/revision/latest?cb=20261019080957"
                 }
             },
+            "milestones": [
+                {
+                    "id": "m1",
+                    "name": {
+                        "en": "A Chance Encounter",
+                        "ru": "Случайная встреча"
+                    },
+                    "kind": "MEET",
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m2",
+                    "name": {
+                        "en": "Instant Connection",
+                        "ru": "Дружба с первого взгляда"
+                    },
+                    "kind": "CHATS",
+                    "count": 10,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m3",
+                    "name": {
+                        "en": "Share Everything",
+                        "ru": "Говорим обо всём на свете"
+                    },
+                    "kind": "CHATS",
+                    "count": 30,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m4",
+                    "name": {
+                        "en": "Heartfelt Talks",
+                        "ru": "Приятные беседы"
+                    },
+                    "kind": "CHATS",
+                    "count": 50,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m5",
+                    "name": {
+                        "en": "Heart-to-Heart",
+                        "ru": "Искренний разговор"
+                    },
+                    "kind": "CHATS",
+                    "count": 100,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 400
+                    }
+                },
+                {
+                    "id": "m6",
+                    "name": {
+                        "en": "Kindred Spirits",
+                        "ru": "Родственные души"
+                    },
+                    "kind": "CHATS",
+                    "count": 150,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m7",
+                    "name": {
+                        "en": "Glad to Help",
+                        "ru": "Отзывчивость"
+                    },
+                    "kind": "EVENTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m8",
+                    "name": {
+                        "en": "Attentive Helper",
+                        "ru": "Безупречная забота"
+                    },
+                    "kind": "EVENTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m9",
+                    "name": {
+                        "en": "Wholehearted Support",
+                        "ru": "Всем сердцем и душой"
+                    },
+                    "kind": "EVENTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m10",
+                    "name": {
+                        "en": "A Token of Care",
+                        "ru": "Знак внимания"
+                    },
+                    "kind": "GIFTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m11",
+                    "name": {
+                        "en": "A Lovely Touch",
+                        "ru": "Вишенка на торте"
+                    },
+                    "kind": "GIFTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m12",
+                    "name": {
+                        "en": "Made for You",
+                        "ru": "Исполнение желаний"
+                    },
+                    "kind": "GIFTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m13",
+                    "name": {
+                        "en": "Learner Driver",
+                        "ru": "Начинающий гонщик"
+                    },
+                    "count": 3,
+                    "requirement": {
+                        "en": "Answer Harpeno's quiz 3 times",
+                        "ru": "Пройдите 3 викторины с соседом (Харпено)"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    },
+                    "track": {
+                        "en": "Traffic quizzes",
+                        "ru": "Дорожные викторины"
+                    }
+                },
+                {
+                    "id": "m14",
+                    "name": {
+                        "en": "Seasoned Driver",
+                        "ru": "Опытный гонщик"
+                    },
+                    "count": 20,
+                    "requirement": {
+                        "en": "Answer Harpeno's quiz 20 times",
+                        "ru": "Пройдите 20 викторин с соседом (Харпено)"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    },
+                    "track": {
+                        "en": "Traffic quizzes",
+                        "ru": "Дорожные викторины"
+                    }
+                },
+                {
+                    "id": "m15",
+                    "name": {
+                        "en": "Ace Driver",
+                        "ru": "Гонщик-ас"
+                    },
+                    "count": 50,
+                    "requirement": {
+                        "en": "Answer Harpeno's quiz 50 times",
+                        "ru": "Пройдите 50 викторин с соседом (Харпено)"
+                    },
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    },
+                    "track": {
+                        "en": "Traffic quizzes",
+                        "ru": "Дорожные викторины"
+                    }
+                },
+                {
+                    "id": "m16",
+                    "name": {
+                        "en": "Side by Side",
+                        "ru": "Вместе в путь"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 3,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m17",
+                    "name": {
+                        "en": "Step by Step",
+                        "ru": "Шаг за шагом"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m18",
+                    "name": {
+                        "en": "Together as One",
+                        "ru": "Совместные усилия"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                }
+            ],
             "sources": [
                 "fandom",
                 "petithub",
-                "calc"
+                "calc",
+                "gameta"
             ]
         },
         {
@@ -23535,10 +24049,207 @@
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/5/59/Heyu_icon.png/revision/latest?cb=20261019080958"
                 }
             },
+            "milestones": [
+                {
+                    "id": "m1",
+                    "name": {
+                        "en": "A Chance Encounter",
+                        "ru": "Случайная встреча"
+                    },
+                    "kind": "MEET",
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m2",
+                    "name": {
+                        "en": "Instant Connection",
+                        "ru": "Дружба с первого взгляда"
+                    },
+                    "kind": "CHATS",
+                    "count": 10,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m3",
+                    "name": {
+                        "en": "Share Everything",
+                        "ru": "Говорим обо всём на свете"
+                    },
+                    "kind": "CHATS",
+                    "count": 30,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m4",
+                    "name": {
+                        "en": "Heartfelt Talks",
+                        "ru": "Приятные беседы"
+                    },
+                    "kind": "CHATS",
+                    "count": 50,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m5",
+                    "name": {
+                        "en": "Heart-to-Heart",
+                        "ru": "Искренний разговор"
+                    },
+                    "kind": "CHATS",
+                    "count": 100,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 400
+                    }
+                },
+                {
+                    "id": "m6",
+                    "name": {
+                        "en": "Kindred Spirits",
+                        "ru": "Родственные души"
+                    },
+                    "kind": "CHATS",
+                    "count": 150,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m7",
+                    "name": {
+                        "en": "Glad to Help",
+                        "ru": "Отзывчивость"
+                    },
+                    "kind": "EVENTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m8",
+                    "name": {
+                        "en": "Attentive Helper",
+                        "ru": "Безупречная забота"
+                    },
+                    "kind": "EVENTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m9",
+                    "name": {
+                        "en": "Wholehearted Support",
+                        "ru": "Всем сердцем и душой"
+                    },
+                    "kind": "EVENTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m10",
+                    "name": {
+                        "en": "A Token of Care",
+                        "ru": "Знак внимания"
+                    },
+                    "kind": "GIFTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m11",
+                    "name": {
+                        "en": "A Lovely Touch",
+                        "ru": "Вишенка на торте"
+                    },
+                    "kind": "GIFTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m12",
+                    "name": {
+                        "en": "Made for You",
+                        "ru": "Исполнение желаний"
+                    },
+                    "kind": "GIFTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m13",
+                    "name": {
+                        "en": "Side by Side",
+                        "ru": "Вместе в путь"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 3,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m14",
+                    "name": {
+                        "en": "Step by Step",
+                        "ru": "Шаг за шагом"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m15",
+                    "name": {
+                        "en": "Together as One",
+                        "ru": "Совместные усилия"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                }
+            ],
             "sources": [
                 "fandom",
                 "petithub",
-                "calc"
+                "calc",
+                "gameta"
             ]
         },
         {
@@ -23630,169 +24341,242 @@
                 {
                     "id": "m1",
                     "name": {
-                        "en": "A Chance Encounter"
+                        "en": "A Chance Encounter",
+                        "ru": "Случайная встреча"
                     },
                     "kind": "MEET",
-                    "reward": 30
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
                 },
                 {
                     "id": "m2",
                     "name": {
-                        "en": "Instant Connection"
+                        "en": "Instant Connection",
+                        "ru": "Дружба с первого взгляда"
                     },
                     "kind": "CHATS",
                     "count": 10,
-                    "reward": 30
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
                 },
                 {
                     "id": "m3",
                     "name": {
-                        "en": "Share Everything"
+                        "en": "Share Everything",
+                        "ru": "Говорим обо всём на свете"
                     },
                     "kind": "CHATS",
                     "count": 30,
-                    "reward": 50
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
                 },
                 {
                     "id": "m4",
                     "name": {
-                        "en": "Heartfelt Talks"
+                        "en": "Heartfelt Talks",
+                        "ru": "Приятные беседы"
                     },
                     "kind": "CHATS",
                     "count": 50,
-                    "reward": 50
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
                 },
                 {
                     "id": "m5",
                     "name": {
-                        "en": "Heart-to-Heart"
+                        "en": "Heart-to-Heart",
+                        "ru": "Искренний разговор"
                     },
                     "kind": "CHATS",
                     "count": 100,
-                    "reward": 50
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 400
+                    }
                 },
                 {
                     "id": "m6",
                     "name": {
-                        "en": "Kindred Spirits"
+                        "en": "Kindred Spirits",
+                        "ru": "Родственные души"
                     },
                     "kind": "CHATS",
                     "count": 150,
-                    "reward": 100
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
                 },
                 {
                     "id": "m7",
                     "name": {
-                        "en": "Glad to Help"
+                        "en": "Glad to Help",
+                        "ru": "Отзывчивость"
                     },
                     "kind": "EVENTS",
                     "count": 2,
-                    "reward": 50
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
                 },
                 {
                     "id": "m8",
                     "name": {
-                        "en": "Attentive Helper"
+                        "en": "Attentive Helper",
+                        "ru": "Безупречная забота"
                     },
                     "kind": "EVENTS",
                     "count": 20,
-                    "reward": 150
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
                 },
                 {
                     "id": "m9",
                     "name": {
-                        "en": "Wholehearted Support"
+                        "en": "Wholehearted Support",
+                        "ru": "Всем сердцем и душой"
                     },
                     "kind": "EVENTS",
                     "count": 50,
-                    "reward": 200
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
                 },
                 {
                     "id": "m10",
                     "name": {
-                        "en": "A Token of Care"
+                        "en": "A Token of Care",
+                        "ru": "Знак внимания"
                     },
                     "kind": "GIFTS",
                     "count": 2,
-                    "reward": 50
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
                 },
                 {
                     "id": "m11",
                     "name": {
-                        "en": "A Lovely Touch"
+                        "en": "A Lovely Touch",
+                        "ru": "Вишенка на торте"
                     },
                     "kind": "GIFTS",
                     "count": 20,
-                    "reward": 150
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
                 },
                 {
                     "id": "m12",
                     "name": {
-                        "en": "Made for You"
+                        "en": "Made for You",
+                        "ru": "Исполнение желаний"
                     },
                     "kind": "GIFTS",
                     "count": 50,
-                    "reward": 200
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
                 },
                 {
                     "id": "m13",
                     "name": {
-                        "en": "Beetle Battle Initiative"
+                        "en": "Beetle Battle Initiate",
+                        "ru": "Восходящая звезда жучиных битв"
                     },
                     "kind": "BATTLES",
                     "count": 3,
-                    "reward": 30
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
                 },
                 {
                     "id": "m14",
                     "name": {
-                        "en": "Beetle Battle Trainer"
+                        "en": "Beetle Trainer",
+                        "ru": "Жучиный тренер"
                     },
                     "kind": "BATTLES",
                     "count": 20,
-                    "reward": 100
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
                 },
                 {
                     "id": "m15",
                     "name": {
-                        "en": "Master Beetle Battle Trainer"
+                        "en": "Master Battle Beetle Trainer",
+                        "ru": "Мастер-тренер жучиных битв"
                     },
                     "kind": "BATTLES",
                     "count": 50,
-                    "reward": 200
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
                 },
                 {
                     "id": "m16",
                     "name": {
-                        "en": "Side by Side"
+                        "en": "Side by Side",
+                        "ru": "Вместе в путь"
                     },
                     "kind": "VOYAGES",
                     "count": 3,
-                    "reward": 100
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
                 },
                 {
                     "id": "m17",
                     "name": {
-                        "en": "Step by Step"
+                        "en": "Step by Step",
+                        "ru": "Шаг за шагом"
                     },
                     "kind": "VOYAGES",
                     "count": 20,
-                    "reward": 150
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
                 },
                 {
                     "id": "m18",
                     "name": {
-                        "en": "Together as One"
+                        "en": "Together as One",
+                        "ru": "Совместные усилия"
                     },
                     "kind": "VOYAGES",
                     "count": 50,
-                    "reward": 200
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
                 }
             ],
             "sources": [
                 "fandom",
                 "petithub",
-                "calc"
+                "calc",
+                "gameta"
             ]
         },
         {
@@ -23869,10 +24653,267 @@
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/2/29/Manna_icon.png/revision/latest?cb=20261019081000"
                 }
             },
+            "milestones": [
+                {
+                    "id": "m1",
+                    "name": {
+                        "en": "A Chance Encounter",
+                        "ru": "Случайная встреча"
+                    },
+                    "kind": "MEET",
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m2",
+                    "name": {
+                        "en": "Instant Connection",
+                        "ru": "Дружба с первого взгляда"
+                    },
+                    "kind": "CHATS",
+                    "count": 10,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m3",
+                    "name": {
+                        "en": "Share Everything",
+                        "ru": "Говорим обо всём на свете"
+                    },
+                    "kind": "CHATS",
+                    "count": 30,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m4",
+                    "name": {
+                        "en": "Heartfelt Talks",
+                        "ru": "Приятные беседы"
+                    },
+                    "kind": "CHATS",
+                    "count": 50,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m5",
+                    "name": {
+                        "en": "Heart-to-Heart",
+                        "ru": "Искренний разговор"
+                    },
+                    "kind": "CHATS",
+                    "count": 100,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 400
+                    }
+                },
+                {
+                    "id": "m6",
+                    "name": {
+                        "en": "Kindred Spirits",
+                        "ru": "Родственные души"
+                    },
+                    "kind": "CHATS",
+                    "count": 150,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m7",
+                    "name": {
+                        "en": "Glad to Help",
+                        "ru": "Отзывчивость"
+                    },
+                    "kind": "EVENTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m8",
+                    "name": {
+                        "en": "Attentive Helper",
+                        "ru": "Безупречная забота"
+                    },
+                    "kind": "EVENTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m9",
+                    "name": {
+                        "en": "Wholehearted Support",
+                        "ru": "Всем сердцем и душой"
+                    },
+                    "kind": "EVENTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m10",
+                    "name": {
+                        "en": "A Token of Care",
+                        "ru": "Знак внимания"
+                    },
+                    "kind": "GIFTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m11",
+                    "name": {
+                        "en": "A Lovely Touch",
+                        "ru": "Вишенка на торте"
+                    },
+                    "kind": "GIFTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m12",
+                    "name": {
+                        "en": "Made for You",
+                        "ru": "Исполнение желаний"
+                    },
+                    "kind": "GIFTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m13",
+                    "name": {
+                        "en": "Martial Arts Novice",
+                        "ru": "Основы боевых искусств"
+                    },
+                    "count": 3,
+                    "requirement": {
+                        "en": "Spar in Wing Chun with Manna 3 times",
+                        "ru": "Завершите 3 спарринга по Вин-Чун с соседом (Манна)"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    },
+                    "track": {
+                        "en": "Wing Chun sparring",
+                        "ru": "Спарринг по Вин-Чун"
+                    }
+                },
+                {
+                    "id": "m14",
+                    "name": {
+                        "en": "Respected Master",
+                        "ru": "Признанный мастер"
+                    },
+                    "count": 20,
+                    "requirement": {
+                        "en": "Spar in Wing Chun with Manna 20 times",
+                        "ru": "Завершите 20 спаррингов по Вин-Чун с соседом (Манна)"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    },
+                    "track": {
+                        "en": "Wing Chun sparring",
+                        "ru": "Спарринг по Вин-Чун"
+                    }
+                },
+                {
+                    "id": "m15",
+                    "name": {
+                        "en": "Living Legend",
+                        "ru": "Живая легенда"
+                    },
+                    "count": 50,
+                    "requirement": {
+                        "en": "Spar in Wing Chun with Manna 50 times",
+                        "ru": "Завершите 50 спаррингов по Вин-Чун с соседом (Манна)"
+                    },
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    },
+                    "track": {
+                        "en": "Wing Chun sparring",
+                        "ru": "Спарринг по Вин-Чун"
+                    }
+                },
+                {
+                    "id": "m16",
+                    "name": {
+                        "en": "Side by Side",
+                        "ru": "Вместе в путь"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 3,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m17",
+                    "name": {
+                        "en": "Step by Step",
+                        "ru": "Шаг за шагом"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m18",
+                    "name": {
+                        "en": "Together as One",
+                        "ru": "Совместные усилия"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                }
+            ],
             "sources": [
                 "fandom",
                 "petithub",
-                "calc"
+                "calc",
+                "gameta"
             ]
         },
         {
@@ -23964,10 +25005,267 @@
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/1/19/Medowlyn_icon.png/revision/latest?cb=20261019081001"
                 }
             },
+            "milestones": [
+                {
+                    "id": "m1",
+                    "name": {
+                        "en": "A Chance Encounter",
+                        "ru": "Случайная встреча"
+                    },
+                    "kind": "MEET",
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m2",
+                    "name": {
+                        "en": "Instant Connection",
+                        "ru": "Дружба с первого взгляда"
+                    },
+                    "kind": "CHATS",
+                    "count": 10,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m3",
+                    "name": {
+                        "en": "Share Everything",
+                        "ru": "Говорим обо всём на свете"
+                    },
+                    "kind": "CHATS",
+                    "count": 30,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m4",
+                    "name": {
+                        "en": "Heartfelt Talks",
+                        "ru": "Приятные беседы"
+                    },
+                    "kind": "CHATS",
+                    "count": 50,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m5",
+                    "name": {
+                        "en": "Heart-to-Heart",
+                        "ru": "Искренний разговор"
+                    },
+                    "kind": "CHATS",
+                    "count": 100,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 400
+                    }
+                },
+                {
+                    "id": "m6",
+                    "name": {
+                        "en": "Kindred Spirits",
+                        "ru": "Родственные души"
+                    },
+                    "kind": "CHATS",
+                    "count": 150,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m7",
+                    "name": {
+                        "en": "Glad to Help",
+                        "ru": "Отзывчивость"
+                    },
+                    "kind": "EVENTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m8",
+                    "name": {
+                        "en": "Attentive Helper",
+                        "ru": "Безупречная забота"
+                    },
+                    "kind": "EVENTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m9",
+                    "name": {
+                        "en": "Wholehearted Support",
+                        "ru": "Всем сердцем и душой"
+                    },
+                    "kind": "EVENTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m10",
+                    "name": {
+                        "en": "A Token of Care",
+                        "ru": "Знак внимания"
+                    },
+                    "kind": "GIFTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m11",
+                    "name": {
+                        "en": "A Lovely Touch",
+                        "ru": "Вишенка на торте"
+                    },
+                    "kind": "GIFTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m12",
+                    "name": {
+                        "en": "Made for You",
+                        "ru": "Исполнение желаний"
+                    },
+                    "kind": "GIFTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m13",
+                    "name": {
+                        "en": "A Floofy Gift",
+                        "ru": "Пушистый дар"
+                    },
+                    "count": 3,
+                    "requirement": {
+                        "en": "Exchange 3 plushies from Medowlyn",
+                        "ru": "Получите у соседа (Мэдоулин) 3 игрушки"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    },
+                    "track": {
+                        "en": "Plushies",
+                        "ru": "Маленькие игрушки"
+                    }
+                },
+                {
+                    "id": "m14",
+                    "name": {
+                        "en": "Floofalicious Gestures",
+                        "ru": "Пушистая забота"
+                    },
+                    "count": 20,
+                    "requirement": {
+                        "en": "Exchange 20 plushies from Medowlyn",
+                        "ru": "Получите у соседа (Мэдоулин) 20 игрушек"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    },
+                    "track": {
+                        "en": "Plushies",
+                        "ru": "Маленькие игрушки"
+                    }
+                },
+                {
+                    "id": "m15",
+                    "name": {
+                        "en": "Good Times With Plushies",
+                        "ru": "Игрушечный рай"
+                    },
+                    "count": 50,
+                    "requirement": {
+                        "en": "Exchange 50 plushies from Medowlyn",
+                        "ru": "Получите у соседа (Мэдоулин) 50 игрушек"
+                    },
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    },
+                    "track": {
+                        "en": "Plushies",
+                        "ru": "Маленькие игрушки"
+                    }
+                },
+                {
+                    "id": "m16",
+                    "name": {
+                        "en": "Side by Side",
+                        "ru": "Вместе в путь"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 3,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m17",
+                    "name": {
+                        "en": "Step by Step",
+                        "ru": "Шаг за шагом"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m18",
+                    "name": {
+                        "en": "Together as One",
+                        "ru": "Совместные усилия"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                }
+            ],
             "sources": [
                 "fandom",
                 "petithub",
-                "calc"
+                "calc",
+                "gameta"
             ]
         },
         {
@@ -24104,10 +25402,267 @@
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/7/7c/Msafiri_icon.png/revision/latest?cb=20261019081002"
                 }
             },
+            "milestones": [
+                {
+                    "id": "m1",
+                    "name": {
+                        "en": "A Chance Encounter",
+                        "ru": "Случайная встреча"
+                    },
+                    "kind": "MEET",
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m2",
+                    "name": {
+                        "en": "Instant Connection",
+                        "ru": "Дружба с первого взгляда"
+                    },
+                    "kind": "CHATS",
+                    "count": 10,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m3",
+                    "name": {
+                        "en": "Share Everything",
+                        "ru": "Говорим обо всём на свете"
+                    },
+                    "kind": "CHATS",
+                    "count": 30,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m4",
+                    "name": {
+                        "en": "Heartfelt Talks",
+                        "ru": "Приятные беседы"
+                    },
+                    "kind": "CHATS",
+                    "count": 50,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m5",
+                    "name": {
+                        "en": "Heart-to-Heart",
+                        "ru": "Искренний разговор"
+                    },
+                    "kind": "CHATS",
+                    "count": 100,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 400
+                    }
+                },
+                {
+                    "id": "m6",
+                    "name": {
+                        "en": "Kindred Spirits",
+                        "ru": "Родственные души"
+                    },
+                    "kind": "CHATS",
+                    "count": 150,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m7",
+                    "name": {
+                        "en": "Glad to Help",
+                        "ru": "Отзывчивость"
+                    },
+                    "kind": "EVENTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m8",
+                    "name": {
+                        "en": "Attentive Helper",
+                        "ru": "Безупречная забота"
+                    },
+                    "kind": "EVENTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m9",
+                    "name": {
+                        "en": "Wholehearted Support",
+                        "ru": "Всем сердцем и душой"
+                    },
+                    "kind": "EVENTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m10",
+                    "name": {
+                        "en": "A Token of Care",
+                        "ru": "Знак внимания"
+                    },
+                    "kind": "GIFTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m11",
+                    "name": {
+                        "en": "A Lovely Touch",
+                        "ru": "Вишенка на торте"
+                    },
+                    "kind": "GIFTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m12",
+                    "name": {
+                        "en": "Made for You",
+                        "ru": "Исполнение желаний"
+                    },
+                    "kind": "GIFTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m13",
+                    "name": {
+                        "en": "Backpacker",
+                        "ru": "Турист"
+                    },
+                    "count": 3,
+                    "requirement": {
+                        "en": "Complete 3 expeditions with Msafiri",
+                        "ru": "Завершите вместе с соседом (Мсафири) 3 экспедиции"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    },
+                    "track": {
+                        "en": "Expeditions",
+                        "ru": "«Исследовательское путешествие»"
+                    }
+                },
+                {
+                    "id": "m14",
+                    "name": {
+                        "en": "Pathfinder",
+                        "ru": "Любитель активного отдыха"
+                    },
+                    "count": 20,
+                    "requirement": {
+                        "en": "Complete 20 expeditions with Msafiri",
+                        "ru": "Завершите вместе с соседом (Мсафири) 20 экспедиций"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    },
+                    "track": {
+                        "en": "Expeditions",
+                        "ru": "«Исследовательское путешествие»"
+                    }
+                },
+                {
+                    "id": "m15",
+                    "name": {
+                        "en": "Explorer",
+                        "ru": "Экспедиция"
+                    },
+                    "count": 50,
+                    "requirement": {
+                        "en": "Complete 50 expeditions with Msafiri",
+                        "ru": "Завершите вместе с соседом (Мсафири) 50 экспедиций"
+                    },
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    },
+                    "track": {
+                        "en": "Expeditions",
+                        "ru": "«Исследовательское путешествие»"
+                    }
+                },
+                {
+                    "id": "m16",
+                    "name": {
+                        "en": "Side by Side",
+                        "ru": "Вместе в путь"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 3,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m17",
+                    "name": {
+                        "en": "Step by Step",
+                        "ru": "Шаг за шагом"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m18",
+                    "name": {
+                        "en": "Together as One",
+                        "ru": "Совместные усилия"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                }
+            ],
             "sources": [
                 "fandom",
                 "petithub",
-                "calc"
+                "calc",
+                "gameta"
             ]
         },
         {
@@ -24174,9 +25729,266 @@
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/8/83/Nerina.webp/revision/latest?cb=20261008104220"
                 }
             },
+            "milestones": [
+                {
+                    "id": "m1",
+                    "name": {
+                        "en": "A Chance Encounter",
+                        "ru": "Случайная встреча"
+                    },
+                    "kind": "MEET",
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m2",
+                    "name": {
+                        "en": "Instant Connection",
+                        "ru": "Дружба с первого взгляда"
+                    },
+                    "kind": "CHATS",
+                    "count": 10,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m3",
+                    "name": {
+                        "en": "Share Everything",
+                        "ru": "Говорим обо всём на свете"
+                    },
+                    "kind": "CHATS",
+                    "count": 30,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m4",
+                    "name": {
+                        "en": "Heartfelt Talks",
+                        "ru": "Приятные беседы"
+                    },
+                    "kind": "CHATS",
+                    "count": 50,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m5",
+                    "name": {
+                        "en": "Heart-to-Heart",
+                        "ru": "Искренний разговор"
+                    },
+                    "kind": "CHATS",
+                    "count": 100,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 400
+                    }
+                },
+                {
+                    "id": "m6",
+                    "name": {
+                        "en": "Kindred Spirits",
+                        "ru": "Родственные души"
+                    },
+                    "kind": "CHATS",
+                    "count": 150,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m7",
+                    "name": {
+                        "en": "Glad to Help",
+                        "ru": "Отзывчивость"
+                    },
+                    "kind": "EVENTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m8",
+                    "name": {
+                        "en": "Attentive Helper",
+                        "ru": "Безупречная забота"
+                    },
+                    "kind": "EVENTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m9",
+                    "name": {
+                        "en": "Wholehearted Support",
+                        "ru": "Всем сердцем и душой"
+                    },
+                    "kind": "EVENTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m10",
+                    "name": {
+                        "en": "A Token of Care",
+                        "ru": "Знак внимания"
+                    },
+                    "kind": "GIFTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m11",
+                    "name": {
+                        "en": "A Lovely Touch",
+                        "ru": "Вишенка на торте"
+                    },
+                    "kind": "GIFTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m12",
+                    "name": {
+                        "en": "Made for You",
+                        "ru": "Исполнение желаний"
+                    },
+                    "kind": "GIFTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m13",
+                    "name": {
+                        "en": "Recital Enthusiast",
+                        "ru": "Любитель концертов"
+                    },
+                    "count": 3,
+                    "requirement": {
+                        "en": "Ask Nerina to hold a total of 3 seaside recitals",
+                        "ru": "Попросите провести сольный концерт у моря 3 раза (сосед: Нерина)."
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    },
+                    "track": {
+                        "en": "Seaside recitals",
+                        "ru": "Концерты у моря"
+                    }
+                },
+                {
+                    "id": "m14",
+                    "name": {
+                        "en": "Recital Superfan",
+                        "ru": "Меломан"
+                    },
+                    "count": 20,
+                    "requirement": {
+                        "en": "Ask Nerina to hold a total of 20 seaside recitals",
+                        "ru": "Попросите провести сольный концерт у моря 20 раз (сосед: Нерина)."
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    },
+                    "track": {
+                        "en": "Seaside recitals",
+                        "ru": "Концерты у моря"
+                    }
+                },
+                {
+                    "id": "m15",
+                    "name": {
+                        "en": "Recital Connoisseur",
+                        "ru": "Знаток концертов"
+                    },
+                    "count": 50,
+                    "requirement": {
+                        "en": "Ask Nerina to hold a total of 50 seaside recitals",
+                        "ru": "Попросите провести сольный концерт у моря 50 раз (сосед: Нерина)."
+                    },
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    },
+                    "track": {
+                        "en": "Seaside recitals",
+                        "ru": "Концерты у моря"
+                    }
+                },
+                {
+                    "id": "m16",
+                    "name": {
+                        "en": "Side by Side",
+                        "ru": "Вместе в путь"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 3,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m17",
+                    "name": {
+                        "en": "Step by Step",
+                        "ru": "Шаг за шагом"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m18",
+                    "name": {
+                        "en": "Together as One",
+                        "ru": "Совместные усилия"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                }
+            ],
             "sources": [
                 "fandom",
-                "petithub"
+                "petithub",
+                "gameta"
             ]
         },
         {
@@ -24260,10 +26072,267 @@
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/7/7a/Rebella_icon.png/revision/latest?cb=20261019081002"
                 }
             },
+            "milestones": [
+                {
+                    "id": "m1",
+                    "name": {
+                        "en": "A Chance Encounter",
+                        "ru": "Случайная встреча"
+                    },
+                    "kind": "MEET",
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m2",
+                    "name": {
+                        "en": "Instant Connection",
+                        "ru": "Дружба с первого взгляда"
+                    },
+                    "kind": "CHATS",
+                    "count": 10,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m3",
+                    "name": {
+                        "en": "Share Everything",
+                        "ru": "Говорим обо всём на свете"
+                    },
+                    "kind": "CHATS",
+                    "count": 30,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m4",
+                    "name": {
+                        "en": "Heartfelt Talks",
+                        "ru": "Приятные беседы"
+                    },
+                    "kind": "CHATS",
+                    "count": 50,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m5",
+                    "name": {
+                        "en": "Heart-to-Heart",
+                        "ru": "Искренний разговор"
+                    },
+                    "kind": "CHATS",
+                    "count": 100,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 400
+                    }
+                },
+                {
+                    "id": "m6",
+                    "name": {
+                        "en": "Kindred Spirits",
+                        "ru": "Родственные души"
+                    },
+                    "kind": "CHATS",
+                    "count": 150,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m7",
+                    "name": {
+                        "en": "Glad to Help",
+                        "ru": "Отзывчивость"
+                    },
+                    "kind": "EVENTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m8",
+                    "name": {
+                        "en": "Attentive Helper",
+                        "ru": "Безупречная забота"
+                    },
+                    "kind": "EVENTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m9",
+                    "name": {
+                        "en": "Wholehearted Support",
+                        "ru": "Всем сердцем и душой"
+                    },
+                    "kind": "EVENTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m10",
+                    "name": {
+                        "en": "A Token of Care",
+                        "ru": "Знак внимания"
+                    },
+                    "kind": "GIFTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m11",
+                    "name": {
+                        "en": "A Lovely Touch",
+                        "ru": "Вишенка на торте"
+                    },
+                    "kind": "GIFTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m12",
+                    "name": {
+                        "en": "Made for You",
+                        "ru": "Исполнение желаний"
+                    },
+                    "kind": "GIFTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m13",
+                    "name": {
+                        "en": "Humble Ore-rigins",
+                        "ru": "Основы поиска р-р-руд"
+                    },
+                    "count": 3,
+                    "requirement": {
+                        "en": "Crack open 3 stones with Rebella",
+                        "ru": "Расколите камни с соседом (Ребелла) 3 раза"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    },
+                    "track": {
+                        "en": "Stone cracking",
+                        "ru": "Раскол камней"
+                    }
+                },
+                {
+                    "id": "m14",
+                    "name": {
+                        "en": "Ore-sized Ambitions",
+                        "ru": "Грр-р-анит горных наук"
+                    },
+                    "count": 20,
+                    "requirement": {
+                        "en": "Crack open 20 stones with Rebella",
+                        "ru": "Расколите камни с соседом (Ребелла) 20 раз"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    },
+                    "track": {
+                        "en": "Stone cracking",
+                        "ru": "Раскол камней"
+                    }
+                },
+                {
+                    "id": "m15",
+                    "name": {
+                        "en": "Nature's Ore-naments",
+                        "ru": "Пр-р-р-иродный гений"
+                    },
+                    "count": 50,
+                    "requirement": {
+                        "en": "Crack open 50 stones with Rebella",
+                        "ru": "Расколите камни с соседом (Ребелла) 50 раз"
+                    },
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    },
+                    "track": {
+                        "en": "Stone cracking",
+                        "ru": "Раскол камней"
+                    }
+                },
+                {
+                    "id": "m16",
+                    "name": {
+                        "en": "Side by Side",
+                        "ru": "Вместе в путь"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 3,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m17",
+                    "name": {
+                        "en": "Step by Step",
+                        "ru": "Шаг за шагом"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m18",
+                    "name": {
+                        "en": "Together as One",
+                        "ru": "Совместные усилия"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                }
+            ],
             "sources": [
                 "fandom",
                 "petithub",
-                "calc"
+                "calc",
+                "gameta"
             ]
         },
         {
@@ -24354,10 +26423,267 @@
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/9/94/Tika_icon.png/revision/latest?cb=20261019081003"
                 }
             },
+            "milestones": [
+                {
+                    "id": "m1",
+                    "name": {
+                        "en": "A Chance Encounter",
+                        "ru": "Случайная встреча"
+                    },
+                    "kind": "MEET",
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m2",
+                    "name": {
+                        "en": "Instant Connection",
+                        "ru": "Дружба с первого взгляда"
+                    },
+                    "kind": "CHATS",
+                    "count": 10,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m3",
+                    "name": {
+                        "en": "Share Everything",
+                        "ru": "Говорим обо всём на свете"
+                    },
+                    "kind": "CHATS",
+                    "count": 30,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m4",
+                    "name": {
+                        "en": "Heartfelt Talks",
+                        "ru": "Приятные беседы"
+                    },
+                    "kind": "CHATS",
+                    "count": 50,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
+                },
+                {
+                    "id": "m5",
+                    "name": {
+                        "en": "Heart-to-Heart",
+                        "ru": "Искренний разговор"
+                    },
+                    "kind": "CHATS",
+                    "count": 100,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 400
+                    }
+                },
+                {
+                    "id": "m6",
+                    "name": {
+                        "en": "Kindred Spirits",
+                        "ru": "Родственные души"
+                    },
+                    "kind": "CHATS",
+                    "count": 150,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m7",
+                    "name": {
+                        "en": "Glad to Help",
+                        "ru": "Отзывчивость"
+                    },
+                    "kind": "EVENTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m8",
+                    "name": {
+                        "en": "Attentive Helper",
+                        "ru": "Безупречная забота"
+                    },
+                    "kind": "EVENTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m9",
+                    "name": {
+                        "en": "Wholehearted Support",
+                        "ru": "Всем сердцем и душой"
+                    },
+                    "kind": "EVENTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m10",
+                    "name": {
+                        "en": "A Token of Care",
+                        "ru": "Знак внимания"
+                    },
+                    "kind": "GIFTS",
+                    "count": 2,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m11",
+                    "name": {
+                        "en": "A Lovely Touch",
+                        "ru": "Вишенка на торте"
+                    },
+                    "kind": "GIFTS",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m12",
+                    "name": {
+                        "en": "Made for You",
+                        "ru": "Исполнение желаний"
+                    },
+                    "kind": "GIFTS",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                },
+                {
+                    "id": "m13",
+                    "name": {
+                        "en": "Weeding Class Beginner",
+                        "ru": "Новичок прополки"
+                    },
+                    "count": 50,
+                    "requirement": {
+                        "en": "Collect a total of 50 clumps of Wildgrass from Tika's Wildgrass Box",
+                        "ru": "Возьмите 50 кустиков дикой травы из ящика для прополки (сосед: Тика)"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    },
+                    "track": {
+                        "en": "Wildgrass",
+                        "ru": "Дикая трава"
+                    }
+                },
+                {
+                    "id": "m14",
+                    "name": {
+                        "en": "Weeding Class Top Student",
+                        "ru": "Отличник прополки"
+                    },
+                    "count": 150,
+                    "requirement": {
+                        "en": "Collect a total of 150 clumps of Wildgrass from Tika's Wildgrass Box",
+                        "ru": "Возьмите 150 кустиков дикой травы из ящика для прополки (сосед: Тика)"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    },
+                    "track": {
+                        "en": "Wildgrass",
+                        "ru": "Дикая трава"
+                    }
+                },
+                {
+                    "id": "m15",
+                    "name": {
+                        "en": "Weeding Class Scholar",
+                        "ru": "Эксперт по прополке"
+                    },
+                    "count": 300,
+                    "requirement": {
+                        "en": "Collect a total of 300 clumps of Wildgrass from Tika's Wildgrass Box",
+                        "ru": "Возьмите 300 кустиков дикой травы из ящика для прополки (сосед: Тика)"
+                    },
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    },
+                    "track": {
+                        "en": "Wildgrass",
+                        "ru": "Дикая трава"
+                    }
+                },
+                {
+                    "id": "m16",
+                    "name": {
+                        "en": "Side by Side",
+                        "ru": "Вместе в путь"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 3,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
+                },
+                {
+                    "id": "m17",
+                    "name": {
+                        "en": "Step by Step",
+                        "ru": "Шаг за шагом"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 20,
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
+                },
+                {
+                    "id": "m18",
+                    "name": {
+                        "en": "Together as One",
+                        "ru": "Совместные усилия"
+                    },
+                    "kind": "VOYAGES",
+                    "count": 50,
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
+                }
+            ],
             "sources": [
                 "fandom",
                 "petithub",
-                "calc"
+                "calc",
+                "gameta"
             ],
             "disputes": [
                 {
@@ -24493,175 +26819,263 @@
                 {
                     "id": "m1",
                     "name": {
-                        "en": "A Chance Encounter"
+                        "en": "A Chance Encounter",
+                        "ru": "Случайная встреча"
                     },
                     "kind": "MEET",
-                    "reward": 30
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
                 },
                 {
                     "id": "m2",
                     "name": {
-                        "en": "Instant Connection"
+                        "en": "Instant Connection",
+                        "ru": "Дружба с первого взгляда"
                     },
                     "kind": "CHATS",
                     "count": 10,
-                    "reward": 30
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
                 },
                 {
                     "id": "m3",
                     "name": {
-                        "en": "Share Everything"
+                        "en": "Share Everything",
+                        "ru": "Говорим обо всём на свете"
                     },
                     "kind": "CHATS",
                     "count": 30,
-                    "reward": 50
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
                 },
                 {
                     "id": "m4",
                     "name": {
-                        "en": "Heartfelt Talks"
+                        "en": "Heartfelt Talks",
+                        "ru": "Приятные беседы"
                     },
                     "kind": "CHATS",
                     "count": 50,
-                    "reward": 50
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 200
+                    }
                 },
                 {
                     "id": "m5",
                     "name": {
-                        "en": "Heart-to-Heart"
+                        "en": "Heart-to-Heart",
+                        "ru": "Искренний разговор"
                     },
                     "kind": "CHATS",
                     "count": 100,
-                    "reward": 50
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 400
+                    }
                 },
                 {
                     "id": "m6",
                     "name": {
-                        "en": "Kindred Spirits"
+                        "en": "Kindred Spirits",
+                        "ru": "Родственные души"
                     },
                     "kind": "CHATS",
                     "count": 150,
-                    "reward": 100
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
                 },
                 {
                     "id": "m7",
                     "name": {
-                        "en": "Glad to Help"
+                        "en": "Glad to Help",
+                        "ru": "Отзывчивость"
                     },
                     "kind": "EVENTS",
                     "count": 2,
-                    "reward": 50
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
                 },
                 {
                     "id": "m8",
                     "name": {
-                        "en": "Attentive Helper"
+                        "en": "Attentive Helper",
+                        "ru": "Безупречная забота"
                     },
                     "kind": "EVENTS",
                     "count": 20,
-                    "reward": 150
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
                 },
                 {
                     "id": "m9",
                     "name": {
-                        "en": "Wholehearted Support"
+                        "en": "Wholehearted Support",
+                        "ru": "Всем сердцем и душой"
                     },
                     "kind": "EVENTS",
                     "count": 50,
-                    "reward": 200
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
                 },
                 {
                     "id": "m10",
                     "name": {
-                        "en": "A Token of Care"
+                        "en": "A Token of Care",
+                        "ru": "Знак внимания"
                     },
                     "kind": "GIFTS",
                     "count": 2,
-                    "reward": 50
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
                 },
                 {
                     "id": "m11",
                     "name": {
-                        "en": "A Lovely Touch"
+                        "en": "A Lovely Touch",
+                        "ru": "Вишенка на торте"
                     },
                     "kind": "GIFTS",
                     "count": 20,
-                    "reward": 150
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
                 },
                 {
                     "id": "m12",
                     "name": {
-                        "en": "Made for You"
+                        "en": "Made for You",
+                        "ru": "Исполнение желаний"
                     },
                     "kind": "GIFTS",
                     "count": 50,
-                    "reward": 200
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
                 },
                 {
                     "id": "m13",
                     "name": {
-                        "en": "Green Thumb"
+                        "en": "Green Thumb",
+                        "ru": "Честный труд"
                     },
                     "count": 10,
-                    "reward": 30,
                     "requirement": {
-                        "en": "Harvest 10 crops in Yunguo's Crop Garden"
+                        "en": "Harvest 10 crops in Yunguo's Crop Garden",
+                        "ru": "Соберите урожай в огороде (сосед: Юньго) 10 раз"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    },
+                    "track": {
+                        "en": "Crop Garden",
+                        "ru": "Огород"
                     }
                 },
                 {
                     "id": "m14",
                     "name": {
-                        "en": "Fruitful Bounty"
+                        "en": "Fruitful Bounty",
+                        "ru": "Богатый урожай"
                     },
                     "count": 50,
-                    "reward": 100,
                     "requirement": {
-                        "en": "Harvest 50 crops in Yunguo's Crop Garden"
+                        "en": "Harvest 50 crops in Yunguo's Crop Garden",
+                        "ru": "Соберите урожай в огороде (сосед: Юньго) 50 раз"
+                    },
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    },
+                    "track": {
+                        "en": "Crop Garden",
+                        "ru": "Огород"
                     }
                 },
                 {
                     "id": "m15",
                     "name": {
-                        "en": "Bumper Harvest"
+                        "en": "Bumper Harvest",
+                        "ru": "Обильный урожай"
                     },
                     "count": 300,
-                    "reward": 200,
                     "requirement": {
-                        "en": "Harvest 300 crops in Yunguo's Crop Garden"
+                        "en": "Harvest 300 crops in Yunguo's Crop Garden",
+                        "ru": "Соберите урожай в огороде (сосед: Юньго) 300 раз"
+                    },
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    },
+                    "track": {
+                        "en": "Crop Garden",
+                        "ru": "Огород"
                     }
                 },
                 {
                     "id": "m16",
                     "name": {
-                        "en": "Side by Side"
+                        "en": "Side by Side",
+                        "ru": "Вместе в путь"
                     },
                     "kind": "VOYAGES",
                     "count": 3,
-                    "reward": 100
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 100
+                    }
                 },
                 {
                     "id": "m17",
                     "name": {
-                        "en": "Step by Step"
+                        "en": "Step by Step",
+                        "ru": "Шаг за шагом"
                     },
                     "kind": "VOYAGES",
                     "count": 20,
-                    "reward": 150
+                    "prize": {
+                        "item": "footprint",
+                        "amount": 300
+                    }
                 },
                 {
                     "id": "m18",
                     "name": {
-                        "en": "Together as One"
+                        "en": "Together as One",
+                        "ru": "Совместные усилия"
                     },
                     "kind": "VOYAGES",
                     "count": 50,
-                    "reward": 200
+                    "prize": {
+                        "item": "lucasprout",
+                        "amount": 10
+                    }
                 }
             ],
             "sources": [
                 "fandom",
                 "petithub",
-                "calc"
+                "calc",
+                "gameta"
             ]
         }
     ],
