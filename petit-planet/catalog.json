@@ -1,5 +1,5 @@
 {
-    "dataVersion": 4,
+    "dataVersion": 5,
     "gameId": "petit-planet",
     "updatedAt": "2026-12-09",
     "sources": [
@@ -17253,6 +17253,11 @@
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/1/1a/Dorjelang.webp/revision/latest?cb=20261008104214"
                 }
             },
+            "icon": {
+                "urls": {
+                    "fandom": "https://static.wikia.nocookie.net/petit-planet/images/6/6f/Dorjelang_icon.png/revision/latest?cb=20261019080956"
+                }
+            },
             "sources": [
                 "fandom",
                 "petithub",
@@ -17360,6 +17365,11 @@
             "image": {
                 "urls": {
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/1/19/Frostia_Splash_Art.png/revision/latest?cb=20251106085120"
+                }
+            },
+            "icon": {
+                "urls": {
+                    "fandom": "https://static.wikia.nocookie.net/petit-planet/images/5/5d/Frostia_Icon.png/revision/latest?cb=20250925232707"
                 }
             },
             "sources": [
@@ -17471,6 +17481,11 @@
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/1/1f/Harpeno.webp/revision/latest?cb=20261008104215"
                 }
             },
+            "icon": {
+                "urls": {
+                    "fandom": "https://static.wikia.nocookie.net/petit-planet/images/0/08/Harpeno_icon.png/revision/latest?cb=20261019080957"
+                }
+            },
             "sources": [
                 "fandom",
                 "petithub",
@@ -17551,6 +17566,11 @@
             "image": {
                 "urls": {
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/a/a3/Heyu.webp/revision/latest?cb=20261008104216"
+                }
+            },
+            "icon": {
+                "urls": {
+                    "fandom": "https://static.wikia.nocookie.net/petit-planet/images/5/59/Heyu_icon.png/revision/latest?cb=20261019080958"
                 }
             },
             "sources": [
@@ -17637,6 +17657,11 @@
             "image": {
                 "urls": {
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/d/dc/Isaki_Splash_Art.png/revision/latest?cb=20251109124207"
+                }
+            },
+            "icon": {
+                "urls": {
+                    "fandom": "https://static.wikia.nocookie.net/petit-planet/images/e/ef/Isaki_icon.png/revision/latest?cb=20261019080959"
                 }
             },
             "milestones": [
@@ -17877,6 +17902,11 @@
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/9/95/Manna.webp/revision/latest?cb=20261008104217"
                 }
             },
+            "icon": {
+                "urls": {
+                    "fandom": "https://static.wikia.nocookie.net/petit-planet/images/2/29/Manna_icon.png/revision/latest?cb=20261019081000"
+                }
+            },
             "sources": [
                 "fandom",
                 "petithub",
@@ -17965,6 +17995,11 @@
             "image": {
                 "urls": {
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/4/4e/Medowlyn_Splash_Art.png/revision/latest?cb=20251109124231"
+                }
+            },
+            "icon": {
+                "urls": {
+                    "fandom": "https://static.wikia.nocookie.net/petit-planet/images/1/19/Medowlyn_icon.png/revision/latest?cb=20261019081001"
                 }
             },
             "sources": [
@@ -18100,6 +18135,11 @@
             "image": {
                 "urls": {
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/9/93/Msafiri.webp/revision/latest?cb=20261008104219"
+                }
+            },
+            "icon": {
+                "urls": {
+                    "fandom": "https://static.wikia.nocookie.net/petit-planet/images/7/7c/Msafiri_icon.png/revision/latest?cb=20261019081002"
                 }
             },
             "sources": [
@@ -18253,6 +18293,11 @@
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/a/a8/Rebella.webp/revision/latest?cb=20261008104221"
                 }
             },
+            "icon": {
+                "urls": {
+                    "fandom": "https://static.wikia.nocookie.net/petit-planet/images/7/7a/Rebella_icon.png/revision/latest?cb=20261019081002"
+                }
+            },
             "sources": [
                 "fandom",
                 "petithub",
@@ -18340,6 +18385,11 @@
             "image": {
                 "urls": {
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/d/d5/Tika.webp/revision/latest?cb=20261008104222"
+                }
+            },
+            "icon": {
+                "urls": {
+                    "fandom": "https://static.wikia.nocookie.net/petit-planet/images/9/94/Tika_icon.png/revision/latest?cb=20261019081003"
                 }
             },
             "sources": [
@@ -18470,6 +18520,11 @@
             "image": {
                 "urls": {
                     "fandom": "https://static.wikia.nocookie.net/petit-planet/images/d/d6/Yunguo_Splash_Art.png/revision/latest?cb=20251109124248"
+                }
+            },
+            "icon": {
+                "urls": {
+                    "fandom": "https://static.wikia.nocookie.net/petit-planet/images/6/66/Yunguo_icon.png/revision/latest?cb=20261019081004"
                 }
             },
             "milestones": [
