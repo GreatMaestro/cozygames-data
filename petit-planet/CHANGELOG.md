@@ -41,3 +41,14 @@ Crop prices from gameta.gg, used with the site's permission:
 - Elsasani's name is no longer disputed: gameta.gg confirms Elsasani; only the Fandom wiki had Esassani.
 - Redmoon Snakehead's Russian name is "Краснолунный змееголов" (was "Поимка краснолунного змееголова").
 - Newer sizes from petitplanetwiki.net for Bubble-Tip Anemone, Blue Crab and Sea Pineapple.
+
+## Data v7 — 2026-12-09
+
+From gameta.gg's fish, bug and shore creature pages (English and Russian), used with the site's permission:
+
+- Three new facts for all 316 critters: the Omni-Gallery hall and zone (e.g. Kaluga: "Aquarium · Large Freshwater Zone", «Аквариум · Большая пресноводная зона»), the Radiant variant ("Can be caught as a Radiant"; gameta has one for every critter) and, for 161 critters, the Omni-Gallery tasks (e.g. Hummingbird Hawkmoth: "Collect 10", "Collect 1 over 1.45 Li").
+- "Rainbow Porgy" is Red Tilapia: gameta's Russian page for Red Tilapia is «Радужный пагр», on the same Hexia islet (zone H83) river. Its English name is now Red Tilapia; the id (`fish.rainbow-porgy`) is unchanged, so progress is kept.
+- Fire Eel bites only at night, as on gameta and petitplanetwiki.net (PetitHub had any time).
+- gameta's tile colours agree with the Common, Rare and Stellar rarity of every critter, and its seasons agree with ours.
+- Kept as they were, with gameta disagreeing: the 4 fish under a waterfall (gameta: rivers), and 7 fish we list in lakes that gameta puts in rivers (Calico Koi, Golden Wonder Killifish, Giant Snakehead, Blackfin Pearlfish, Ropefish, Speckled Peacock Bass, Blue Neon Cichlid).
+- Not added: Giant Bluefin Tuna (gameta: «Гигантский синий тунец», islets, at night). PetitHub lists it only as «Голубой тунец», the Bluefin Tuna's name.
