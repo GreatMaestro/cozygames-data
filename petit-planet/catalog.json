@@ -1,5 +1,5 @@
 {
-    "dataVersion": 9,
+    "dataVersion": 10,
     "gameId": "petit-planet",
     "updatedAt": "2026-12-10",
     "sources": [
@@ -130539,7 +130539,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130555,7 +130556,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130571,7 +130573,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130587,7 +130590,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130603,7 +130607,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130619,7 +130624,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130635,7 +130641,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130651,13 +130658,14 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
                 "id": "violet",
                 "name": {
-                    "en": "Violet",
+                    "en": "Stock",
                     "ru": "Фиалка"
                 },
                 "image": {
@@ -130667,7 +130675,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130683,7 +130692,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130699,7 +130709,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130715,7 +130726,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130731,7 +130743,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130746,7 +130759,8 @@
                     }
                 },
                 "sources": [
-                    "petithub"
+                    "petithub",
+                    "gameta"
                 ]
             }
         ],
@@ -130771,6 +130785,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "white"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-001.webp"
@@ -130778,7 +130795,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130801,6 +130819,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-002.webp"
@@ -130808,7 +130829,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130831,6 +130853,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "teal"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-003.webp"
@@ -130838,7 +130863,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130860,6 +130886,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-004.webp"
@@ -130867,7 +130896,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130889,6 +130919,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "purple"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-005.webp"
@@ -130896,7 +130929,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130918,6 +130952,10 @@
                 },
                 "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "red",
+                    "black"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-006.webp"
@@ -130925,7 +130963,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130948,6 +130987,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "purple"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-007.webp"
@@ -130955,7 +130997,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -130978,6 +131021,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "white"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-008.webp"
@@ -130985,7 +131031,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131008,6 +131055,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "red"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-009.webp"
@@ -131015,7 +131065,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131037,6 +131088,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-010.webp"
@@ -131044,7 +131098,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131066,6 +131121,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "red"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-011.webp"
@@ -131073,7 +131131,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131095,6 +131154,10 @@
                 },
                 "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "yellow",
+                    "red"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-012.webp"
@@ -131102,7 +131165,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131125,6 +131189,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "white"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-013.webp"
@@ -131132,7 +131199,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131155,6 +131223,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "teal"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-014.webp"
@@ -131162,7 +131233,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131185,6 +131257,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-015.webp"
@@ -131192,7 +131267,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131214,6 +131290,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-016.webp"
@@ -131221,7 +131300,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131243,6 +131323,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "blue"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-017.webp"
@@ -131250,7 +131333,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131272,6 +131356,10 @@
                 },
                 "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "white",
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-018.webp"
@@ -131279,7 +131367,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131301,6 +131390,10 @@
                 },
                 "quality": "stellar",
                 "growDays": 1,
+                "dyes": [
+                    "white",
+                    "purple"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-019.webp"
@@ -131308,7 +131401,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131331,6 +131425,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "orange"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-020.webp"
@@ -131338,7 +131435,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131361,6 +131459,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "red"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-021.webp"
@@ -131368,7 +131469,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131391,6 +131493,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "white"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-022.webp"
@@ -131398,7 +131503,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131420,6 +131526,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-023.webp"
@@ -131427,7 +131536,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131449,6 +131559,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-024.webp"
@@ -131456,7 +131569,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131478,6 +131592,10 @@
                 },
                 "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "white",
+                    "green"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-025.webp"
@@ -131485,7 +131603,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131508,6 +131627,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "red"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-026.webp"
@@ -131515,7 +131637,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131538,6 +131661,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-027.webp"
@@ -131545,7 +131671,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131568,6 +131695,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "green"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-028.webp"
@@ -131575,7 +131705,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131597,6 +131728,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "orange"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-029.webp"
@@ -131604,7 +131738,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131626,6 +131761,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-030.webp"
@@ -131633,7 +131771,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131655,6 +131794,10 @@
                 },
                 "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "white",
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-031.webp"
@@ -131662,7 +131805,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131685,6 +131829,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "white"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-032.webp"
@@ -131692,7 +131839,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131715,6 +131863,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-033.webp"
@@ -131722,7 +131873,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131745,6 +131897,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "teal"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-034.webp"
@@ -131752,18 +131907,19 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
                 "id": "daisy.champagne",
                 "species": "daisy",
                 "name": {
-                    "en": "Champagne Daisy",
+                    "en": "Pastel Pink Daisy",
                     "ru": "Бледно-розовая маргаритка"
                 },
                 "color": {
-                    "en": "Champagne",
+                    "en": "Pastel Pink",
                     "ru": "Бледно-розовая"
                 },
                 "hex": "#F1DCC0",
@@ -131774,6 +131930,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-035.webp"
@@ -131781,7 +131940,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131803,6 +131963,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "green"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-036.webp"
@@ -131810,7 +131973,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131832,6 +131996,10 @@
                 },
                 "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "blue",
+                    "purple"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-037.webp"
@@ -131839,7 +132007,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131862,6 +132031,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-038.webp"
@@ -131869,7 +132041,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131892,6 +132065,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "blue"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-039.webp"
@@ -131899,7 +132075,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131922,6 +132099,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "teal"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-040.webp"
@@ -131929,7 +132109,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131951,6 +132132,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "purple"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-041.webp"
@@ -131958,7 +132142,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -131980,6 +132165,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-042.webp"
@@ -131987,7 +132175,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132009,6 +132198,10 @@
                 },
                 "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "red",
+                    "black"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-043.webp"
@@ -132016,7 +132209,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132039,6 +132233,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-044.webp"
@@ -132046,7 +132243,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132069,6 +132267,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "orange"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-045.webp"
@@ -132076,7 +132277,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132099,6 +132301,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "teal"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-046.webp"
@@ -132106,7 +132311,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132114,11 +132320,11 @@
                 "species": "dwarf-dahlia",
                 "name": {
                     "en": "Pastel Pink Dwarf Dahlia",
-                    "ru": "Светло-розовый георгин"
+                    "ru": "Бледно-розовый георгин"
                 },
                 "color": {
                     "en": "Pastel Pink",
-                    "ru": "Светло-розовый"
+                    "ru": "Бледно-розовый"
                 },
                 "hex": "#F6C3D2",
                 "number": 47,
@@ -132128,6 +132334,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-047.webp"
@@ -132135,7 +132344,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132157,6 +132367,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-048.webp"
@@ -132164,7 +132377,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132186,6 +132400,10 @@
                 },
                 "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "red",
+                    "purple"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-049.webp"
@@ -132193,7 +132411,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132215,6 +132434,10 @@
                 },
                 "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "white",
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-050.webp"
@@ -132222,18 +132445,19 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
                 "id": "violet.violet",
                 "species": "violet",
                 "name": {
-                    "en": "Violet Violet",
+                    "en": "Purple Stock",
                     "ru": "Фиалка"
                 },
                 "color": {
-                    "en": "Violet",
+                    "en": "Purple",
                     "ru": "Фиолетовая"
                 },
                 "hex": "#7F58C9",
@@ -132245,6 +132469,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "purple"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-051.webp"
@@ -132252,14 +132479,15 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
                 "id": "violet.pink",
                 "species": "violet",
                 "name": {
-                    "en": "Pink Violet",
+                    "en": "Pink Stock",
                     "ru": "Розовая фиалка"
                 },
                 "color": {
@@ -132275,6 +132503,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "purple"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-052.webp"
@@ -132282,14 +132513,15 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
                 "id": "violet.teal",
                 "species": "violet",
                 "name": {
-                    "en": "Teal Violet",
+                    "en": "Teal Stock",
                     "ru": "Бирюзовая фиалка"
                 },
                 "color": {
@@ -132305,6 +132537,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "teal"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-053.webp"
@@ -132312,14 +132547,15 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
                 "id": "violet.fuchsia",
                 "species": "violet",
                 "name": {
-                    "en": "Fuchsia Violet",
+                    "en": "Fuchsia Stock",
                     "ru": "Пунцовая фиалка"
                 },
                 "color": {
@@ -132334,6 +132570,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "red"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-054.webp"
@@ -132341,14 +132580,15 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
                 "id": "violet.primrose",
                 "species": "violet",
                 "name": {
-                    "en": "Primrose Violet",
+                    "en": "Primrose Stock",
                     "ru": "Светло-жёлтая фиалка"
                 },
                 "color": {
@@ -132363,6 +132603,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-055.webp"
@@ -132370,14 +132613,15 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
                 "id": "violet.twilight",
                 "species": "violet",
                 "name": {
-                    "en": "Twilight Violet",
+                    "en": "Twilight Stock",
                     "ru": "Полуночно-пурпурная фиалка"
                 },
                 "color": {
@@ -132392,6 +132636,10 @@
                 },
                 "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "blue",
+                    "purple"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-056.webp"
@@ -132399,18 +132647,19 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
                 "id": "violet.black-velvet",
                 "species": "violet",
                 "name": {
-                    "en": "Black Velvet Violet",
+                    "en": "Dusty Stock",
                     "ru": "Бархатно-дымчатая фиалка"
                 },
                 "color": {
-                    "en": "Black Velvet",
+                    "en": "Dusty",
                     "ru": "Бархатно-дымчатая"
                 },
                 "hex": "#3A3040",
@@ -132421,6 +132670,10 @@
                 },
                 "quality": "stellar",
                 "growDays": 1,
+                "dyes": [
+                    "white",
+                    "black"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-057.webp"
@@ -132428,14 +132681,15 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
                 "id": "violet.nightstar",
                 "species": "violet",
                 "name": {
-                    "en": "Nightstar Violet",
+                    "en": "Nightstar Stock",
                     "ru": "Звёздная фиалка"
                 },
                 "color": {
@@ -132450,6 +132704,10 @@
                 },
                 "quality": "stellar",
                 "growDays": 1,
+                "dyes": [
+                    "white",
+                    "purple"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-058.webp"
@@ -132457,7 +132715,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132480,6 +132739,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "orange"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-059.webp"
@@ -132487,7 +132749,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132510,6 +132773,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-060.webp"
@@ -132517,7 +132783,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132540,6 +132807,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "red"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-061.webp"
@@ -132547,7 +132817,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132569,6 +132840,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-062.webp"
@@ -132576,7 +132850,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132598,6 +132873,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-063.webp"
@@ -132605,7 +132883,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132627,6 +132906,10 @@
                 },
                 "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "white",
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-064.webp"
@@ -132634,7 +132917,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132656,6 +132940,10 @@
                 },
                 "quality": "stellar",
                 "growDays": 1,
+                "dyes": [
+                    "white",
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-065.webp"
@@ -132663,7 +132951,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132686,6 +132975,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "white"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-066.webp"
@@ -132693,7 +132985,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132716,6 +133009,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "purple"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-067.webp"
@@ -132723,7 +133019,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132746,6 +133043,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-068.webp"
@@ -132753,7 +133053,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132775,6 +133076,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "red"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-069.webp"
@@ -132782,7 +133086,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132804,6 +133109,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "orange"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-070.webp"
@@ -132811,7 +133119,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132833,6 +133142,10 @@
                 },
                 "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "white",
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-071.webp"
@@ -132840,18 +133153,19 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
                 "id": "moss-rose.pink-sunset",
                 "species": "moss-rose",
                 "name": {
-                    "en": "Pink Sunset Moss Rose",
+                    "en": "Alpenglow Moss Rose",
                     "ru": "Закатно-розовый портулак"
                 },
                 "color": {
-                    "en": "Pink Sunset",
+                    "en": "Alpenglow",
                     "ru": "Закатно-розовый"
                 },
                 "hex": "#F08AA0",
@@ -132862,6 +133176,10 @@
                 },
                 "quality": "stellar",
                 "growDays": 1,
+                "dyes": [
+                    "white",
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-072.webp"
@@ -132869,18 +133187,19 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
                 "id": "moss-rose.sunset",
                 "species": "moss-rose",
                 "name": {
-                    "en": "Sunset Moss Rose",
+                    "en": "Amberglow Moss Rose",
                     "ru": "Закатно-багряный портулак"
                 },
                 "color": {
-                    "en": "Sunset",
+                    "en": "Amberglow",
                     "ru": "Закатно-багряный"
                 },
                 "hex": "#D9543E",
@@ -132891,6 +133210,10 @@
                 },
                 "quality": "stellar",
                 "growDays": 1,
+                "dyes": [
+                    "yellow",
+                    "red"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-073.webp"
@@ -132898,7 +133221,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132921,6 +133245,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "blue"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-074.webp"
@@ -132928,7 +133255,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132951,6 +133279,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "purple"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-075.webp"
@@ -132958,7 +133289,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -132981,6 +133313,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "white"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-076.webp"
@@ -132988,18 +133323,19 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
                 "id": "agapanthus.blue-and-white",
                 "species": "agapanthus",
                 "name": {
-                    "en": "Blue and White Agapanthus",
+                    "en": "Blue Ice Agapanthus",
                     "ru": "Сине-белый агапантус"
                 },
                 "color": {
-                    "en": "Blue and White",
+                    "en": "Blue Ice",
                     "ru": "Сине-белый"
                 },
                 "hex": "#A9C3EE",
@@ -133010,6 +133346,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "blue"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-077.webp"
@@ -133017,7 +133356,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -133039,6 +133379,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-078.webp"
@@ -133046,7 +133389,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -133068,6 +133412,10 @@
                 },
                 "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "white",
+                    "blue"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-079.webp"
@@ -133075,7 +133423,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -133097,6 +133446,10 @@
                 },
                 "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "purple",
+                    "black"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-080.webp"
@@ -133104,7 +133457,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -133127,6 +133481,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "orange"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-081.webp"
@@ -133134,7 +133491,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -133157,6 +133515,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "red"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-082.webp"
@@ -133164,7 +133525,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -133187,6 +133549,9 @@
                 },
                 "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "white"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-083.webp"
@@ -133194,7 +133559,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -133216,6 +133582,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "yellow"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-084.webp"
@@ -133223,7 +133592,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -133245,6 +133615,9 @@
                 },
                 "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-085.webp"
@@ -133252,7 +133625,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -133274,6 +133648,9 @@
                 },
                 "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "blue"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-086.webp"
@@ -133281,7 +133658,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -133303,6 +133681,10 @@
                 },
                 "quality": "stellar",
                 "growDays": 1,
+                "dyes": [
+                    "white",
+                    "blue"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-087.webp"
@@ -133310,7 +133692,8 @@
                 },
                 "sources": [
                     "petithub",
-                    "ppwiki"
+                    "ppwiki",
+                    "gameta"
                 ]
             },
             {
@@ -133326,14 +133709,19 @@
                 },
                 "hex": "#F4F1EA",
                 "number": 88,
+                "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "white"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-087-1.webp"
                     }
                 },
                 "sources": [
-                    "petithub"
+                    "petithub",
+                    "gameta"
                 ]
             },
             {
@@ -133349,14 +133737,19 @@
                 },
                 "hex": "#D2433F",
                 "number": 89,
+                "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "red"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-088.webp"
                     }
                 },
                 "sources": [
-                    "petithub"
+                    "petithub",
+                    "gameta"
                 ]
             },
             {
@@ -133372,14 +133765,19 @@
                 },
                 "hex": "#8A5CC2",
                 "number": 90,
+                "quality": "common",
                 "growDays": 2,
+                "dyes": [
+                    "purple"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-089.webp"
                     }
                 },
                 "sources": [
-                    "petithub"
+                    "petithub",
+                    "gameta"
                 ]
             },
             {
@@ -133395,14 +133793,19 @@
                 },
                 "hex": "#B9A3E3",
                 "number": 91,
+                "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "purple"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-090.webp"
                     }
                 },
                 "sources": [
-                    "petithub"
+                    "petithub",
+                    "gameta"
                 ]
             },
             {
@@ -133418,14 +133821,19 @@
                 },
                 "hex": "#F5B7A0",
                 "number": 92,
+                "quality": "uncommon",
                 "growDays": 1,
+                "dyes": [
+                    "pink"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-091.webp"
                     }
                 },
                 "sources": [
-                    "petithub"
+                    "petithub",
+                    "gameta"
                 ]
             },
             {
@@ -133441,14 +133849,20 @@
                 },
                 "hex": "#8EC9EE",
                 "number": 93,
+                "quality": "rare",
                 "growDays": 1,
+                "dyes": [
+                    "white",
+                    "blue"
+                ],
                 "image": {
                     "urls": {
                         "petithub": "https://petithub.ru/wp-content/uploads/2026/10/flower-092.webp"
                     }
                 },
                 "sources": [
-                    "petithub"
+                    "petithub",
+                    "gameta"
                 ]
             }
         ],
@@ -133978,6 +134392,342 @@
                     "petithub"
                 ]
             }
+        ]
+    },
+    "dye": {
+        "colors": [
+            {
+                "id": "white",
+                "name": {
+                    "en": "White",
+                    "ru": "Белый"
+                },
+                "hex": "#EBEDF1"
+            },
+            {
+                "id": "red",
+                "name": {
+                    "en": "Red",
+                    "ru": "Красный"
+                },
+                "hex": "#9A3F52"
+            },
+            {
+                "id": "pink",
+                "name": {
+                    "en": "Pink",
+                    "ru": "Розовый"
+                },
+                "hex": "#E088A3"
+            },
+            {
+                "id": "purple",
+                "name": {
+                    "en": "Purple",
+                    "ru": "Фиолетовый"
+                },
+                "hex": "#7D5D94"
+            },
+            {
+                "id": "blue",
+                "name": {
+                    "en": "Blue",
+                    "ru": "Синий"
+                },
+                "hex": "#397A8B"
+            },
+            {
+                "id": "teal",
+                "name": {
+                    "en": "Teal",
+                    "ru": "Голубой"
+                },
+                "hex": "#277164"
+            },
+            {
+                "id": "green",
+                "name": {
+                    "en": "Green",
+                    "ru": "Зелёный"
+                },
+                "hex": "#658526"
+            },
+            {
+                "id": "yellow",
+                "name": {
+                    "en": "Yellow",
+                    "ru": "Жёлтый"
+                },
+                "hex": "#E4BE7B"
+            },
+            {
+                "id": "orange",
+                "name": {
+                    "en": "Orange",
+                    "ru": "Оранжевый"
+                },
+                "hex": "#DD884B"
+            },
+            {
+                "id": "black",
+                "name": {
+                    "en": "Black",
+                    "ru": "Чёрный"
+                },
+                "hex": "#59403F"
+            }
+        ],
+        "mixes": [
+            {
+                "a": "white",
+                "b": "red",
+                "result": "pink"
+            },
+            {
+                "a": "white",
+                "b": "pink",
+                "result": "orange"
+            },
+            {
+                "a": "white",
+                "b": "purple",
+                "result": "pink"
+            },
+            {
+                "a": "white",
+                "b": "blue",
+                "result": "teal"
+            },
+            {
+                "a": "white",
+                "b": "teal",
+                "result": "blue"
+            },
+            {
+                "a": "white",
+                "b": "green",
+                "result": "teal"
+            },
+            {
+                "a": "white",
+                "b": "yellow",
+                "result": "orange"
+            },
+            {
+                "a": "white",
+                "b": "orange",
+                "result": "pink"
+            },
+            {
+                "a": "white",
+                "b": "black",
+                "result": "teal"
+            },
+            {
+                "a": "red",
+                "b": "pink",
+                "result": "orange"
+            },
+            {
+                "a": "red",
+                "b": "purple",
+                "result": "black"
+            },
+            {
+                "a": "red",
+                "b": "blue",
+                "result": "purple"
+            },
+            {
+                "a": "red",
+                "b": "teal",
+                "result": "white"
+            },
+            {
+                "a": "red",
+                "b": "green",
+                "result": "orange"
+            },
+            {
+                "a": "red",
+                "b": "yellow",
+                "result": "orange"
+            },
+            {
+                "a": "red",
+                "b": "orange",
+                "result": "yellow"
+            },
+            {
+                "a": "red",
+                "b": "black",
+                "result": "purple"
+            },
+            {
+                "a": "pink",
+                "b": "purple",
+                "result": "red"
+            },
+            {
+                "a": "pink",
+                "b": "blue",
+                "result": "purple"
+            },
+            {
+                "a": "pink",
+                "b": "teal",
+                "result": "purple"
+            },
+            {
+                "a": "pink",
+                "b": "green",
+                "result": "orange"
+            },
+            {
+                "a": "pink",
+                "b": "yellow",
+                "result": "orange"
+            },
+            {
+                "a": "pink",
+                "b": "orange",
+                "result": "red"
+            },
+            {
+                "a": "pink",
+                "b": "black",
+                "result": "red"
+            },
+            {
+                "a": "purple",
+                "b": "blue",
+                "result": "teal"
+            },
+            {
+                "a": "purple",
+                "b": "teal",
+                "result": "blue"
+            },
+            {
+                "a": "purple",
+                "b": "green",
+                "result": "black"
+            },
+            {
+                "a": "purple",
+                "b": "yellow",
+                "result": "black"
+            },
+            {
+                "a": "purple",
+                "b": "orange",
+                "result": "red"
+            },
+            {
+                "a": "purple",
+                "b": "black",
+                "result": "red"
+            },
+            {
+                "a": "blue",
+                "b": "teal",
+                "result": "green"
+            },
+            {
+                "a": "blue",
+                "b": "green",
+                "result": "teal"
+            },
+            {
+                "a": "blue",
+                "b": "yellow",
+                "result": "green"
+            },
+            {
+                "a": "blue",
+                "b": "orange",
+                "result": "black"
+            },
+            {
+                "a": "blue",
+                "b": "black",
+                "result": "teal"
+            },
+            {
+                "a": "teal",
+                "b": "green",
+                "result": "blue"
+            },
+            {
+                "a": "teal",
+                "b": "yellow",
+                "result": "green"
+            },
+            {
+                "a": "teal",
+                "b": "orange",
+                "result": "yellow"
+            },
+            {
+                "a": "teal",
+                "b": "black",
+                "result": "blue"
+            },
+            {
+                "a": "green",
+                "b": "yellow",
+                "result": "teal"
+            },
+            {
+                "a": "green",
+                "b": "orange",
+                "result": "yellow"
+            },
+            {
+                "a": "green",
+                "b": "black",
+                "result": "teal"
+            },
+            {
+                "a": "yellow",
+                "b": "orange",
+                "result": "red"
+            },
+            {
+                "a": "yellow",
+                "b": "black",
+                "result": "green"
+            },
+            {
+                "a": "orange",
+                "b": "black",
+                "result": "red"
+            }
+        ],
+        "amounts": [
+            {
+                "quality": "common",
+                "flowers": 30,
+                "sellPrice": 2
+            },
+            {
+                "quality": "uncommon",
+                "flowers": 3,
+                "sellPrice": 12
+            },
+            {
+                "quality": "rare",
+                "flowers": 2,
+                "sellPrice": 48
+            },
+            {
+                "quality": "stellar",
+                "flowers": 1,
+                "sellPrice": 240
+            }
+        ],
+        "sources": [
+            "gameta"
         ]
     }
 }

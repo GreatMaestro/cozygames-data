@@ -76,3 +76,14 @@ Furniture, clothes and outfits from gameta.gg (English and Russian), used with t
 - Pictures are gameta's. They are paths on the new `gameta` image host, which loads them through gameta's image resizer.
 - How to get: the shop that sells a piece, as gameta's page names it. Four craftable pieces have a price but no named shop (Red Oak Cushioned Chair, Harvest Cart, Food Stall, Rustic Wooden Fence); they list "Shop" («Магазин») next to Crafting.
 - Nothing published before changed.
+
+## Data v10 — 2026-12-10
+
+Flowers follow gameta.gg's flower pages (English and Russian), the live game, where the beta-era sources (PetitHub, petitplanetwiki.net) differ. Ids are unchanged, so owned flowers and logged pairs are kept.
+
+- The Violet is the Stock: the species is now "Stock" («Фиалка» as before), and its colors are Purple Stock (was Violet Violet), Pink, Teal, Fuchsia, Primrose, Twilight and Nightstar Stock, and Dusty Stock (was Black Velvet Violet). gameta heads the kind's page with its first color, "Purple Stock".
+- Four more English names: Pastel Pink Daisy (was Champagne Daisy), Alpenglow Moss Rose (was Pink Sunset), Amberglow Moss Rose (was Sunset) and Blue Ice Agapanthus (was Blue and White). Their `color` follows (Pastel Pink, Alpenglow…).
+- One Russian name: «Бледно-розовый георгин» (was «Светло-розовый»), Pastel Pink Dwarf Dahlia. The other 92 Russian names already matched gameta's.
+- Each flower's hair dye colors, in the new `dyes` field: one or two of white, red, pink, purple, blue, teal, green, yellow, orange, black (e.g. Black Velvet Lily: red and black; Pink Stock: purple).
+- The hair dye chart, in `dye`: the 10 dye colors with names and swatches, the 45 mixes of two colors (e.g. red + teal = white hair), and how many flowers a dye takes (`amounts`): 30 common, 3 uncommon, 2 rare or 1 stellar flower (those that sell for 2, 12, 48 and 240 Dough).
+- The 6 Petunias get a quality from their sell price: White, Red and Purple common, Lavender and Dawn uncommon, Sky Blue rare. The other 87 flowers' qualities already agreed with gameta's prices.
