@@ -28,6 +28,12 @@
             "id": "gameta",
             "name": "gameta.gg",
             "url": "https://gameta.gg/petit-planet/"
+        },
+        {
+            "id": "ppwk",
+            "name": "Petit Planet Wiki (petitplanet.wiki)",
+            "url": "https://petitplanet.wiki/",
+            "license": "CC BY-NC-SA 4.0"
         }
     ],
     "imageHosts": [
@@ -36,6 +42,9 @@
         },
         {
             "id": "petithub"
+        },
+        {
+            "id": "ppwk"
         },
         {
             "id": "ppwiki"
@@ -573,6 +582,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/noodlefish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Noodlefish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/noodlefish.webp"
                 }
             },
@@ -633,6 +643,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/red_garra_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Red_Garra_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/red-garra.webp"
                 }
             },
@@ -693,6 +704,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/mint_tetra_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Mint_Tetra_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/mint-tetra.webp"
                 }
             },
@@ -753,6 +765,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/burtons_mouthbrooder_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Burton's_Mouthbrooder_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/burtons-mouthbrooder.webp"
                 }
             },
@@ -813,6 +826,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/lyretail_killifish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Lyretail_Killifish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/lyretail-killifish.webp"
                 }
             },
@@ -873,6 +887,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/redfin_pickerel_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Redfin_Pickerel_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/redfin-pickerel.webp"
                 }
             },
@@ -933,6 +948,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/shiro_utsuri_koi_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Shiro_Utsuri_Koi_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/shiro-utsuri-koi.webp"
                 }
             },
@@ -993,6 +1009,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/argus_snakehead_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Argus_Snakehead_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/argus-snakehead.webp"
                 }
             },
@@ -1053,6 +1070,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/silver_arowana_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Silver_Arowana_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/silver-arowana.webp"
                 }
             },
@@ -1113,6 +1131,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/giant_freshwater_stingray_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Giant_Freshwater_Stingray_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/giant-freshwater-stingray.webp"
                 }
             },
@@ -1173,6 +1192,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/whitespotted_pike_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Whitespotted_Pike_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/whitespotted-pike.webp"
                 }
             },
@@ -1233,6 +1253,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/blackspotted_pike_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Blackspotted_Pike_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/blackspotted-pike.webp"
                 }
             },
@@ -1293,6 +1314,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/pinktail_triggerfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Pinktail_Triggerfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/pinktail-triggerfish.webp"
                 }
             },
@@ -1353,6 +1375,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/brown-marbled_grouper_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Brown-Marbled_Grouper_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/brown-marbled-grouper.webp"
                 }
             },
@@ -1413,6 +1436,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/king_salmon_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/King_Salmon_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/king-salmon.webp"
                 }
             },
@@ -1473,6 +1497,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/orangeside_triggerfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Orangeside_Triggerfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/orangeside-triggerfish.webp"
                 }
             },
@@ -1533,6 +1558,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/half-and-half_chromis_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Half-And-Half_Chromis_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/half-and-half-chromis.webp"
                 }
             },
@@ -1593,6 +1619,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/leopard_flounder_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Leopard_Flounder_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/leopard-flounder.webp"
                 }
             },
@@ -1653,6 +1680,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/peacock_sole_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Peacock_Sole_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/peacock-sole.webp"
                 }
             },
@@ -1713,6 +1741,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/bluespotted_ribbontail_ray_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Bluespotted_Ribbontail_Ray_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/bluespotted-ribbontail-ray.webp"
                 }
             },
@@ -1773,6 +1802,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/round_ribbontail_ray_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Round_Ribbontail_Ray_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/round-ribbontail-ray.webp"
                 }
             },
@@ -1833,6 +1863,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/peacock_flounder_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Peacock_Flounder_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/peacock-flounder.webp"
                 }
             },
@@ -1893,6 +1924,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/bluefin_tuna_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Bluefin_Tuna_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/bluefin-tuna.webp"
                 }
             },
@@ -1959,6 +1991,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/sheepshead_wrasse_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Sheepshead_Wrasse_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/sheepshead-wrasse.webp"
                 }
             },
@@ -2019,6 +2052,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/grass_carp_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Grass_Carp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/grass-carp.webp"
                 }
             },
@@ -2094,6 +2128,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/rainbow_trout_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Rainbow_Trout_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/rainbow-trout.webp"
                 }
             },
@@ -2164,6 +2199,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/mosquitofish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Mosquitofish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/mosquitofish.webp"
                 }
             },
@@ -2239,6 +2275,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/red-line_torpedo_barb_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Red-Line_Torpedo_Barb_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/red-line-torpedo-barb.webp"
                 }
             },
@@ -2309,6 +2346,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/redmoon_snakehead_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Redmoon_Snakehead_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/redmoon-snakehead.webp"
                 }
             },
@@ -2379,6 +2417,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/sunny_bream_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Bluegill_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/bluegill.webp"
                 }
             },
@@ -2449,6 +2488,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/rice_fish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Rice_Fish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/rice-fish.webp"
                 }
             },
@@ -2519,6 +2559,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/shadow_bass_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Shadow_Bass_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/shadow-bass.webp"
                 }
             },
@@ -2593,6 +2634,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/golden_trout_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Golden_Rainbow_Trout_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/golden-rainbow-trout.webp"
                 }
             },
@@ -2663,6 +2705,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/sockeye_salmon_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Sockeye_Salmon_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/sockeye-salmon.webp"
                 }
             },
@@ -2807,6 +2850,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/red-spotted_loach_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Red-Spotted_Loach_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/red-spotted-loach.webp"
                 }
             },
@@ -2881,6 +2925,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/eel_loach_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Eel_Loach_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/eel-loach.webp"
                 }
             },
@@ -2955,6 +3000,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/yellow_dappled_koi_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Yellow_Dappled_Koi_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/yellow-dappled-koi.webp"
                 }
             },
@@ -3025,6 +3071,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/hooksnout_carp_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Hooksnout_Carp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/hooksnout-carp.webp"
                 }
             },
@@ -3100,6 +3147,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/lights_bitterling_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Light's_Bitterling_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/lights-bitterling.webp"
                 }
             },
@@ -3174,6 +3222,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/red-striped_perch_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Red-Striped_Perch_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/red-striped-perch.webp"
                 }
             },
@@ -3244,6 +3293,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/spined_loach_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Spined_Loach_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/spined-loach.webp"
                 }
             },
@@ -3314,6 +3364,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/chum_salmon_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Chum_Salmon_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/chum-salmon.webp"
                 }
             },
@@ -3373,6 +3424,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/pond_smelt_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Pond_Smelt_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/pond-smelt.webp"
                 }
             },
@@ -3432,6 +3484,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/black_carp_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Black_Carp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/black-carp.webp"
                 }
             },
@@ -3507,6 +3560,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/white_cloud_minnow_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/White_Cloud_Minnow_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/white-cloud-minnow.webp"
                 }
             },
@@ -3577,6 +3631,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/piranha_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Piranha_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/piranha.webp"
                 }
             },
@@ -3647,6 +3702,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/oscar_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Oscar_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/oscar.webp"
                 }
             },
@@ -3717,6 +3773,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/pink_square_anthias_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Pink_Square_Anthias_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/pink-square-anthias.webp"
                 }
             },
@@ -3791,6 +3848,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/bluelined_angelfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Bluelined_Angelfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/bluelined-angelfish.webp"
                 }
             },
@@ -3870,6 +3928,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/anchovy_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Anchovy_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/anchovy.webp"
                 }
             },
@@ -3940,6 +3999,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/red_hind_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Red_Hind_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/red-hind.webp"
                 }
             },
@@ -4010,6 +4070,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/golden_threadfin_bream_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Golden_Threadfin_Bream_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/golden-threadfin-bream.webp"
                 }
             },
@@ -4085,6 +4146,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/blackspot_tuskfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Blackspot_Tuskfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/blackspot-tuskfish.webp"
                 }
             },
@@ -4155,6 +4217,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/silver_pomfret_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Silver_Pomfret_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/silver-pomfret.webp"
                 }
             },
@@ -4230,6 +4293,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/longtail_butterfly_ray_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Longtail_Butterfly_Ray_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/longtail-butterfly-ray.webp"
                 }
             },
@@ -4304,6 +4368,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/regal_tang_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Regal_Tang_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/regal-tang.webp"
                 }
             },
@@ -4374,6 +4439,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/blue_blanquillo_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Blue_Blanquillo_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/blue-blanquillo.webp"
                 }
             },
@@ -4444,6 +4510,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/moonfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Moonfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/moonfish.webp"
                 }
             },
@@ -4518,6 +4585,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/emperor_angelfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Emperor_Angelfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/emperor-angelfish.webp"
                 }
             },
@@ -4588,6 +4656,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/large_yellow_croaker_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Large_Yellow_Croaker_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/large-yellow-croaker.webp"
                 }
             },
@@ -4658,6 +4727,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/green_pilchard_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Sardine_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/sardine.webp"
                 }
             },
@@ -4732,6 +4802,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/ornate_angelfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Ornate_Angelfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/ornate-angelfish.webp"
                 }
             },
@@ -4802,6 +4873,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/bay_salmon_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Bay_Salmon_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/bay-salmon.webp"
                 }
             },
@@ -4881,6 +4953,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/yellow_boxfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Yellow_Boxfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/yellow-boxfish.webp"
                 }
             },
@@ -4951,6 +5024,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/milkfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Milkfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/milkfish.webp"
                 }
             },
@@ -5026,6 +5100,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/clownfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Clownfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/clownfish.webp"
                 }
             },
@@ -5101,6 +5176,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/barred_spinefoot_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Barred_Spinefoot_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/barred-spinefoot.webp"
                 }
             },
@@ -5175,6 +5251,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/kaluga_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Kaluga_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/kaluga.webp"
                 }
             },
@@ -5234,6 +5311,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/arapaima_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Arapaima_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/arapaima.webp"
                 }
             },
@@ -5293,6 +5371,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/cherry_salmon_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Cherry_Salmon_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/cherry-salmon.webp"
                 }
             },
@@ -5352,6 +5431,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/zebrafish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Zebrafish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/zebrafish.webp"
                 }
             },
@@ -5416,6 +5496,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/obscure_pufferfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Obscure_Pufferfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/obscure-pufferfish.webp"
                 }
             },
@@ -5475,6 +5556,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/goldfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Goldfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/goldfish.webp"
                 }
             },
@@ -5539,6 +5621,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/alligator_gar_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Alligator_Gar_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/alligator-gar.webp"
                 }
             },
@@ -5599,6 +5682,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/rainbow_shiner_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Rainbow_Shiner_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/rainbow-shiner.webp"
                 }
             },
@@ -5658,6 +5742,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/silver_pacu_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Silver_Pacu_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/silver-pacu.webp"
                 }
             },
@@ -5717,6 +5802,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/gold_leopard_dojo_loach_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Gold_Leopard_Dojo_Loach_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/gold-leopard-dojo-loach.webp"
                 }
             },
@@ -5782,6 +5868,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/cod_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Cod_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/cod.webp"
                 }
             },
@@ -5841,6 +5928,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/tiger_puffer_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Tiger_Puffer_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/tiger-puffer.webp"
                 }
             },
@@ -5900,6 +5988,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/orangeback_fairy-wrasse_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Orangeback_Fairy-Wrasse_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/orangeback-fairy-wrasse.webp"
                 }
             },
@@ -5959,6 +6048,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/smallscale_toothfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Smallscale_Toothfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/smallscale-toothfish.webp"
                 }
             },
@@ -6018,6 +6108,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/seagrass_wrasse_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Seagrass_Wrasse_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/seagrass-wrasse.webp"
                 }
             },
@@ -6078,6 +6169,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/yellowfin_seabream_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Yellowfin_Seabream_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/yellowfin-seabream.webp"
                 }
             },
@@ -6143,6 +6235,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/red_stingray_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Red_Stingray_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/red-stingray.webp"
                 }
             },
@@ -6202,6 +6295,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/snowflake_moray_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Snowflake_Moray_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/snowflake-moray.webp"
                 }
             },
@@ -6261,6 +6355,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/ocean_sunfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Ocean_Sunfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/ocean-sunfish.webp"
                 }
             },
@@ -6320,6 +6415,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/leopard_coral_grouper_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Leopard_Coral_Grouper_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/leopard-coral-grouper.webp"
                 }
             },
@@ -6379,6 +6475,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/pao_puffer_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Target_Puffer_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/target-puffer.webp"
                 }
             },
@@ -6439,6 +6536,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/golden_puffer_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Golden_Puffer_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/golden-puffer.webp"
                 }
             },
@@ -6504,6 +6602,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/fire_eel_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Fire_Eel_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/fire-eel.webp"
                 }
             },
@@ -6564,6 +6663,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/rose_danio_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Rose_Danio_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/rose-danio.webp"
                 }
             },
@@ -6624,6 +6724,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/taimen_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Taimen_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/taimen.webp"
                 }
             },
@@ -6684,6 +6785,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/sweetfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Sweetfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/sweetfish.webp"
                 }
             },
@@ -6744,6 +6846,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/neon_tetra_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Neon_Tetra_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/neon-tetra.webp"
                 }
             },
@@ -6804,6 +6907,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/dark_snakehead_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Obscure_Snakehead_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/obscure-snakehead.webp"
                 }
             },
@@ -6864,6 +6968,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/sharpbelly_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Sharpbelly_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/sharpbelly.webp"
                 }
             },
@@ -6924,6 +7029,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/river_trout_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/River_Trout_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/river-trout.webp"
                 }
             },
@@ -6984,6 +7090,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/yellowback_demoiselle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Yellowback_Demoiselle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/yellowback-demoiselle.webp"
                 }
             },
@@ -7044,6 +7151,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/whitetail_dascyllus_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Whitetail_Dascyllus_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/whitetail-dascyllus.webp"
                 }
             },
@@ -7104,6 +7212,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/golden_pinecone_fish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Golden_Pinecone_Fish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/golden-pinecone-fish.webp"
                 }
             },
@@ -7168,6 +7277,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/spiny_hatchetfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Spiny_Hatchetfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/spiny-hatchetfish.webp"
                 }
             },
@@ -7228,6 +7338,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/canary_wrasse_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Canary_Wrasse_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/canary-wrasse.webp"
                 }
             },
@@ -7288,6 +7399,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/peppermint_angelfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Peppermint_Angelfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/peppermint-angelfish.webp"
                 }
             },
@@ -7348,6 +7460,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/leatherjacket_fish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Leatherjacket_Fish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/leatherjacket-fish.webp"
                 }
             },
@@ -7408,6 +7521,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/bluecheek_butterflyfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Bluecheek_Butterflyfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/bluecheek-butterflyfish.webp"
                 }
             },
@@ -7468,6 +7582,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/blacksaddled_coralgrouper_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Black-Saddled_Coral_Grouper_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/black-saddled-coral-grouper.webp"
                 }
             },
@@ -7528,6 +7643,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Sanke_Koi_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Calico_Koi_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/calico-koi.webp"
                 }
             },
@@ -7597,7 +7713,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/04/rainbow_porgy_icon.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/04/rainbow_porgy_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Red_Tilapia_Icon.png"
                 }
             },
             "attributes": {
@@ -7656,6 +7773,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/golden_wonder_killifish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Golden_Wonder_Killifish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/golden-wonder-killifish.webp"
                 }
             },
@@ -7727,6 +7845,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/phoenix_barb_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Phoenix_Barb_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/phoenix-barb.webp"
                 }
             },
@@ -7802,6 +7921,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/giant_snakehead_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Giant_Snakehead_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/giant-snakehead.webp"
                 }
             },
@@ -7872,6 +7992,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/river_tonguesole_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/River_Tonguesole_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/river-tonguesole.webp"
                 }
             },
@@ -7938,6 +8059,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/dwarf_snakehead_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Dwarf_Snakehead_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/dwarf-snakehead.webp"
                 }
             },
@@ -8004,6 +8126,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/spaghetti_eel_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Spaghetti_Eel_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/spaghetti-eel.webp"
                 }
             },
@@ -8063,6 +8186,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/small_yellow_croaker_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Small_Yellow_Croaker_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/small-yellow-croaker.webp"
                 }
             },
@@ -8137,6 +8261,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/blue_trim_parrotfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Blue_Trim_Parrotfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/blue-trim-parrotfish.webp"
                 }
             },
@@ -8211,6 +8336,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/red-breasted_wrasse_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Red-Breasted_Wrasse_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/red-breasted-wrasse.webp"
                 }
             },
@@ -8285,6 +8411,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/royal_angelfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Royal_Angelfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/royal-angelfish.webp"
                 }
             },
@@ -8355,6 +8482,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/honeycomb_stingray_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Leopard_Whipray_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/leopard-whipray.webp"
                 }
             },
@@ -8421,6 +8549,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/fairy_basslet_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Fairy_Basslet_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/fairy-basslet.webp"
                 }
             },
@@ -8491,6 +8620,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/turbot_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Turbot_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/turbot.webp"
                 }
             },
@@ -8561,6 +8691,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/blackfin_pearlfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Blackfin_Pearlfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/blackfin-pearlfish.webp"
                 }
             },
@@ -8635,6 +8766,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/speckled_peacock_bass_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Speckled_Peacock_Bass_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/speckled-peacock-bass.webp"
                 }
             },
@@ -8705,6 +8837,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/ropefish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Ropefish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/ropefish.webp"
                 }
             },
@@ -8771,6 +8904,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/blue_neon_cichlid_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Blue_Neon_Cichlid_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/blue-neon-cichlid.webp"
                 }
             },
@@ -8841,6 +8975,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/orange-blotched_pacu_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Orange-Blotched_Pacu_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/orange-blotched-pacu.webp"
                 }
             },
@@ -8911,6 +9046,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/electric_yellow_cichlid_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Electric_Yellow_Cichlid_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/electric-yellow-cichlid.webp"
                 }
             },
@@ -8981,6 +9117,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/hummingbird_tetra_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Hummingbird_Tetra_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/hummingbird-tetra.webp"
                 }
             },
@@ -9051,6 +9188,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/royal_tetra_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Royal_Tetra_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/royal-tetra.webp"
                 }
             },
@@ -9121,6 +9259,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/blue_tang_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Blue_Tang_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/blue-tang.webp"
                 }
             },
@@ -9191,6 +9330,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/four-line_wrasse_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Four-Line_Wrasse_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/four-line-wrasse.webp"
                 }
             },
@@ -9265,6 +9405,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/yellowfin_tuna_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Yellowfin_Tuna_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/yellowfin-tuna.webp"
                 }
             },
@@ -9339,6 +9480,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/rainbow_parrotfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Rainbow_Parrotfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/rainbow-parrotfish.webp"
                 }
             },
@@ -9409,6 +9551,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/04/whiptail_stingray_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Whiptail_Stingray_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/whiptail-stingray.webp"
                 }
             },
@@ -9479,6 +9622,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/gray_angelfish_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Gray_Angelfish_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/gray-angelfish.webp"
                 }
             },
@@ -9549,6 +9693,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/largetooth_flounder_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Largetooth_Flounder_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/largetooth-flounder.webp"
                 }
             },
@@ -9623,6 +9768,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/unicorn_sole_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Unicorn_Sole_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/unicorn-sole.webp"
                 }
             },
@@ -9697,6 +9843,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/spotless_ladybug_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Spotless_Ladybug_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/spotless-ladybug.webp"
                 }
             },
@@ -9757,6 +9904,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/blushing_snail_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Blushing_Snail_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/blushing-snail.webp"
                 }
             },
@@ -9817,6 +9965,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/white_scarab_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/White_Scarab_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/white-scarab-beetle.webp"
                 }
             },
@@ -9877,6 +10026,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/giant_hornet_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Giant_Hornet_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/giant-hornet.webp"
                 }
             },
@@ -9937,6 +10087,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/pale_grass_blue_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Pale_Grass_Blue_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/pale-grass-blue.webp"
                 }
             },
@@ -9997,6 +10148,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/giant_land_snail_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Giant_Land_Snail_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/giant-land-snail.webp"
                 }
             },
@@ -10057,6 +10209,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/blue_dasher_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Blue_Dasher_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/blue-dasher.webp"
                 }
             },
@@ -10117,6 +10270,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/gold-spotted_flower_chafer_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Gold-Spotted_Flower_Chafer_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/gold-spotted-flower-chafer.webp"
                 }
             },
@@ -10177,6 +10331,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/army_ant_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Army_Ant_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/army-ant.webp"
                 }
             },
@@ -10237,6 +10392,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/golden_emperor_moth_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Golden_Emperor_Moth_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/golden-emperor-moth.webp"
                 }
             },
@@ -10297,6 +10453,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/great_purple_hairstreak_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Great_Purple_Hairstreak_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/great-purple-hairstreak.webp"
                 }
             },
@@ -10357,6 +10514,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/blizzard_leopard_gecko_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Blizzard_Leopard_Gecko_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/blizzard-leopard-gecko.webp"
                 }
             },
@@ -10417,6 +10575,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/ground_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Ground_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/ground-beetle.webp"
                 }
             },
@@ -10492,6 +10651,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/forest_caterpillar_hunter_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Forest_Caterpillar_Hunter_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/forest-caterpillar-hunter.webp"
                 }
             },
@@ -10571,6 +10731,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/black_chafer_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Black_Chafer_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/black-chafer-beetle.webp"
                 }
             },
@@ -10646,6 +10807,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/bumblebee_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Bumblebee_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/bumblebee.webp"
                 }
             },
@@ -10716,6 +10878,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/honeypot_ant_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Honeypot_Ant_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/honeypot-ant.webp"
                 }
             },
@@ -10791,6 +10954,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/harvester_ant_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Harvester_Ant_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/harvester-ant.webp"
                 }
             },
@@ -10861,6 +11025,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/white-lipped_snail_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/White-Lipped_Snail_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/white-lipped-snail.webp"
                 }
             },
@@ -10931,6 +11096,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/bombardier_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Bombardier_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/bombardier-beetle.webp"
                 }
             },
@@ -11010,6 +11176,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/common_yellow_swallowtail_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Common_Yellow_Swallowtail_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/common-yellow-swallowtail.webp"
                 }
             },
@@ -11085,6 +11252,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/kabuto_beetle_icon-1.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Kabuto_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/kabuto-beetle.webp"
                 }
             },
@@ -11160,6 +11328,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/silk_moth_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Silk_Moth_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/silk-moth.webp"
                 }
             },
@@ -11235,6 +11404,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/golden_turtle_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Indigo_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/indigo-beetle.webp"
                 }
             },
@@ -11305,6 +11475,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/elephant_hawk_moth_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Elephant_Hawk_Moth_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/elephant-hawk-moth.webp"
                 }
             },
@@ -11380,6 +11551,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/veil_hook_moth_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Veil_Hook_Moth_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/veil-hook-moth.webp"
                 }
             },
@@ -11454,6 +11626,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/green_tortoise_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Green_Tortoise_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/green-tortoise-beetle.webp"
                 }
             },
@@ -11524,6 +11697,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/leopard_gecko_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Leopard_Gecko_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/leopard-gecko.webp"
                 }
             },
@@ -11594,6 +11768,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/rosalia_longhorn_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Rosalia_Longhorn_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/rosalia-longhorn-beetle.webp"
                 }
             },
@@ -11654,6 +11829,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/tiger_butterfly_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Common_Tiger_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/common-tiger.webp"
                 }
             },
@@ -11728,6 +11904,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/firefly_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Firefly_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/firefly.webp"
                 }
             },
@@ -11803,6 +11980,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/azure_metallic_hedge_blue_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Azure_Metallic_Hedge_Blue_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/azure-metallic-hedge-blue.webp"
                 }
             },
@@ -11878,6 +12056,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/bluebottle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Common_Bluebottle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/common-bluebottle.webp"
                 }
             },
@@ -11948,6 +12127,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/wandering_glider_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Wandering_Glider_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/wandering-glider.webp"
                 }
             },
@@ -12022,6 +12202,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/red-necked_longhorn_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Red-Necked_Longhorn_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/red-necked-longhorn-beetle.webp"
                 }
             },
@@ -12092,6 +12273,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/blue_riverdamselfly_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Blue_Riverdamselfly_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/blue-riverdamselfly.webp"
                 }
             },
@@ -12158,6 +12340,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/woolly_aphid_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Woolly_Aphid_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/woolly-aphid.webp"
                 }
             },
@@ -12218,6 +12401,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/snowy_window_firefly_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Snowy_Window_Firefly_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/snowy-window-firefly.webp"
                 }
             },
@@ -12278,6 +12462,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/mantis_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Mantis_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/mantis.webp"
                 }
             },
@@ -12353,6 +12538,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/aurora_swallowtail_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Aurora_Swallowtail_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/aurora-swallowtail.webp"
                 }
             },
@@ -12423,6 +12609,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/six-spot_ground_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Six-Spot_Ground_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/six-spot-ground-beetle.webp"
                 }
             },
@@ -12493,6 +12680,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/sunset_moth_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Sunset_Moth_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/sunset-moth.webp"
                 }
             },
@@ -12567,6 +12755,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/hummingbird_hawkmoth_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Hummingbird_Hawkmoth_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/hummingbird-hawkmoth.webp"
                 }
             },
@@ -12637,6 +12826,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/dark_stag_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Dark_Stag_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/dark-stag-beetle.webp"
                 }
             },
@@ -12707,6 +12897,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/savagei_stag_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Savagei_Stag_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/savagei-stag-beetle.webp"
                 }
             },
@@ -12777,6 +12968,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/dung_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Dung_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/dung-beetle.webp"
                 }
             },
@@ -12847,6 +13039,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/butterfly_dragonfly_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Butterfly_Dragonfly_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/butterfly-dragonfly.webp"
                 }
             },
@@ -12922,6 +13115,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/squeaking_silkmoth_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Squeaking_Silkmoth_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/squeaking-silkmoth.webp"
                 }
             },
@@ -12997,6 +13191,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/guava_skipper_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Guava_Skipper_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/guava-skipper.webp"
                 }
             },
@@ -13067,6 +13262,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/morgans_sphinx_moth_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Morgan's_Sphinx_Moth_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/morgans-sphinx-moth.webp"
                 }
             },
@@ -13137,6 +13333,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/jupiter_isopod_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Jupiter_Isopod_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/jupiter-isopod.webp"
                 }
             },
@@ -13197,6 +13394,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/clown_isopod_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Clown_Isopod_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/clown-isopod.webp"
                 }
             },
@@ -13257,6 +13455,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/scarlet_skimmer_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Scarlet_Skimmer_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/scarlet-skimmer.webp"
                 }
             },
@@ -13322,6 +13521,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/dark_bee_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Dark_Bee_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/dark-bee.webp"
                 }
             },
@@ -13387,6 +13587,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/spider_wasp_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Spider_Wasp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/spider-wasp.webp"
                 }
             },
@@ -13447,6 +13648,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/yeti_isopod_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Yeti_Isopod_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/yeti-isopod.webp"
                 }
             },
@@ -13507,6 +13709,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/odorous_house_ant_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Odorous_House_Ant_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/odorous-house-ant.webp"
                 }
             },
@@ -13567,6 +13770,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/candy_red_pill_millipede_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Candy_Red_Pill_Millipede_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/candy-red-pill-millipede.webp"
                 }
             },
@@ -13627,6 +13831,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/metallic_comb-clawed_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Metallic_Comb-Clawed_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/metallic-comb-clawed-beetle.webp"
                 }
             },
@@ -13687,6 +13892,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/satin_moth_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Satin_Moth_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/satin-moth.webp"
                 }
             },
@@ -13752,6 +13958,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/yellow-headed_yellowjacket_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Yellow-Headed_Yellowjacket_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/yellow-headed-yellowjacket.webp"
                 }
             },
@@ -13817,6 +14024,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/corrugated_leaf_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Corrugated_Leaf_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/corrugated-leaf-beetle.webp"
                 }
             },
@@ -13882,6 +14090,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/stinky_giant_mountain_ant_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Stinky_Giant_Mountain_Ant_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/stinky-giant-mountain-ant.webp"
                 }
             },
@@ -13942,6 +14151,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/orchid_mantis_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Orchid_Mantis_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/orchid-mantis.webp"
                 }
             },
@@ -14002,6 +14212,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/honey_bee_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Honey_Bee_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/honey-bee.webp"
                 }
             },
@@ -14067,6 +14278,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/five-bar_swordtail_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Five-Bar_Swordtail_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/five-bar-swordtail.webp"
                 }
             },
@@ -14127,6 +14339,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/oleander_hawk_moth_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Oleander_Hawk_Moth_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/oleander-hawk-moth.webp"
                 }
             },
@@ -14187,6 +14400,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/unicolored_scarab_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Unicolored_Scarab_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/unicolored-scarab-beetle.webp"
                 }
             },
@@ -14252,6 +14466,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/crimson_tip_butterfly_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Crimson_Tip_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/crimson-tip.webp"
                 }
             },
@@ -14312,6 +14527,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/coffee_clearwing_moth_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Coffee_Clearwing_Moth_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/coffee-clearwing-moth.webp"
                 }
             },
@@ -14372,6 +14588,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/milu_stag_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Milu_Stag_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/milu-stag-beetle.webp"
                 }
             },
@@ -14432,6 +14649,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/jewel_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Jewel_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/jewel-beetle.webp"
                 }
             },
@@ -14492,6 +14710,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/constable_butterfly_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Constable_Butterfly_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/constable-butterfly.webp"
                 }
             },
@@ -14552,6 +14771,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/jade_baron_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Jade_Baron_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/jade-baron.webp"
                 }
             },
@@ -14617,6 +14837,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/moon_moth_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Moon_Moth_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/moon-moth.webp"
                 }
             },
@@ -14677,6 +14898,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/helena_morpho_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Helena_Morpho_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/helena-morpho.webp"
                 }
             },
@@ -14737,6 +14959,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/green-banded_urania_moth_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Green-Banded_Urania_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/green-banded-urania.webp"
                 }
             },
@@ -14797,6 +15020,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/banded_skimmer_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Banded_Skimmer_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/banded-skimmer.webp"
                 }
             },
@@ -14857,6 +15081,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/rimmed_window_firefly_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Rimmed_Window_Firefly_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/rimmed-window-firefly.webp"
                 }
             },
@@ -14917,6 +15142,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/small_tortoiseshell_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Small_Tortoiseshell_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/small-tortoiseshell.webp"
                 }
             },
@@ -14977,6 +15203,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/crimson_marsh_glider_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Crimson_Marsh_Glider_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/crimson-marsh-glider.webp"
                 }
             },
@@ -15047,6 +15274,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/redbase_jezebel_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Redbase_Jezebel_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/redbase-jezebel.webp"
                 }
             },
@@ -15121,6 +15349,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/sixbar_swordtail_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Sixbar_Swordtail_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/sixbar-swordtail.webp"
                 }
             },
@@ -15195,6 +15424,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/green_flat-horned_leaf_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Green_Flat-Horned_Leaf_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/green-flat-horned-leaf-beetle.webp"
                 }
             },
@@ -15269,6 +15499,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/empress_butterfly_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Empress_Butterfly_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/empress-butterfly.webp"
                 }
             },
@@ -15339,6 +15570,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/common_flangetail_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Common_Flangetail_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/common-flangetail.webp"
                 }
             },
@@ -15409,6 +15641,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/common_red_stag_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Common_Red_Stag_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/common-red-stag-beetle.webp"
                 }
             },
@@ -15479,6 +15712,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/common_mapwing_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Common_Mapwing_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/common-mapwing.webp"
                 }
             },
@@ -15549,6 +15783,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/metallic_wood-boring_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Metallic_Wood-Boring_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/metallic-wood-boring-beetle.webp"
                 }
             },
@@ -15623,6 +15858,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/cape_honey_bee_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Cape_Honey_Bee_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/cape-honey-bee.webp"
                 }
             },
@@ -15697,6 +15933,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/red_false_acraea_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Red_False_Acraea_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/red-false-acraea.webp"
                 }
             },
@@ -15771,6 +16008,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/goliath_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Goliath_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/goliath-beetle.webp"
                 }
             },
@@ -15845,6 +16083,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/owl_butterfly_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Owl_Butterfly_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/owl-butterfly.webp"
                 }
             },
@@ -15915,6 +16154,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/giant_helicopter_damselfly_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Giant_Helicopter_Damselfly_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/giant-helicopter-damselfly.webp"
                 }
             },
@@ -15985,6 +16225,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/giant_flower_beetle_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Giant_Flower_Beetle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/giant-flower-beetle.webp"
                 }
             },
@@ -16055,6 +16296,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/ghostly_silkmoth_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Ghostly_Silkmoth_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/ghostly-silkmoth.webp"
                 }
             },
@@ -16125,6 +16367,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crystal_crab_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Crystal_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/crystal-crab.webp"
                 }
             },
@@ -16185,6 +16428,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/electric_blue_hermit_crab_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Electric_Blue_Hermit_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/electric-blue-hermit-crab.webp"
                 }
             },
@@ -16245,6 +16489,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/whiteleg_shrimp_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Whiteleg_Shrimp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/whiteleg-shrimp.webp"
                 }
             },
@@ -16305,6 +16550,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/calling_fiddler_crab_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Calling_Fiddler_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/calling-fiddler-crab.webp"
                 }
             },
@@ -16365,6 +16611,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/stained_collector_urchin_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Stained_Collector_Urchin_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/stained-collector-urchin.webp"
                 }
             },
@@ -16425,6 +16672,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/green_abalone_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Green_Abalone_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/green-abalone.webp"
                 }
             },
@@ -16485,6 +16733,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/red_swimming_crab_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Red_Swimming_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/red-swimming-crab.webp"
                 }
             },
@@ -16545,6 +16794,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/calico_box_crab_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Calico_Box_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/calico-box-crab.webp"
                 }
             },
@@ -16605,6 +16855,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/deep-sea_clawed_lobster_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Deep-Sea_Clawed_Lobster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/deep-sea-clawed-lobster.webp"
                 }
             },
@@ -16665,6 +16916,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/regal_thorny_oyster_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Regal_Thorny_Oyster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/regal-thorny-oyster.webp"
                 }
             },
@@ -16725,6 +16977,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/giant_isopod_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Giant_Isopod_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/giant-isopod.webp"
                 }
             },
@@ -16785,6 +17038,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/round_bald_crab_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Round_Bald_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/round-bald-crab.webp"
                 }
             },
@@ -16845,6 +17099,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/True_Lobster_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/True_Lobster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/true-lobster.webp"
                 }
             },
@@ -16919,6 +17174,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Hermit_Crab_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Hermit_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/hermit-crab.webp"
                 }
             },
@@ -16994,6 +17250,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Tiger_Prawn_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Tiger_Prawn_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/tiger-prawn.webp"
                 }
             },
@@ -17073,6 +17330,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Sea_Urchin_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Sea_Urchin_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/sea-urchin.webp"
                 }
             },
@@ -17148,6 +17406,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Red_Egg_Crab_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Red_Egg_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/red-egg-crab.webp"
                 }
             },
@@ -17218,6 +17477,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Heart_Cockle_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Heart_Cockle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/heart-cockle.webp"
                 }
             },
@@ -17288,6 +17548,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Flat_Rock_Crab_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Flat_Rock_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/flat-rock-crab.webp"
                 }
             },
@@ -17362,6 +17623,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Tuxedo_Sea_Urchin_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Tuxedo_Sea_Urchin_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/tuxedo-sea-urchin.webp"
                 }
             },
@@ -17432,6 +17694,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Pearl_Oyster_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Pearl_Oyster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/pearl-oyster.webp"
                 }
             },
@@ -17507,6 +17770,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Neptune_Lobster_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Neptune_Lobster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/neptune-lobster.webp"
                 }
             },
@@ -17577,6 +17841,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Fire_Urchin_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Fire_Urchin_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/fire-urchin.webp"
                 }
             },
@@ -17651,6 +17916,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Spiny_Blind_Lobster_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Spiny_Blind_Lobster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/spiny-blind-lobster.webp"
                 }
             },
@@ -17725,6 +17991,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Deep-Sea_Coral_Crab_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Deep-Sea_Coral_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/deep-sea-coral-crab.webp"
                 }
             },
@@ -17795,6 +18062,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Moon_Crab_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Moon_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/moon-crab.webp"
                 }
             },
@@ -17870,6 +18138,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Banded_Coral_Shrimp_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Banded_Coral_Shrimp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/banded-coral-shrimp.webp"
                 }
             },
@@ -17944,6 +18213,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/thorny_oyster_icon-1.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Thorny_Oyster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/thorny-oyster.webp"
                 }
             },
@@ -18018,6 +18288,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/scalloped_spiny_lobster_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Scalloped_Spiny_Lobster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/scalloped-spiny-lobster.webp"
                 }
             },
@@ -18088,6 +18359,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/fiddler_crab_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Fiddler_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/fiddler-crab.webp"
                 }
             },
@@ -18158,6 +18430,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/sea_cactus_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Sea_Cactus_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/sea-cactus.webp"
                 }
             },
@@ -18218,6 +18491,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/bubble-tip_anemone_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Bubble-Tip_Anemone_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/bubble-tip-anemone.webp"
                 }
             },
@@ -18278,6 +18552,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/keeltail_mantis_shrimp_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Keeltail_Mantis_Shrimp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/keeltail-mantis-shrimp.webp"
                 }
             },
@@ -18338,6 +18613,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/tuberculate_pebble_crab_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Tuberculate_Pebble_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/tuberculate-pebble-crab.webp"
                 }
             },
@@ -18398,6 +18674,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Ornate_Rock_Lobster_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Ornate_Rock_Lobster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/ornate-rock-lobster.webp"
                 }
             },
@@ -18468,6 +18745,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/red_spotted_porcelain_crab_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Red_Spotted_Porcelain_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/red-spotted-porcelain-crab.webp"
                 }
             },
@@ -18538,6 +18816,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Sally_Lightfoot_Crab_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Sally_Lightfoot_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/sally-lightfoot-crab.webp"
                 }
             },
@@ -18608,6 +18887,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Pink_Spiny_Lobster_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Pink_Spiny_Lobster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/pink-spiny-lobster.webp"
                 }
             },
@@ -18682,6 +18962,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/royal_cloak_scallop_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Royal_Cloak_Scallop_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/royal-cloak-scallop.webp"
                 }
             },
@@ -18742,6 +19023,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/melo_melo_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Melo_Melo_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/melo-melo.webp"
                 }
             },
@@ -18802,6 +19084,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/purple_reef_lobster_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Purple_Reef_Lobster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/purple-reef-lobster.webp"
                 }
             },
@@ -18862,6 +19145,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/strawberry_crab_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Strawberry_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/strawberry-crab.webp"
                 }
             },
@@ -18922,6 +19206,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/blue_crab_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Blue_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/blue-crab.webp"
                 }
             },
@@ -18982,6 +19267,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/langoustine_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Langoustine_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/langoustine.webp"
                 }
             },
@@ -19042,6 +19328,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/sea_pineapple_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Sea_Pineapple_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/sea-pineapple.webp"
                 }
             },
@@ -19102,6 +19389,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/three-spot_swimming_crab_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Three-Spot_Swimming_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/three-spot-swimming-crab.webp"
                 }
             },
@@ -19162,6 +19450,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/brown_crab_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Brown_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/brown-crab.webp"
                 }
             },
@@ -19227,6 +19516,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/red_spiny_lobster_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Red_Spiny_Lobster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/red-spiny-lobster.webp"
                 }
             },
@@ -19287,6 +19577,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/green_rock_lobster_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Green_Rock_Lobster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/green-rock-lobster.webp"
                 }
             },
@@ -19347,6 +19638,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/argus_spiny_lobster_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Argus_Spiny_Lobster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/argus-spiny-lobster.webp"
                 }
             },
@@ -19407,6 +19699,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/milky_fiddler_crab_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Milky_Fiddler_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/milky-fiddler-crab.webp"
                 }
             },
@@ -19467,6 +19760,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/spear_lobster_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Spear_Lobster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/spear-lobster.webp"
                 }
             },
@@ -19527,6 +19821,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Bean-Shaped_Fist_Crab_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Pea_Pebble_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/pea-pebble-crab.webp"
                 }
             },
@@ -19587,6 +19882,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Skunk_Cleaner_Shrimp_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Skunk_Cleaner_Shrimp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/skunk-cleaner-shrimp.webp"
                 }
             },
@@ -19647,6 +19943,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Mantis_Shrimp_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Mantis_Shrimp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/mantis-shrimp.webp"
                 }
             },
@@ -19707,6 +20004,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Green_Sea_Urchin_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Green_Sea_Urchin_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/green-sea-urchin.webp"
                 }
             },
@@ -19767,6 +20065,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Painted_Lobster_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Painted_Lobster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/painted-lobster.webp"
                 }
             },
@@ -19827,6 +20126,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/striped_bumblebee_shrimp_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Striped_Bumblebee_Shrimp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/striped-bumblebee-shrimp.webp"
                 }
             },
@@ -19887,6 +20187,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Multicolored_Spiny_Oyster_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Multicolored_Spiny_Oyster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/multicolored-spiny-oyster.webp"
                 }
             },
@@ -19947,6 +20248,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Magnificent_Anemone_Shrimp_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Magnificent_Anemone_Shrimp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/magnificent-anemone-shrimp.webp"
                 }
             },
@@ -20007,6 +20309,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Ribbed_Cockle_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Ribbed_Cockle_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/ribbed-cockle.webp"
                 }
             },
@@ -20067,6 +20370,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/blue_lobster_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Blue_Lobster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/blue-lobster.webp"
                 }
             },
@@ -20127,6 +20431,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/razor_clam_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Razor_Clam_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/razor-clam.webp"
                 }
             },
@@ -20187,6 +20492,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/sand_striker_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Sand_Striker_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/sand-striker.webp"
                 }
             },
@@ -20247,6 +20553,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/golden_mantis_shrimp_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Golden_Mantis_Shrimp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/golden-mantis-shrimp.webp"
                 }
             },
@@ -20307,6 +20614,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/10/skeleton_panda_sea_squirt_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Skeleton_Panda_Sea_Squirt_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/skeleton-panda-sea-squirt.webp"
                 }
             },
@@ -20367,6 +20675,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Purple_Scallop_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Purple_Scallop_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/purple-scallop.webp"
                 }
             },
@@ -20437,6 +20746,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Angel_Red_Shrimp_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Angel_Red_Shrimp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/angel-red-shrimp.webp"
                 }
             },
@@ -20507,6 +20817,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Hingebeak_Shrimp_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Hingebeak_Shrimp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/hingebeak-shrimp.webp"
                 }
             },
@@ -20573,6 +20884,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Zebra_Mantis_Shrimp_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Zebra_Mantis_Shrimp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/zebra-mantis-shrimp.webp"
                 }
             },
@@ -20639,6 +20951,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Flat%E2%80%91Clawed_Hermit_Crab_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Flat-Clawed_Hermit_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/flat-clawed-hermit-crab.webp"
                 }
             },
@@ -20709,6 +21022,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/flower_crab_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Flower_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/flower-crab.webp"
                 }
             },
@@ -20779,6 +21093,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/peacock_mantis_shrimp_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Peacock_Mantis_Shrimp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/peacock-mantis-shrimp.webp"
                 }
             },
@@ -20849,6 +21164,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/disk_abalone_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Disk_Abalone_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/disk-abalone.webp"
                 }
             },
@@ -20923,6 +21239,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Striped_Hermit_Crab_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Striped_Hermit_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/striped-hermit-crab.webp"
                 }
             },
@@ -20993,6 +21310,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Six-Rayed_Star_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Six-Rayed_Star_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/six-rayed-star.webp"
                 }
             },
@@ -21059,6 +21377,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Candy-Striped_Shrimp_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Candy-Striped_Shrimp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/candy-striped-shrimp.webp"
                 }
             },
@@ -21129,6 +21448,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Rainbow_Mantis_Shrimp_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Rainbow_Mantis_Shrimp_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/rainbow-mantis-shrimp.webp"
                 }
             },
@@ -21199,6 +21519,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Black_Crab_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Black_Crab_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/black-crab.webp"
                 }
             },
@@ -21269,6 +21590,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/03/Cushion_Star_Icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Cushion_Star_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/cushion-star.webp"
                 }
             },
@@ -21339,6 +21661,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/morning_sun_star_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Morning_Sun_Star_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/morning-sun-star.webp"
                 }
             },
@@ -21409,6 +21732,7 @@
             "image": {
                 "urls": {
                     "petithub": "https://petithub.ru/wp-content/uploads/2026/05/pronghorn_spiny_lobster_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Pronghorn_Spiny_Lobster_Icon.png",
                     "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/pronghorn-spiny-lobster.webp"
                 }
             },
@@ -21478,7 +21802,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-002.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-002.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Tomato_Icon.png"
                 }
             },
             "attributes": {
@@ -21576,7 +21901,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-007.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-007.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Wheat_Icon.png"
                 }
             },
             "attributes": {
@@ -21673,7 +21999,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-012.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-012.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Melon_Icon.png"
                 }
             },
             "attributes": {
@@ -21770,7 +22097,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-017.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-017.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Pepper_Icon.png"
                 }
             },
             "attributes": {
@@ -21867,7 +22195,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-022.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-022.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Rice_Icon.png"
                 }
             },
             "attributes": {
@@ -21964,7 +22293,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-027.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-027.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Passion_Fruit_Icon.png"
                 }
             },
             "attributes": {
@@ -22053,7 +22383,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-032.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-032.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Potato_Icon.png"
                 }
             },
             "attributes": {
@@ -22151,7 +22482,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-037.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-037.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Pineapple_Icon.png"
                 }
             },
             "attributes": {
@@ -22248,7 +22580,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-042.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-042.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Cabbage_Icon.png"
                 }
             },
             "attributes": {
@@ -22345,7 +22678,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-047.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-047.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Corn_Icon.png"
                 }
             },
             "attributes": {
@@ -22442,7 +22776,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-052.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-052.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Strawberry_Icon.png"
                 }
             },
             "attributes": {
@@ -22539,7 +22874,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-057.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-057.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Cucumber_Icon.png"
                 }
             },
             "attributes": {
@@ -22636,7 +22972,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-062.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-062.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Carrot_Icon.png"
                 }
             },
             "attributes": {
@@ -22734,7 +23071,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-067.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-067.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Eggplant_Icon.png"
                 }
             },
             "attributes": {
@@ -22831,7 +23169,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_072.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_072.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Garlic_Icon.png"
                 }
             },
             "attributes": {
@@ -22925,7 +23264,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_077.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_077.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Dragon_Fruit_Icon.png"
                 }
             },
             "attributes": {
@@ -23019,7 +23359,8 @@
             },
             "image": {
                 "urls": {
-                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_082.webp"
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_082.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Blueberry_Icon.png"
                 }
             },
             "attributes": {
