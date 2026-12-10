@@ -62,6 +62,7 @@ Journey milestones from gameta.gg's neighbor pages (English and Russian), used w
 - Isaki's and Yunguo's milestones keep their ids, kinds and counts, so marked progress stays. Three of Isaki's titles follow gameta: Beetle Battle Initiate, Beetle Trainer, Master Battle Beetle Trainer.
 - A neighbor's own track has its name in the new `track` field (e.g. "Crop Garden", «Огород»).
 - No Journey: the 5 main-story characters (none in the game) and Frostia (not on gameta yet).
+- Pictures: 48 critters (18 fish, 24 bugs, 6 shore dwellers) and 5 crops (Tomato, Pepper, Rice, Potato, Carrot) now show PetitHub's art. Their Fandom pictures had a coloured circle baked in (purple behind critters, teal behind crops) that looked like the Omnidex's Rare ring; the Fandom URL is dropped where PetitHub has one, and petitplanetwiki.net's (which has the same circle) stays as the last fallback. Neighbor pictures and icons are still Fandom's.
 
 ## Data v9 — 2026-12-09
 
