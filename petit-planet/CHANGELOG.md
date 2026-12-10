@@ -74,4 +74,5 @@ Furniture, clothes and outfits from gameta.gg (English and Russian), used with t
 - `outfits`: 43 outfits. Their pieces as `pieces`, a list of `clothes.*` entry ids (223 in all), how to get them, quality, and an end date for the 4 that are limited.
 - Quality is gameta's, in its Russian wording: Common, Uncommon, Rare, Stellar, Miracle (Среднее, Высокое, Редкое, Особое, Чудесное). Furniture pages give only the tile color, which maps to the same names.
 - Pictures are gameta's. They are paths on the new `gameta` image host, which loads them through gameta's image resizer.
+- How to get: the shop that sells a piece, as gameta's page names it. Four craftable pieces have a price but no named shop (Red Oak Cushioned Chair, Harvest Cart, Food Stall, Rustic Wooden Fence); they list "Shop" («Магазин») next to Crafting.
 - Nothing published before changed.
