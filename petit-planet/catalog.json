@@ -1,7 +1,7 @@
 {
     "dataVersion": 11,
     "gameId": "petit-planet",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-11",
     "sources": [
         {
             "id": "fandom",
@@ -148142,6 +148142,37 @@
                     }
                 },
                 "symbol": true,
+                "catches": [
+                    "shore.whiteleg-shrimp",
+                    "shore.deep-sea-clawed-lobster",
+                    "shore.true-lobster-icon",
+                    "shore.neptune-lobster-icon",
+                    "shore.spiny-blind-lobster-icon",
+                    "shore.banded-coral-shrimp-icon",
+                    "shore.scalloped-spiny-lobster",
+                    "shore.keeltail-mantis-shrimp",
+                    "shore.ornate-rock-lobster-icon",
+                    "shore.pink-spiny-lobster-icon",
+                    "shore.purple-reef-lobster",
+                    "shore.red-spiny-lobster",
+                    "shore.green-rock-lobster",
+                    "shore.argus-spiny-lobster",
+                    "shore.spear-lobster",
+                    "shore.skunk-cleaner-shrimp-icon",
+                    "shore.mantis-shrimp-icon",
+                    "shore.painted-lobster-icon",
+                    "shore.striped-bumblebee-shrimp",
+                    "shore.magnificent-anemone-shrimp-icon",
+                    "shore.blue-lobster",
+                    "shore.golden-mantis-shrimp",
+                    "shore.angel-red-shrimp-icon",
+                    "shore.hingebeak-shrimp-icon",
+                    "shore.zebra-mantis-shrimp-icon",
+                    "shore.peacock-mantis-shrimp",
+                    "shore.candy-striped-shrimp-icon",
+                    "shore.rainbow-mantis-shrimp-icon",
+                    "shore.pronghorn-spiny-lobster"
+                ],
                 "sources": [
                     "gameta"
                 ]
