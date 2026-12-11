@@ -1,7 +1,7 @@
 {
-    "dataVersion": 11,
+    "dataVersion": 12,
     "gameId": "petit-planet",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-12",
     "sources": [
         {
             "id": "fandom",
@@ -147694,6 +147694,80 @@
                     }
                 },
                 "symbol": true,
+                "catches": [
+                    "fish.noodlefish",
+                    "fish.red-garra",
+                    "fish.mint-tetra",
+                    "fish.burtons-mouthbrooder",
+                    "fish.lyretail-killifish",
+                    "fish.redfin-pickerel",
+                    "fish.shiro-utsuri-koi",
+                    "fish.argus-snakehead",
+                    "fish.silver-arowana",
+                    "fish.giant-freshwater-stingray",
+                    "fish.whitespotted-pike",
+                    "fish.blackspotted-pike",
+                    "fish.grass-carp",
+                    "fish.rainbow-trout",
+                    "fish.mosquitofish",
+                    "fish.red-line-torpedo-barb",
+                    "fish.redmoon-snakehead",
+                    "fish.sunny-bream",
+                    "fish.rice-fish",
+                    "fish.shadow-bass",
+                    "fish.golden-trout",
+                    "fish.sockeye-salmon",
+                    "fish.black-tilapia-render",
+                    "fish.red-spotted-loach",
+                    "fish.eel-loach",
+                    "fish.yellow-dappled-koi",
+                    "fish.hooksnout-carp",
+                    "fish.lights-bitterling",
+                    "fish.red-striped-perch",
+                    "fish.spined-loach",
+                    "fish.chum-salmon",
+                    "fish.pond-smelt",
+                    "fish.black-carp",
+                    "fish.white-cloud-minnow",
+                    "fish.piranha",
+                    "fish.oscar",
+                    "fish.kaluga",
+                    "fish.arapaima",
+                    "fish.cherry-salmon",
+                    "fish.zebrafish",
+                    "fish.obscure-pufferfish",
+                    "fish.goldfish",
+                    "fish.alligator-gar",
+                    "fish.rainbow-shiner",
+                    "fish.silver-pacu",
+                    "fish.gold-leopard-dojo-loach",
+                    "fish.pao-puffer",
+                    "fish.golden-puffer",
+                    "fish.fire-eel",
+                    "fish.rose-danio",
+                    "fish.taimen",
+                    "fish.sweetfish",
+                    "fish.neon-tetra",
+                    "fish.dark-snakehead",
+                    "fish.sharpbelly",
+                    "fish.river-trout",
+                    "fish.sanke-koi-icon",
+                    "fish.rainbow-porgy",
+                    "fish.golden-wonder-killifish",
+                    "fish.phoenix-barb",
+                    "fish.giant-snakehead",
+                    "fish.river-tonguesole",
+                    "fish.dwarf-snakehead",
+                    "fish.spaghetti-eel",
+                    "fish.blackfin-pearlfish",
+                    "fish.speckled-peacock-bass",
+                    "fish.ropefish",
+                    "fish.blue-neon-cichlid",
+                    "fish.orange-blotched-pacu",
+                    "fish.electric-yellow-cichlid",
+                    "fish.hummingbird-tetra",
+                    "fish.royal-tetra"
+                ],
                 "sources": [
                     "gameta"
                 ]
@@ -147710,8 +147784,24 @@
                     }
                 },
                 "symbol": true,
+                "catches": [
+                    "crops.melon",
+                    "crops.passion-fruit",
+                    "crops.pineapple",
+                    "crops.strawberry",
+                    "crops.dragon-fruit",
+                    "crops.blueberry"
+                ],
+                "members": [
+                    "apple",
+                    "avocado",
+                    "cactus-fruit",
+                    "mango",
+                    "plum"
+                ],
                 "sources": [
-                    "gameta"
+                    "gameta",
+                    "ppwiki"
                 ]
             },
             {
@@ -147760,6 +147850,11 @@
                     }
                 },
                 "symbol": true,
+                "catches": [
+                    "crops.wheat",
+                    "crops.rice",
+                    "crops.corn"
+                ],
                 "sources": [
                     "gameta"
                 ]
@@ -147792,8 +147887,13 @@
                     }
                 },
                 "symbol": true,
+                "catches": [
+                    "crops.cabbage",
+                    "crops.cucumber"
+                ],
                 "sources": [
-                    "gameta"
+                    "gameta",
+                    "ppwiki"
                 ]
             },
             {
@@ -148023,8 +148123,12 @@
                     }
                 },
                 "symbol": true,
+                "catches": [
+                    "crops.strawberry"
+                ],
                 "sources": [
-                    "gameta"
+                    "gameta",
+                    "ppwiki"
                 ]
             },
             {
@@ -148039,8 +148143,13 @@
                     }
                 },
                 "symbol": true,
+                "catches": [
+                    "crops.tomato",
+                    "crops.pepper"
+                ],
                 "sources": [
-                    "gameta"
+                    "gameta",
+                    "ppwiki"
                 ]
             },
             {
@@ -148073,6 +148182,74 @@
                     }
                 },
                 "symbol": true,
+                "catches": [
+                    "fish.pinktail-triggerfish",
+                    "fish.brown-marbled-grouper",
+                    "fish.king-salmon",
+                    "fish.orangeside-triggerfish",
+                    "fish.half-and-half-chromis",
+                    "fish.leopard-flounder",
+                    "fish.peacock-sole",
+                    "fish.bluespotted-ribbontail-ray",
+                    "fish.round-ribbontail-ray",
+                    "fish.peacock-flounder",
+                    "fish.bluefin-tuna",
+                    "fish.sheepshead-wrasse",
+                    "fish.pink-square-anthias",
+                    "fish.bluelined-angelfish",
+                    "fish.anchovy",
+                    "fish.red-hind",
+                    "fish.golden-threadfin-bream",
+                    "fish.blackspot-tuskfish",
+                    "fish.silver-pomfret",
+                    "fish.longtail-butterfly-ray",
+                    "fish.regal-tang",
+                    "fish.blue-blanquillo",
+                    "fish.moonfish",
+                    "fish.emperor-angelfish",
+                    "fish.large-yellow-croaker",
+                    "fish.green-pilchard",
+                    "fish.ornate-angelfish",
+                    "fish.bay-salmon",
+                    "fish.yellow-boxfish",
+                    "fish.milkfish",
+                    "fish.clownfish",
+                    "fish.barred-spinefoot",
+                    "fish.cod",
+                    "fish.tiger-puffer",
+                    "fish.orangeback-fairy-wrasse",
+                    "fish.smallscale-toothfish",
+                    "fish.seagrass-wrasse",
+                    "fish.yellowfin-seabream",
+                    "fish.red-stingray",
+                    "fish.snowflake-moray",
+                    "fish.ocean-sunfish",
+                    "fish.leopard-coral-grouper",
+                    "fish.yellowback-demoiselle",
+                    "fish.whitetail-dascyllus",
+                    "fish.golden-pinecone-fish",
+                    "fish.spiny-hatchetfish",
+                    "fish.canary-wrasse",
+                    "fish.peppermint-angelfish",
+                    "fish.leatherjacket-fish",
+                    "fish.bluecheek-butterflyfish",
+                    "fish.blacksaddled-coralgrouper",
+                    "fish.small-yellow-croaker",
+                    "fish.blue-trim-parrotfish",
+                    "fish.red-breasted-wrasse",
+                    "fish.royal-angelfish",
+                    "fish.honeycomb-stingray",
+                    "fish.fairy-basslet",
+                    "fish.turbot",
+                    "fish.blue-tang",
+                    "fish.four-line-wrasse",
+                    "fish.yellowfin-tuna",
+                    "fish.rainbow-parrotfish",
+                    "fish.whiptail-stingray",
+                    "fish.gray-angelfish",
+                    "fish.largetooth-flounder",
+                    "fish.unicorn-sole"
+                ],
                 "sources": [
                     "gameta"
                 ]
@@ -148225,8 +148402,22 @@
                     }
                 },
                 "symbol": true,
+                "catches": [
+                    "crops.tomato",
+                    "crops.pepper",
+                    "crops.potato",
+                    "crops.cabbage",
+                    "crops.cucumber",
+                    "crops.carrot",
+                    "crops.eggplant",
+                    "crops.garlic"
+                ],
+                "members": [
+                    "bamboo-shoot"
+                ],
                 "sources": [
-                    "gameta"
+                    "gameta",
+                    "ppwiki"
                 ]
             },
             {
@@ -148259,8 +148450,12 @@
                     }
                 },
                 "symbol": true,
+                "catches": [
+                    "crops.pineapple"
+                ],
                 "sources": [
-                    "gameta"
+                    "gameta",
+                    "ppwiki"
                 ]
             },
             {
@@ -148275,8 +148470,12 @@
                     }
                 },
                 "symbol": true,
+                "catches": [
+                    "crops.carrot"
+                ],
                 "sources": [
-                    "gameta"
+                    "gameta",
+                    "ppwiki"
                 ]
             }
         ],

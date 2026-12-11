@@ -100,3 +100,13 @@ The cookbook, from gameta.gg's dish pages (English and Russian), in the new `rec
 - 49 ingredients. 23 of their gameta pictures are plain white symbols (Fish, Fruit, Lobster…), marked `symbol` so the app can color them. 21 ingredients link to what you catch or grow, by name: crops of the same name, and the shore's lobsters, crabs (not hermit crabs) and sea urchins. Shrimp & Lobster takes both the 14 shrimp and the 15 lobsters.
 - The 4 mastery levels: Beginner, Proficient (10 cooks, +10% price, batch cooking), Mastered (50, +15%, 10% ★★) and Perfect (100, +20%, 15% ★★).
 - No dish sell prices: gameta took its base sell prices down on 10 Dec 2026.
+
+## Data v12 — 2026-12-12
+
+What fills the cookbook's category ingredients. Nothing published before changed: these ingredients had no items yet.
+
+- Fruit, Vegetable and Grain take the crops of that kind, as gameta.gg's crop pages say ("Strawberry is a fruit crop"); petitplanetwiki.net's crops table agrees on all 17. Fruit: Melon, Passion Fruit, Pineapple, Strawberry, Dragon Fruit, Blueberry. Vegetable: Tomato, Pepper, Potato, Cabbage, Cucumber, Carrot, Eggplant, Garlic. Grain: Wheat, Rice, Corn.
+- The color groups, from petitplanetwiki.net's crops table: Red Fruit Strawberry, Yellow Fruit Pineapple, Red Vegetable Tomato and Pepper, Green Vegetable Cabbage and Cucumber, Yellow Vegetable Carrot. The table gives no color for Blueberry, Dragon Fruit, Melon, Passion Fruit, Potato, Eggplant or Garlic yet, so Blue Fruit and Green Fruit have no items.
+- Ingredients can now list other ingredients that count as them, in the new `members` field: Fruit takes the tree fruits Apple, Avocado, Cactus Fruit, Mango and Plum, and Vegetable takes Bamboo Shoot (petitplanetwiki.net's fruit page; gameta.gg's trees page lists the same fruit trees).
+- Freshwater Fish takes the 72 fish of rivers and lakes, Saltwater Fish the 66 of the sea, by where gameta.gg says each lives. The catalog's habitats agree; gameta also places River Tonguesole and Dwarf Snakehead, which had no habitat, in rivers.
+- Seafood, Shellfish, Mushroom, Meat, Egg, Milk, Produce and Flower still have no items: no source says what fills them.
