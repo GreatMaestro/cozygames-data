@@ -87,3 +87,16 @@ Flowers follow gameta.gg's flower pages (English and Russian), the live game, wh
 - Each flower's hair dye colors, in the new `dyes` field: one or two of white, red, pink, purple, blue, teal, green, yellow, orange, black (e.g. Black Velvet Lily: red and black; Pink Stock: purple).
 - The hair dye chart, in `dye`: the 10 dye colors with names and swatches, the 45 mixes of two colors (e.g. red + teal = white hair), and how many flowers a dye takes (`amounts`): 30 common, 3 uncommon, 2 rare or 1 stellar flower (those that sell for 2, 12, 48 and 240 Dough).
 - The 6 Petunias get a quality from their sell price: White, Red and Purple common, Lavender and Dawn uncommon, Sky Blue rare. The other 87 flowers' qualities already agreed with gameta's prices.
+
+## Data v11 — 2026-12-10
+
+The cookbook, from gameta.gg's dish pages (English and Russian), in the new `recipes` part of the catalog. Nothing published before changed: crop and critter prices are kept.
+
+- 166 dishes in 6 books: Simple 53, Signature 43, Banquet 32 and Secret 26, which you learn, and Miracle Feasts 8 and Mysterious Dishes 4, which you come across. Miracle Feasts are "Found by chance" (from chef level 4, any dish of their kind can turn into one); Mysterious Dishes have "No set ingredients".
+- For each dish: kind (Soup, Stew, Dessert…), cookware, gameta's rank 1–3, the chef level that discovers it, ingredients with counts and Premium or Prime tiers, the effect and its chance, taste, cooking time, energy, how many days it keeps, and mastery proficiency (per cook, per meal, daily cap). Pictures are gameta's.
+- How to learn it: Shooting Stars, neighbor gifts (with the neighbors who give it), neighbor requests, quests, and discovering it yourself at a chef level. Nine neighbors' own Secret recipes and three birthday gifts are gifts from that neighbor; gameta's Russian titles for them were half English, so they read «Секретный рецепт: Юньго» and «Подарок на день рождения: Эльзасани».
+- gameta names no way to learn 12 dishes: Glistening Fruit Pie, Celebration Cake, the Secret Grain Porridge, and the Homestyle, Rare and Dreamy Claypot Medley, Blend and Mixed Grill.
+- The Secret Grain Porridge is its own dish, `grain-porridge-secret` (gameta's page `grain-porridge-2140101`), next to the Simple `grain-porridge`: its own picture, the Secret book, no way to learn it.
+- 49 ingredients. 20 of them link to what you catch or grow, by name: crops of the same name, and the shore's lobsters, crabs (not hermit crabs), shrimp and sea urchins.
+- The 4 mastery levels: Beginner, Proficient (10 cooks, +10% price, batch cooking), Mastered (50, +15%, 10% ★★) and Perfect (100, +20%, 15% ★★).
+- No dish sell prices: gameta took its base sell prices down on 10 Dec 2026.
