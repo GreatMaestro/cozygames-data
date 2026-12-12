@@ -110,3 +110,13 @@ What fills the cookbook's category ingredients. Nothing published before changed
 - Ingredients can now list other ingredients that count as them, in the new `members` field: Fruit takes the tree fruits Apple, Avocado, Cactus Fruit, Mango and Plum, and Vegetable takes Bamboo Shoot (petitplanetwiki.net's fruit page; gameta.gg's trees page lists the same fruit trees).
 - Freshwater Fish takes the 72 fish of rivers and lakes, Saltwater Fish the 66 of the sea, by where gameta.gg says each lives. The catalog's habitats agree; gameta also places River Tonguesole and Dwarf Snakehead, which had no habitat, in rivers.
 - Seafood, Shellfish, Mushroom, Meat, Egg, Milk, Produce and Flower still have no items: no source says what fills them.
+
+## Data v13 — 2026-12-12
+
+The missing parts of the cookbook's combined ingredients. Only `catches` of Sea Urchin and Shrimp & Lobster changed among what was published; everything else is added.
+
+- Produce and Shrimp are now ingredients, though no dish asks for them alone: they are parts of Produce or Meat and Shrimp & Lobster, with those ingredients' pictures. 51 ingredients in all.
+- Produce («Вегетарианская еда») takes Flower, Fruit, Grain, Mushroom and Vegetable, what gameta.gg's Vegetarian Dishes are made of.
+- Produce or Meat also takes Crab, Egg, Fish, Milk, Sea Urchin, Seafood, Shellfish and Shrimp & Lobster, next to Produce and Meat. gameta's other languages name the slot "vegetarian food or a meat dish", and its Japanese name spells the second half out as meat, fish, dairy, eggs and sea urchin. Crab, Seafood, Shellfish and Shrimp & Lobster are there because gameta's Meat Dishes are made of them.
+- Shrimp («Креветки») takes the 14 creatures named shrimp and Tiger Prawn, which petitplanetwiki.net lists as a shrimp. Shrimp & Lobster takes Tiger Prawn too (30 creatures, was 29).
+- Sea Urchin also takes Fire Urchin and Stained Collector Urchin (5 creatures, was 3), as petitplanetwiki.net lists them and gameta.gg's Russian names say.
