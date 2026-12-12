@@ -1,5 +1,5 @@
 {
-    "dataVersion": 12,
+    "dataVersion": 13,
     "gameId": "petit-planet",
     "updatedAt": "2026-12-12",
     "sources": [
@@ -148107,6 +148107,16 @@
                     }
                 },
                 "symbol": true,
+                "members": [
+                    "crab",
+                    "egg",
+                    "fish",
+                    "milk",
+                    "sea-urchin",
+                    "seafood",
+                    "shellfish",
+                    "shrimp-lobster"
+                ],
                 "sources": [
                     "gameta"
                 ]
@@ -148267,12 +148277,15 @@
                 },
                 "symbol": true,
                 "catches": [
+                    "shore.stained-collector-urchin",
                     "shore.sea-urchin-icon",
                     "shore.tuxedo-sea-urchin-icon",
+                    "shore.fire-urchin-icon",
                     "shore.green-sea-urchin-icon"
                 ],
                 "sources": [
-                    "gameta"
+                    "gameta",
+                    "ppwiki"
                 ]
             },
             {
@@ -148323,6 +148336,7 @@
                     "shore.whiteleg-shrimp",
                     "shore.deep-sea-clawed-lobster",
                     "shore.true-lobster-icon",
+                    "shore.tiger-prawn-icon",
                     "shore.neptune-lobster-icon",
                     "shore.spiny-blind-lobster-icon",
                     "shore.banded-coral-shrimp-icon",
@@ -148351,7 +148365,8 @@
                     "shore.pronghorn-spiny-lobster"
                 ],
                 "sources": [
-                    "gameta"
+                    "gameta",
+                    "ppwiki"
                 ]
             },
             {
@@ -148472,6 +148487,63 @@
                 "symbol": true,
                 "catches": [
                     "crops.carrot"
+                ],
+                "sources": [
+                    "gameta",
+                    "ppwiki"
+                ]
+            },
+            {
+                "id": "produce",
+                "name": {
+                    "en": "Produce",
+                    "ru": "Вегетарианская еда"
+                },
+                "image": {
+                    "urls": {
+                        "gameta": "pp/1523d0727a5e23c2.webp"
+                    }
+                },
+                "symbol": true,
+                "members": [
+                    "flower",
+                    "fruit",
+                    "grain",
+                    "mushroom",
+                    "vegetable"
+                ],
+                "sources": [
+                    "gameta"
+                ]
+            },
+            {
+                "id": "shrimp",
+                "name": {
+                    "en": "Shrimp",
+                    "ru": "Креветки"
+                },
+                "image": {
+                    "urls": {
+                        "gameta": "pp/9b72e7f1fdbdd4f8.webp"
+                    }
+                },
+                "symbol": true,
+                "catches": [
+                    "shore.whiteleg-shrimp",
+                    "shore.tiger-prawn-icon",
+                    "shore.banded-coral-shrimp-icon",
+                    "shore.keeltail-mantis-shrimp",
+                    "shore.skunk-cleaner-shrimp-icon",
+                    "shore.mantis-shrimp-icon",
+                    "shore.striped-bumblebee-shrimp",
+                    "shore.magnificent-anemone-shrimp-icon",
+                    "shore.golden-mantis-shrimp",
+                    "shore.angel-red-shrimp-icon",
+                    "shore.hingebeak-shrimp-icon",
+                    "shore.zebra-mantis-shrimp-icon",
+                    "shore.peacock-mantis-shrimp",
+                    "shore.candy-striped-shrimp-icon",
+                    "shore.rainbow-mantis-shrimp-icon"
                 ],
                 "sources": [
                     "gameta",
