@@ -1,7 +1,7 @@
 {
-    "dataVersion": 13,
+    "dataVersion": 14,
     "gameId": "petit-planet",
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-14",
     "sources": [
         {
             "id": "fandom",
@@ -2880,7 +2880,7 @@
             "attributes": {
                 "number": 33,
                 "habitat": {
-                    "ru": "Озеро в горах",
+                    "ru": "Горное озеро",
                     "en": "Mountain lake"
                 },
                 "area": {
@@ -5742,7 +5742,7 @@
             "attributes": {
                 "number": 73,
                 "habitat": {
-                    "ru": "Озеро в горах",
+                    "ru": "Горное озеро",
                     "en": "Mountain lake"
                 },
                 "area": {
@@ -5867,7 +5867,7 @@
             "attributes": {
                 "number": 75,
                 "habitat": {
-                    "ru": "Озеро в горах",
+                    "ru": "Горное озеро",
                     "en": "Mountain lake"
                 },
                 "area": {
@@ -5928,7 +5928,7 @@
             "attributes": {
                 "number": 76,
                 "habitat": {
-                    "ru": "Озеро в горах",
+                    "ru": "Горное озеро",
                     "en": "Mountain lake"
                 },
                 "area": {
@@ -8582,7 +8582,7 @@
             "attributes": {
                 "number": 118,
                 "habitat": {
-                    "ru": "Прибрежнье",
+                    "ru": "Прибрежье",
                     "en": "Coast"
                 },
                 "area": {
@@ -9158,7 +9158,7 @@
                     "en": "Taffeh islets, zone T31"
                 },
                 "time": {
-                    "ru": "Любое",
+                    "ru": "Любое время",
                     "en": "Any time"
                 },
                 "weather": {
@@ -9584,7 +9584,7 @@
                     "en": "On islets"
                 },
                 "time": {
-                    "ru": "Любое вермя",
+                    "ru": "Любое время",
                     "en": "Any time"
                 },
                 "weather": {
@@ -11797,7 +11797,7 @@
             "attributes": {
                 "number": 26,
                 "habitat": {
-                    "ru": "На стволах в ветвях",
+                    "ru": "На стволах и ветвях",
                     "en": "On trunks and branches"
                 },
                 "area": {
