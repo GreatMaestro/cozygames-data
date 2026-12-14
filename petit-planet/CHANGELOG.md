@@ -129,3 +129,24 @@ One Russian spelling for each time and place, so the Omnidex filters no longer l
 - Coast: «Прибрежье» for Red-Breasted Wrasse (was «Прибрежнье»).
 - Mountain lake: «Горное озеро», as gameta.gg has it, for Golden Rainbow Trout, Obscure Pufferfish, Alligator Gar and Rainbow Shiner (was «Озеро в горах»).
 - On trunks and branches: «На стволах и ветвях» for Veil Hook Moth (was «На стволах в ветвях»).
+
+## Data v15 — 2026-12-14
+
+- Burton's Mouthbrooder is «Астатотиляпия Бёртона» in Russian, as in the game (was «Астатотиляпия Буртона», from PetitHub).
+- 16 more creatures take their Russian names from gameta.gg, which follows the game; the old ones came from PetitHub:
+  - Peacock Sole: «Павлинья солея» (was «Леопардовая морская собака»)
+  - Obscure Pufferfish: «Тёмноузорчатая рыба-собака» (was «Тёмноузорчатая-рыба собака»)
+  - Aurora Swallowtail: «Парусник Авроры» (was «Поимка парусника Авроры»)
+  - Leopard Gecko: «Пятнистый эублефар» (was «Солнечный пятнистый эублефар»)
+  - Stinky Giant Mountain Ant: «Муравей Хаберера» (was «Вонючий гигантский горный муравей»)
+  - Golden Wonder Killifish: «Золотая оризия» (was «Золотистая оризия»)
+  - Langoustine: «Лангустин» (was «Омар»)
+  - Purple Reef Lobster: «Фиолетовый рифовый омар» (was «Рифовый омар Дебелиуса»)
+  - Pronghorn Spiny Lobster: «Волосатый лангуст» (was «Кистеносный лобстер»)
+  - Blue Lobster: «Голубой лобстер» (was «Синий лобстер»)
+  - Round Bald Crab: «Круглый лысый краб» (was «Круглый гладкий краб»)
+  - Four-Line Wrasse: «Четырёхполосый губан» (was «Четырехполосый губан»)
+  - Scarlet Skimmer: «Шафранка невольница» (was «Шафранка-невольница»)
+  - Red-Line Torpedo Barb: «Краснолинейный барбус» (was «Краснолинейный Барбус»)
+  - Kabuto Beetle: «Жук кабуто» (was «Жук Кабуто»), also among the gifts Isaki loves
+  - Neptune Lobster: «Нептунов лобстер» (was «Нептунов Лобстер»)
