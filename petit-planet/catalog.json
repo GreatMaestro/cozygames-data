@@ -1,5 +1,5 @@
 {
-    "dataVersion": 14,
+    "dataVersion": 15,
     "gameId": "petit-planet",
     "updatedAt": "2026-12-14",
     "sources": [
@@ -999,7 +999,7 @@
             "category": "fish",
             "name": {
                 "en": "Burton's Mouthbrooder",
-                "ru": "Астатотиляпия Буртона"
+                "ru": "Астатотиляпия Бёртона"
             },
             "image": {
                 "urls": {
@@ -1914,7 +1914,7 @@
             "category": "fish",
             "name": {
                 "en": "Peacock Sole",
-                "ru": "Леопардовая морская собака"
+                "ru": "Павлинья солея"
             },
             "image": {
                 "urls": {
@@ -2509,7 +2509,7 @@
             "category": "fish",
             "name": {
                 "en": "Red-Line Torpedo Barb",
-                "ru": "Краснолинейный Барбус"
+                "ru": "Краснолинейный барбус"
             },
             "image": {
                 "urls": {
@@ -5730,7 +5730,7 @@
             "category": "fish",
             "name": {
                 "en": "Obscure Pufferfish",
-                "ru": "Тёмноузорчатая-рыба собака"
+                "ru": "Тёмноузорчатая рыба-собака"
             },
             "image": {
                 "urls": {
@@ -8007,7 +8007,7 @@
             "category": "fish",
             "name": {
                 "en": "Golden Wonder Killifish",
-                "ru": "Золотистая оризия"
+                "ru": "Золотая оризия"
             },
             "image": {
                 "urls": {
@@ -9564,7 +9564,7 @@
             "category": "fish",
             "name": {
                 "en": "Four-Line Wrasse",
-                "ru": "Четырехполосый губан"
+                "ru": "Четырёхполосый губан"
             },
             "image": {
                 "urls": {
@@ -11486,7 +11486,7 @@
             "category": "bugs",
             "name": {
                 "en": "Kabuto Beetle",
-                "ru": "Жук Кабуто"
+                "ru": "Жук кабуто"
             },
             "image": {
                 "urls": {
@@ -11931,7 +11931,7 @@
             "category": "bugs",
             "name": {
                 "en": "Leopard Gecko",
-                "ru": "Солнечный пятнистый эублефар"
+                "ru": "Пятнистый эублефар"
             },
             "image": {
                 "urls": {
@@ -12772,7 +12772,7 @@
             "category": "bugs",
             "name": {
                 "en": "Aurora Swallowtail",
-                "ru": "Поимка парусника Авроры"
+                "ru": "Парусник Авроры"
             },
             "image": {
                 "urls": {
@@ -13689,7 +13689,7 @@
             "category": "bugs",
             "name": {
                 "en": "Scarlet Skimmer",
-                "ru": "Шафранка-невольница"
+                "ru": "Шафранка невольница"
             },
             "image": {
                 "urls": {
@@ -14324,7 +14324,7 @@
             "category": "bugs",
             "name": {
                 "en": "Stinky Giant Mountain Ant",
-                "ru": "Вонючий гигантский горный муравей"
+                "ru": "Муравей Хаберера"
             },
             "image": {
                 "urls": {
@@ -17272,7 +17272,7 @@
             "category": "shore",
             "name": {
                 "en": "Round Bald Crab",
-                "ru": "Круглый гладкий краб"
+                "ru": "Круглый лысый краб"
             },
             "image": {
                 "urls": {
@@ -18004,7 +18004,7 @@
             "category": "shore",
             "name": {
                 "en": "Neptune Lobster",
-                "ru": "Нептунов Лобстер"
+                "ru": "Нептунов лобстер"
             },
             "image": {
                 "urls": {
@@ -19318,7 +19318,7 @@
             "category": "shore",
             "name": {
                 "en": "Purple Reef Lobster",
-                "ru": "Рифовый омар Дебелиуса"
+                "ru": "Фиолетовый рифовый омар"
             },
             "image": {
                 "urls": {
@@ -19501,7 +19501,7 @@
             "category": "shore",
             "name": {
                 "en": "Langoustine",
-                "ru": "Омар"
+                "ru": "Лангустин"
             },
             "image": {
                 "urls": {
@@ -20604,7 +20604,7 @@
             "category": "shore",
             "name": {
                 "en": "Blue Lobster",
-                "ru": "Синий лобстер"
+                "ru": "Голубой лобстер"
             },
             "image": {
                 "urls": {
@@ -21966,7 +21966,7 @@
             "category": "shore",
             "name": {
                 "en": "Pronghorn Spiny Lobster",
-                "ru": "Кистеносный лобстер"
+                "ru": "Волосатый лангуст"
             },
             "image": {
                 "urls": {
@@ -127724,7 +127724,7 @@
             "loves": [
                 {
                     "en": "Kabuto Beetle",
-                    "ru": "Жук Кабуто"
+                    "ru": "Жук кабуто"
                 },
                 {
                     "en": "Rustic Dog House",
