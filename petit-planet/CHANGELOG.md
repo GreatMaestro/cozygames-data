@@ -120,3 +120,12 @@ The missing parts of the cookbook's combined ingredients. Only `catches` of Sea 
 - Produce or Meat also takes Crab, Egg, Fish, Milk, Sea Urchin, Seafood, Shellfish and Shrimp & Lobster, next to Produce and Meat. gameta's other languages name the slot "vegetarian food or a meat dish", and its Japanese name spells the second half out as meat, fish, dairy, eggs and sea urchin. Crab, Seafood, Shellfish and Shrimp & Lobster are there because gameta's Meat Dishes are made of them.
 - Shrimp («Креветки») takes the 14 creatures named shrimp and Tiger Prawn, which petitplanetwiki.net lists as a shrimp. Shrimp & Lobster takes Tiger Prawn too (30 creatures, was 29).
 - Sea Urchin also takes Fire Urchin and Stained Collector Urchin (5 creatures, was 3), as petitplanetwiki.net lists them and gameta.gg's Russian names say.
+
+## Data v14 — 2026-12-14
+
+One Russian spelling for each time and place, so the Omnidex filters no longer list the same choice twice. PetitHub, where these texts come from, spells some of them more than one way. English values and facts are unchanged; 8 entries changed.
+
+- Any time: «Любое время» for Blue Neon Cichlid (was «Любое») and Four-Line Wrasse (was «Любое вермя»).
+- Coast: «Прибрежье» for Red-Breasted Wrasse (was «Прибрежнье»).
+- Mountain lake: «Горное озеро», as gameta.gg has it, for Golden Rainbow Trout, Obscure Pufferfish, Alligator Gar and Rainbow Shiner (was «Озеро в горах»).
+- On trunks and branches: «На стволах и ветвях» for Veil Hook Moth (was «На стволах в ветвях»).
