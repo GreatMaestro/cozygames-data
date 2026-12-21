@@ -150,3 +150,7 @@ One Russian spelling for each time and place, so the Omnidex filters no longer l
   - Red-Line Torpedo Barb: «Краснолинейный барбус» (was «Краснолинейный Барбус»)
   - Kabuto Beetle: «Жук кабуто» (was «Жук Кабуто»), also among the gifts Isaki loves
   - Neptune Lobster: «Нептунов лобстер» (was «Нептунов Лобстер»)
+
+## Data v16 — 2026-12-22
+
+- A picture for each of a crop's five grades (Stunted, normal, Strange, Plump and Dreamcrown), for all 17 crops, from PetitHub. It's in the new `gradeImages` attribute, keyed like `gradePrices`. Older apps ignore it.

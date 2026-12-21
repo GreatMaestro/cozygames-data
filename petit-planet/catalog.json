@@ -1,7 +1,7 @@
 {
-    "dataVersion": 15,
+    "dataVersion": 16,
     "gameId": "petit-planet",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-22",
     "sources": [
         {
             "id": "fandom",
@@ -22123,7 +22123,34 @@
                         "price": 540,
                         "neighbors": 4
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-001.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-002.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-003.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-004.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-005.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -22222,7 +22249,34 @@
                         "price": 270,
                         "neighbors": 4
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-006.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-007.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-008.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-009.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-010.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -22320,7 +22374,34 @@
                         "price": 540,
                         "neighbors": 4
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-011.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-012.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-013.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-014.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-015.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -22417,7 +22498,34 @@
                         "price": 270,
                         "neighbors": 4
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-016.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-017.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-018.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-019.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-020.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -22515,7 +22623,34 @@
                         "price": 270,
                         "neighbors": 4
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-021.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-022.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-023.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-024.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-025.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -22606,7 +22741,34 @@
                         "price": 540,
                         "neighbors": 4
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-026.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-027.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-028.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-029.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-030.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -22704,7 +22866,34 @@
                         "price": 540,
                         "neighbors": 4
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-031.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-032.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-033.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-034.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-035.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -22803,7 +22992,34 @@
                         "price": 540,
                         "neighbors": 4
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-036.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-037.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-038.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-039.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-040.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -22901,7 +23117,34 @@
                         "price": 540,
                         "neighbors": 4
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-041.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-042.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-043.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-044.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-045.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -22999,7 +23242,34 @@
                         "price": 540,
                         "neighbors": 4
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-046.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-047.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-048.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-049.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-050.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -23097,7 +23367,34 @@
                         "price": 540,
                         "neighbors": 4
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-051.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-052.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-053.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-054.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-055.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -23195,7 +23492,34 @@
                         "price": 540,
                         "neighbors": 4
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-056.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-057.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-058.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-059.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-060.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -23293,7 +23617,34 @@
                         "price": 540,
                         "neighbors": 6
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-061.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-062.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-063.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-064.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-065.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -23392,7 +23743,34 @@
                         "price": 540,
                         "neighbors": 4
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-066.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-067.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-068.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-069.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop-070.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -23487,7 +23865,34 @@
                         "price": 270,
                         "neighbors": 6
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_071.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_072.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_073.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_074.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_075.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -23582,7 +23987,34 @@
                         "price": 270,
                         "neighbors": 4
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_076.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_077.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_078.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_079.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_080.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
@@ -23677,7 +24109,34 @@
                         "price": 540,
                         "neighbors": 4
                     }
-                ]
+                ],
+                "gradeImages": {
+                    "stunted": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_081.webp"
+                        }
+                    },
+                    "normal": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_082.webp"
+                        }
+                    },
+                    "strange": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_083.webp"
+                        }
+                    },
+                    "plump": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_084.webp"
+                        }
+                    },
+                    "dreamcrown": {
+                        "urls": {
+                            "petithub": "https://petithub.ru/wp-content/uploads/2026/10/crop_085.webp"
+                        }
+                    }
+                }
             },
             "sources": [
                 "petithub",
