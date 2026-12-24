@@ -160,3 +160,12 @@ One Russian spelling for each time and place, so the Omnidex filters no longer l
 - Giant Bluefin Tuna («Гигантский синий тунец», as gameta.gg names it) is a fish of its own, No. 121: islets, only at night, ★★★ 240 Dough, with its Omni-Gallery tasks. PetitHub lists it under the Bluefin Tuna's name and picture file name, so the two were one entry. 139 fish in all, and no number is missing.
 - Bluefin Tuna (No. 23) is now only in the Sea Leap: Snow set. Its id is unchanged, so progress on it is kept.
 - Saltwater Fish takes Giant Bluefin Tuna too.
+
+## Data v18 — 2026-12-24
+
+A neighbor's loved gift now has the Russian name of the item or dish it is. 16 names changed, nothing else:
+
+- 8 loved gifts had no Russian name. Dorjelang: Тушёный кордицепс, Шляпная коробка «Парящее облако», Сказочная тарелка-ассорти морепродуктов и моллюсков. Frostia: Бальное платье «Звёздная страна», Пирог с карамелизованными фруктами, Книга о звёздах и перо. Nerina: Морской йогурт, Концертный смокинг «Легато».
+- 3 had another item's name. Harpeno: Carapulcra Stew is Карапулькра (was Телескоп звездочёта), Harborlight Charging Bookcase is Книжный шкаф с зарядкой «Гавань света» (was Карапулькра). Tika: Avocuddle Experimental Planter Box is Набор для экспериментов «Авокадовость» (was «Фруктовая фиеста»).
+- 5 are now spelled as in the Omnidex and the cookbook: Harpeno's Зарядный столб, Isaki's Рисовая булочка кабуто, Heyu's Жаровня для чаепития «Блаженная нега», Medowlyn's Халат «Сонная луна», Tika's Модные черные очки «Кошачий глаз».
+- Nerina's Seaside Serenade Music Stand still has no Russian name: it isn't in the catalog as an item.
