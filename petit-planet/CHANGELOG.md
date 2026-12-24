@@ -154,3 +154,9 @@ One Russian spelling for each time and place, so the Omnidex filters no longer l
 ## Data v16 — 2026-12-22
 
 - A picture for each of a crop's five grades (Stunted, normal, Strange, Plump and Dreamcrown), for all 17 crops, from PetitHub. It's in the new `gradeImages` attribute, keyed like `gradePrices`. Older apps ignore it.
+
+## Data v17 — 2026-12-24
+
+- Giant Bluefin Tuna («Гигантский синий тунец», as gameta.gg names it) is a fish of its own, No. 121: islets, only at night, ★★★ 240 Dough, with its Omni-Gallery tasks. PetitHub lists it under the Bluefin Tuna's name and picture file name, so the two were one entry. 139 fish in all, and no number is missing.
+- Bluefin Tuna (No. 23) is now only in the Sea Leap: Snow set. Its id is unchanged, so progress on it is kept.
+- Saltwater Fish takes Giant Bluefin Tuna too.

@@ -1,7 +1,7 @@
 {
-    "dataVersion": 16,
+    "dataVersion": 17,
     "gameId": "petit-planet",
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-24",
     "sources": [
         {
             "id": "fandom",
@@ -2185,16 +2185,10 @@
                     "ru": "Любая погода",
                     "en": "Any weather"
                 },
-                "group": [
-                    {
-                        "ru": "Прыжок над морем: Снег",
-                        "en": "Sea Leap: Snow"
-                    },
-                    {
-                        "ru": "Звёздная синь островков (Хэся)",
-                        "en": "Islet Star Blue (Hexia)"
-                    }
-                ],
+                "group": {
+                    "ru": "Прыжок над морем: Снег",
+                    "en": "Sea Leap: Snow"
+                },
                 "season": {
                     "en": "Year-Round",
                     "ru": "Круглый год"
@@ -127060,6 +127054,77 @@
             "sources": [
                 "gameta"
             ]
+        },
+        {
+            "id": "fish.giant-bluefin-tuna",
+            "category": "fish",
+            "name": {
+                "en": "Giant Bluefin Tuna",
+                "ru": "Гигантский синий тунец"
+            },
+            "image": {
+                "urls": {
+                    "petithub": "https://petithub.ru/wp-content/uploads/2026/05/bluefin_tuna_icon.webp",
+                    "ppwk": "https://cdn.petitplanet.wiki/Giant_Bluefin_Tuna_Icon.png",
+                    "ppwiki": "https://img.petitplanetwiki.net/petitplanet/entries/creature/giant-bluefin-tuna.webp"
+                }
+            },
+            "attributes": {
+                "number": 121,
+                "habitat": {
+                    "ru": "Прибрежье",
+                    "en": "Coast"
+                },
+                "area": {
+                    "ru": "На островках",
+                    "en": "On islets"
+                },
+                "time": {
+                    "ru": "Ночь",
+                    "en": "Night"
+                },
+                "weather": {
+                    "ru": "Любая погода",
+                    "en": "Any weather"
+                },
+                "group": {
+                    "ru": "Звёздная синь островков (Хэся)",
+                    "en": "Islet Star Blue (Hexia)"
+                },
+                "season": {
+                    "en": "Year-Round",
+                    "ru": "Круглый год"
+                },
+                "rarity": {
+                    "en": "Stellar",
+                    "ru": "Звёздная"
+                },
+                "size": "100 – 190",
+                "price": 240,
+                "gallery": {
+                    "en": "Aquarium · Pelagic Zone",
+                    "ru": "Аквариум · Пелагическая зона"
+                },
+                "radiant": {
+                    "en": "Can be caught as a Radiant",
+                    "ru": "Можно поймать сияющий вариант"
+                },
+                "tasks": [
+                    {
+                        "en": "Collect 10",
+                        "ru": "Соберите 10"
+                    },
+                    {
+                        "en": "Collect 1 over 49.10 Li",
+                        "ru": "Соберите 1 образец размером более 49,10 ли"
+                    }
+                ]
+            },
+            "sources": [
+                "petithub",
+                "ppwiki",
+                "gameta"
+            ]
         }
     ],
     "neighbors": [
@@ -148708,6 +148773,7 @@
                     "fish.red-breasted-wrasse",
                     "fish.royal-angelfish",
                     "fish.honeycomb-stingray",
+                    "fish.giant-bluefin-tuna",
                     "fish.fairy-basslet",
                     "fish.turbot",
                     "fish.blue-tang",
