@@ -1,5 +1,5 @@
 {
-    "dataVersion": 17,
+    "dataVersion": 18,
     "gameId": "petit-planet",
     "updatedAt": "2026-12-24",
     "sources": [
@@ -127154,13 +127154,16 @@
             },
             "loves": [
                 {
-                    "en": "Caterpillar Fungus Herbal Remedy"
+                    "en": "Caterpillar Fungus Herbal Remedy",
+                    "ru": "Тушёный кордицепс"
                 },
                 {
-                    "en": "Cloudherder's Hatmaking Chest"
+                    "en": "Cloudherder's Hatmaking Chest",
+                    "ru": "Шляпная коробка «Парящее облако»"
                 },
                 {
-                    "en": "Dreamy Shellfish & Seafood Platter"
+                    "en": "Dreamy Shellfish & Seafood Platter",
+                    "ru": "Сказочная тарелка-ассорти морепродуктов и моллюсков"
                 }
             ],
             "likes": [
@@ -127523,13 +127526,16 @@
             },
             "loves": [
                 {
-                    "en": "Realm of Stars Ballgown"
+                    "en": "Realm of Stars Ballgown",
+                    "ru": "Бальное платье «Звёздная страна»"
                 },
                 {
-                    "en": "Glistening Fruit Pie"
+                    "en": "Glistening Fruit Pie",
+                    "ru": "Пирог с карамелизованными фруктами"
                 },
                 {
-                    "en": "Quill Pen & Astrology Book"
+                    "en": "Quill Pen & Astrology Book",
+                    "ru": "Книга о звёздах и перо"
                 }
             ],
             "likes": [
@@ -127624,15 +127630,15 @@
                 },
                 {
                     "en": "Carapulcra Stew",
-                    "ru": "Телескоп звездочёта"
-                },
-                {
-                    "en": "Harborlight Charging Bookcase",
                     "ru": "Карапулькра"
                 },
                 {
+                    "en": "Harborlight Charging Bookcase",
+                    "ru": "Книжный шкаф с зарядкой «Гавань света»"
+                },
+                {
                     "en": "EV Charging Station",
-                    "ru": "Станция зарядки электромобилей"
+                    "ru": "Зарядный столб"
                 }
             ],
             "likes": [
@@ -127972,7 +127978,7 @@
                 },
                 {
                     "en": "Leisurely Pause Tea Stove",
-                    "ru": "Жаровни для чаепития «блаженная нега»"
+                    "ru": "Жаровня для чаепития «Блаженная нега»"
                 }
             ],
             "likes": [
@@ -128260,7 +128266,7 @@
                 },
                 {
                     "en": "Kabuto Rice Bun",
-                    "ru": "Рисовая булочка Кабуто"
+                    "ru": "Рисовая булочка кабуто"
                 }
             ],
             "likes": [
@@ -128913,7 +128919,7 @@
                 },
                 {
                     "en": "Sleepymoon Nightgown",
-                    "ru": "Халат «Сонная Луна»"
+                    "ru": "Халат «Сонная луна»"
                 },
                 {
                     "en": "Cloudlet Cookies",
@@ -129653,13 +129659,15 @@
             },
             "loves": [
                 {
-                    "en": "Tidal Wave Yogurt"
+                    "en": "Tidal Wave Yogurt",
+                    "ru": "Морской йогурт"
                 },
                 {
                     "en": "Seaside Serenade Music Stand"
                 },
                 {
-                    "en": "Legato Concert Jacket"
+                    "en": "Legato Concert Jacket",
+                    "ru": "Концертный смокинг «Легато»"
                 }
             ],
             "likes": [
@@ -130335,7 +130343,7 @@
                 },
                 {
                     "en": "Chic Black Cat-Eye Sunglasses",
-                    "ru": "Модные чёрные очки «Кошачий глаз»"
+                    "ru": "Модные черные очки «Кошачий глаз»"
                 },
                 {
                     "en": "Fruit Fiesta Donut",
@@ -130343,7 +130351,7 @@
                 },
                 {
                     "en": "Avocuddle Experimental Planter Box",
-                    "ru": "Набор для экспериментов «Фруктовая фиеста»"
+                    "ru": "Набор для экспериментов «Авокадовость»"
                 }
             ],
             "likes": [
