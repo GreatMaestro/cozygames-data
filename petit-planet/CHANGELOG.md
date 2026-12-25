@@ -169,3 +169,7 @@ A neighbor's loved gift now has the Russian name of the item or dish it is. 16 n
 - 3 had another item's name. Harpeno: Carapulcra Stew is Карапулькра (was Телескоп звездочёта), Harborlight Charging Bookcase is Книжный шкаф с зарядкой «Гавань света» (was Карапулькра). Tika: Avocuddle Experimental Planter Box is Набор для экспериментов «Авокадовость» (was «Фруктовая фиеста»).
 - 5 are now spelled as in the Omnidex and the cookbook: Harpeno's Зарядный столб, Isaki's Рисовая булочка кабуто, Heyu's Жаровня для чаепития «Блаженная нега», Medowlyn's Халат «Сонная луна», Tika's Модные черные очки «Кошачий глаз».
 - Nerina's Seaside Serenade Music Stand still has no Russian name: it isn't in the catalog as an item.
+
+## Data v19 — 2026-12-25
+
+- The six shades every hair color of the flower dye comes in, from gameta.gg: 60 in all, in the new `shades` list of each dye color. Nothing else changed, and older apps ignore it.
