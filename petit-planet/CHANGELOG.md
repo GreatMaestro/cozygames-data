@@ -181,3 +181,7 @@ New fields only, no published value changed. Older apps ignore the first and the
 - **Easy gifts** (`easyGifts` of a neighbor): one to four gifts for each of the 12 neighbors who take gifts, with how to get them, which of their tastes each one meets, and whether they love it. From PetitPlanet.ink's picture "Low-effort gifts for each Neighbor" (29 December 2026), checked against the tastes, recipes and crafting costs here. Frostia and Nerina aren't in the picture: theirs are flowers and butterflies that fit what they like.
 - **Crafting costs** (`craft` of a piece of furniture), from gameta.gg: 272 pieces, such as 5 Stone and 5 Broken Wood for the Bright Skies Tea Set. 24 more can be crafted, but gameta doesn't say from what. The Russian name of Dracaena Wood is a translation.
 - **Every type of a dish** (`types`), from gameta.gg: 165 dishes, 58 of them with two. Catch of the Day Soup is a Meat Dish and a Soup; `type` still holds one of them.
+
+## Data v21 — 2026-12-30
+
+- Elsasani has a picture again. The Fandom wiki renamed the file, and the old link stopped working. Nothing else changed.

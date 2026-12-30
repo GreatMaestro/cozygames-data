@@ -1,5 +1,5 @@
 {
-    "dataVersion": 20,
+    "dataVersion": 21,
     "gameId": "petit-planet",
     "updatedAt": "2026-12-30",
     "sources": [
@@ -130080,7 +130080,7 @@
             "story": true,
             "image": {
                 "urls": {
-                    "fandom": "https://static.wikia.nocookie.net/petit-planet/images/2/23/Esassani_Render.png/revision/latest?cb=20251109124056"
+                    "fandom": "https://static.wikia.nocookie.net/petit-planet/images/e/ed/Elsasani_Render.png/revision/latest"
                 }
             },
             "sources": [
