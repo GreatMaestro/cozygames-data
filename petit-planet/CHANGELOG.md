@@ -173,3 +173,11 @@ A neighbor's loved gift now has the Russian name of the item or dish it is. 16 n
 ## Data v19 — 2026-12-25
 
 - The six shades every hair color of the flower dye comes in, from gameta.gg: 60 in all, in the new `shades` list of each dye color. Nothing else changed, and older apps ignore it.
+
+## Data v20 — 2026-12-30
+
+New fields only, no published value changed. Older apps ignore the first and the last; furniture's crafting costs show on its page in every version.
+
+- **Easy gifts** (`easyGifts` of a neighbor): one to four gifts for each of the 12 neighbors who take gifts, with how to get them, which of their tastes each one meets, and whether they love it. From PetitPlanet.ink's picture "Low-effort gifts for each Neighbor" (29 December 2026), checked against the tastes, recipes and crafting costs here. Frostia and Nerina aren't in the picture: theirs are flowers and butterflies that fit what they like.
+- **Crafting costs** (`craft` of a piece of furniture), from gameta.gg: 272 pieces, such as 5 Stone and 5 Broken Wood for the Bright Skies Tea Set. 24 more can be crafted, but gameta doesn't say from what. The Russian name of Dracaena Wood is a translation.
+- **Every type of a dish** (`types`), from gameta.gg: 165 dishes, 58 of them with two. Catch of the Day Soup is a Meat Dish and a Soup; `type` still holds one of them.
